@@ -1,0 +1,76 @@
+{
+  "version": 538051347,
+  "unknown": 0,
+  "entries": [
+    {
+      "id": 0,
+      "ja": "街中に潜むボスを探し出せ！",
+      "en": "Find the boss hiding in the city!"
+    },
+    {
+      "id": 1,
+      "ja": "敵をすべて倒して先へ進め！",
+      "en": "Defeat all enemies and advance!"
+    },
+    {
+      "id": 2,
+      "ja": "<COLOR=0xE60014FF>乱れ童子</COLOR>を倒せ！",
+      "en": "Defeat <COLOR=0xE60014FF> Randoji </COLOR>!"
+    },
+    {
+      "id": 3,
+      "ja": "マップを確認して先へ進め！",
+      "en": "Check the map and proceed!"
+    },
+    {
+      "id": 4,
+      "ja": "敵をすべて倒して先へ進め！",
+      "en": "Defeat all enemies and advance!"
+    },
+    {
+      "id": 5,
+      "ja": "<COLOR=0xE60014FF>ホースオルフェノク</COLOR>を倒せ！",
+      "en": "Defeat <COLOR=0xE60014FF> Horse Orphnoch </COLOR>!"
+    },
+    {
+      "id": 6,
+      "ja": "マップを確認して先へ進め！",
+      "en": "Check the map and proceed!"
+    },
+    {
+      "id": 7,
+      "ja": "敵をすべて倒して先へ進め！",
+      "en": "Defeat all enemies and advance!"
+    },
+    {
+      "id": 8,
+      "ja": "<COLOR=0xE60014FF>ウェザー・ドーパント</COLOR>を倒せ！",
+      "en": "Defeat <COLOR=0xE60014FF> Weather Dopant </COLOR>!"
+    },
+    {
+      "id": 9,
+      "ja": "マップを確認して先へ進め！",
+      "en": "Check the map and proceed!"
+    },
+    {
+      "id": 10,
+      "ja": "<COLOR=0xE60014FF>スーパーアポロガイスト</COLOR>のもとへ急げ！",
+      "en": "Hurry to <COLOR=0xE60014FF> Super Apollogeist </COLOR>!"
+    },
+    {
+      "id": 11,
+      "ja": "<COLOR=0xE60014FF>スーパーアポロガイスト</COLOR>を倒せ！",
+      "en": "Defeat <COLOR=0xE60014FF> Super Apollo Geist </COLOR>!"
+    },
+    {
+      "id": 12,
+      "ja": "<COLOR=0x6EDC00FF>アクセスポイント</COLOR>が出現！\n\nマップで位置を確認しながら、時間内に辿り着け！",
+      "en": "<COLOR=0x6EDC00FF> access point </COLOR> has appeared!\n\nCheck the location on the map and\nget there within the time!"
+    },
+    {
+      "id": 13,
+      "ja": "<COLOR=0x6EDC00FF>アクセスポイント</COLOR>へ急げ！",
+      "en": "Hurry to <COLOR=0x6EDC00FF> access point </COLOR>!"
+    }
+  ]
+}

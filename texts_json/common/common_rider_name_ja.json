@@ -1,0 +1,106 @@
+{
+  "version": 538051347,
+  "unknown": 0,
+  "entries": [
+    {
+      "id": 0,
+      "ja": "Rider Name",
+      "en": "Rider Name"
+    },
+    {
+      "id": 1,
+      "ja": "Kamen Rider Kuuga",
+      "en": "Kamen Rider Kuuga"
+    },
+    {
+      "id": 2,
+      "ja": "Kamen Rider Agito",
+      "en": "Kamen Rider Agito"
+    },
+    {
+      "id": 3,
+      "ja": "Kamen Rider Ryuki",
+      "en": "Kamen Rider Ryuki"
+    },
+    {
+      "id": 4,
+      "ja": "Kamen Rider 555",
+      "en": "Kamen Rider 555"
+    },
+    {
+      "id": 5,
+      "ja": "Kamen Rider Blade",
+      "en": "Kamen Rider Blade"
+    },
+    {
+      "id": 6,
+      "ja": "Kamen Rider Hibiki",
+      "en": "Kamen Rider Hibiki"
+    },
+    {
+      "id": 7,
+      "ja": "Kamen Rider Kabuto",
+      "en": "Kamen Rider Kabuto"
+    },
+    {
+      "id": 8,
+      "ja": "Kamen Rider Den-O",
+      "en": "Kamen Rider Den-O"
+    },
+    {
+      "id": 9,
+      "ja": "Kamen Rider Kiva",
+      "en": "Kamen Rider Kiva"
+    },
+    {
+      "id": 10,
+      "ja": "Kamen Rider Decade",
+      "en": "Kamen Rider Decade"
+    },
+    {
+      "id": 11,
+      "ja": "Kamen Rider W",
+      "en": "Kamen Rider W"
+    },
+    {
+      "id": 12,
+      "ja": "Kamen Rider OOO",
+      "en": "Kamen Rider OOO"
+    },
+    {
+      "id": 13,
+      "ja": "Kamen Rider Fourze",
+      "en": "Kamen Rider Fourze"
+    },
+    {
+      "id": 14,
+      "ja": "Kamen Rider Wizard",
+      "en": "Kamen Rider Wizard"
+    },
+    {
+      "id": 15,
+      "ja": "Kamen Rider Accel",
+      "en": "Kamen Rider Accel"
+    },
+    {
+      "id": 16,
+      "ja": "Kamen Rider Birth",
+      "en": "Kamen Rider Birth"
+    },
+    {
+      "id": 17,
+      "ja": "Kamen Rider Meteor",
+      "en": "Kamen Rider Meteor"
+    },
+    {
+      "id": 18,
+      "ja": "Kamen Rider Beast",
+      "en": "Kamen Rider Beast"
+    },
+    {
+      "id": 19,
+      "ja": "Kamen Rider W FangJoker",
+      "en": "Kamen Rider W FangJoker"
+    }
+  ]
+}

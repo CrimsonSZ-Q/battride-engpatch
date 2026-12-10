@@ -1,0 +1,56 @@
+{
+  "version": 538051347,
+  "unknown": 0,
+  "entries": [
+    {
+      "id": 0,
+      "ja": "敵の大部隊が攻めてきた。\nこのチームは<COLOR=0xE60014FF>恐竜グリード</COLOR>を迎え撃つことになっている。\n\n街に潜む<COLOR=0xE60014FF>恐竜グリード</COLOR>を探し出して倒せ！",
+      "en": "A large enemy force attacked. This\nteam will take on <COLOR=0xE60014FF> Dinosaur Greed </COLOR>.\n\nFind and defeat the <COLOR=0xE60014FF> dinosaur Greedo\n</COLOR> lurking in the city!"
+    },
+    {
+      "id": 1,
+      "ja": "マップを確認して先へ進め！",
+      "en": "Check the map and proceed!"
+    },
+    {
+      "id": 2,
+      "ja": "<COLOR=0xE60014FF>恐竜グリード</COLOR>を倒せ！",
+      "en": "<COLOR=0xE60014FF> Dinosaur Greed Defeat </COLOR>!"
+    },
+    {
+      "id": 3,
+      "ja": "逃げた<COLOR=0xE60014FF>恐竜グリード</COLOR>を探せ！",
+      "en": "Find the escaped <COLOR=0xE60014FF> dinosaur Greed </COLOR>!"
+    },
+    {
+      "id": 4,
+      "ja": "敵をすべて倒して先へ進め！",
+      "en": "Defeat all enemies and advance!"
+    },
+    {
+      "id": 5,
+      "ja": "逃げた<COLOR=0xE60014FF>恐竜グリード</COLOR>を探せ！",
+      "en": "Find the escaped <COLOR=0xE60014FF> dinosaur Greed </COLOR>!"
+    },
+    {
+      "id": 6,
+      "ja": "<COLOR=0xE60014FF>恐竜グリード</COLOR>を倒せ！",
+      "en": "<COLOR=0xE60014FF> Dinosaur Greed Defeat </COLOR>!"
+    },
+    {
+      "id": 7,
+      "ja": "<COLOR=0xE60014FF>エターナル</COLOR>のもとへ向かえ！",
+      "en": "<COLOR=0xE60014FF> Head to Eternal </COLOR>!"
+    },
+    {
+      "id": 8,
+      "ja": "<COLOR=0x78A0FAFF>Ｗ</COLOR>と共に<COLOR=0xE60014FF>エターナル</COLOR>を倒せ！",
+      "en": "Defeat <COLOR=0xE60014FF> Eternal </COLOR> with <COLOR=0x78A0FAFF>W</COLOR>!"
+    },
+    {
+      "id": 9,
+      "ja": "<COLOR=0xE60014FF>エターナル</COLOR>を倒せ！",
+      "en": "Defeat <COLOR=0xE60014FF> Eternal </COLOR>!"
+    }
+  ]
+}

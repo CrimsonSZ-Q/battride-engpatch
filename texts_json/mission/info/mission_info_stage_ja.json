@@ -1,0 +1,261 @@
+{
+  "version": 538051347,
+  "unknown": 0,
+  "entries": [
+    {
+      "id": 0,
+      "ja": "動作確認用ステージ（※検証用※）",
+      "en": "Operation confirmation stage (*for\nverification*)"
+    },
+    {
+      "id": 1,
+      "ja": "未使用　００１",
+      "en": "Unused 001"
+    },
+    {
+      "id": 2,
+      "ja": "採石場",
+      "en": "quarry"
+    },
+    {
+      "id": 3,
+      "ja": "ビル街",
+      "en": "building street"
+    },
+    {
+      "id": 4,
+      "ja": "廃倉庫",
+      "en": "abandoned warehouse"
+    },
+    {
+      "id": 5,
+      "ja": "山間部",
+      "en": "mountainous area"
+    },
+    {
+      "id": 6,
+      "ja": "雪原",
+      "en": "snow field"
+    },
+    {
+      "id": 7,
+      "ja": "学校",
+      "en": "school"
+    },
+    {
+      "id": 8,
+      "ja": "外郭放水路",
+      "en": "Outer waterway"
+    },
+    {
+      "id": 9,
+      "ja": "神殿",
+      "en": "temple"
+    },
+    {
+      "id": 10,
+      "ja": "採石場　－夕方－",
+      "en": "Quarry -Evening-"
+    },
+    {
+      "id": 11,
+      "ja": "ビル街　－夕方－",
+      "en": "Building area - Evening -"
+    },
+    {
+      "id": 12,
+      "ja": "廃倉庫　－夕方－",
+      "en": "Abandoned warehouse - Evening -"
+    },
+    {
+      "id": 13,
+      "ja": "山間部　－夕方－",
+      "en": "Mountain area - Evening -"
+    },
+    {
+      "id": 14,
+      "ja": "予備　０１４",
+      "en": "Spare 014"
+    },
+    {
+      "id": 15,
+      "ja": "学校　－夕方－",
+      "en": "School -Evening-"
+    },
+    {
+      "id": 16,
+      "ja": "予備　０１６",
+      "en": "Spare 016"
+    },
+    {
+      "id": 17,
+      "ja": "予備　０１７",
+      "en": "Spare 017"
+    },
+    {
+      "id": 18,
+      "ja": "予備　０１８",
+      "en": "Spare 018"
+    },
+    {
+      "id": 19,
+      "ja": "神殿（仮）－メニュー用・小(20m)－",
+      "en": "Temple (temporary) - For menu/Small\n(20m) -"
+    },
+    {
+      "id": 20,
+      "ja": "未使用　０２０",
+      "en": "Unused 020"
+    },
+    {
+      "id": 21,
+      "ja": "未使用　０２１",
+      "en": "Unused 021"
+    },
+    {
+      "id": 22,
+      "ja": "未使用　０２２",
+      "en": "Unused 022"
+    },
+    {
+      "id": 23,
+      "ja": "未使用　０２３",
+      "en": "Unused 023"
+    },
+    {
+      "id": 24,
+      "ja": "未使用　０２４",
+      "en": "Unused 024"
+    },
+    {
+      "id": 25,
+      "ja": "未使用　０２５",
+      "en": "Unused 025"
+    },
+    {
+      "id": 26,
+      "ja": "実験用ステージ（※検証用※）",
+      "en": "Experimental stage (*for\nverification*)"
+    },
+    {
+      "id": 27,
+      "ja": "未使用　０２７",
+      "en": "Unused 027"
+    },
+    {
+      "id": 28,
+      "ja": "未使用　０２８",
+      "en": "Unused 028"
+    },
+    {
+      "id": 29,
+      "ja": "未使用　０２９",
+      "en": "Unused 029"
+    },
+    {
+      "id": 30,
+      "ja": "未使用　０３０",
+      "en": "Unused 030"
+    },
+    {
+      "id": 31,
+      "ja": "未使用　０３１",
+      "en": "Unused 031"
+    },
+    {
+      "id": 32,
+      "ja": "未使用　０３２",
+      "en": "Unused 032"
+    },
+    {
+      "id": 33,
+      "ja": "未使用　０３３",
+      "en": "Unused 033"
+    },
+    {
+      "id": 34,
+      "ja": "未使用　０３４",
+      "en": "Unused 034"
+    },
+    {
+      "id": 35,
+      "ja": "未使用　０３５",
+      "en": "Unused 035"
+    },
+    {
+      "id": 36,
+      "ja": "未使用　０３６",
+      "en": "Unused 036"
+    },
+    {
+      "id": 37,
+      "ja": "未使用　０３７",
+      "en": "Unused 037"
+    },
+    {
+      "id": 38,
+      "ja": "未使用　０３８",
+      "en": "Unused 038"
+    },
+    {
+      "id": 39,
+      "ja": "未使用　０３９",
+      "en": "Unused 039"
+    },
+    {
+      "id": 40,
+      "ja": "未使用　０４０",
+      "en": "Unused 040"
+    },
+    {
+      "id": 41,
+      "ja": "未使用　０４１",
+      "en": "Unused 041"
+    },
+    {
+      "id": 42,
+      "ja": "未使用　０４２",
+      "en": "Unused 042"
+    },
+    {
+      "id": 43,
+      "ja": "未使用　０４３",
+      "en": "Unused 043"
+    },
+    {
+      "id": 44,
+      "ja": "未使用　０４４",
+      "en": "Unused 044"
+    },
+    {
+      "id": 45,
+      "ja": "未使用　０４５",
+      "en": "Unused 045"
+    },
+    {
+      "id": 46,
+      "ja": "未使用　０４６",
+      "en": "Unused 046"
+    },
+    {
+      "id": 47,
+      "ja": "未使用　０４７",
+      "en": "Unused 047"
+    },
+    {
+      "id": 48,
+      "ja": "未使用　０４８",
+      "en": "Unused 048"
+    },
+    {
+      "id": 49,
+      "ja": "未使用　０４９",
+      "en": "Unused 049"
+    },
+    {
+      "id": 50,
+      "ja": "未使用　０５０",
+      "en": "Unused 050"
+    }
+  ]
+}

@@ -1,0 +1,31 @@
+{
+  "version": 538051347,
+  "unknown": 0,
+  "entries": [
+    {
+      "id": 0,
+      "ja": "<COLOR=0xE60014FF>オーディン</COLOR>を倒せ！",
+      "en": "Defeat <COLOR=0xE60014FF> Odin </COLOR>!"
+    },
+    {
+      "id": 1,
+      "ja": "各地で大量に出現した、<COLOR=0xE60014FF>ミラーモンスター</COLOR>を倒せ！",
+      "en": "Defeat the <COLOR=0xE60014FF> mirror monster </COLOR> that has\nappeared in large numbers in various\nplaces!"
+    },
+    {
+      "id": 2,
+      "ja": "敵をすべて倒して先へ進め！",
+      "en": "Defeat all enemies and advance!"
+    },
+    {
+      "id": 3,
+      "ja": "マップを見ながら、新たに現れた敵のもとへ向かえ！",
+      "en": "While looking at the map, head\ntowards the newly appeared enemy!"
+    },
+    {
+      "id": 4,
+      "ja": "<COLOR=0xE60014FF>オーディン</COLOR>を倒せ！",
+      "en": "Defeat <COLOR=0xE60014FF> Odin </COLOR>!"
+    }
+  ]
+}

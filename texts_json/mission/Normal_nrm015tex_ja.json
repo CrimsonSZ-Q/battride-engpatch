@@ -1,0 +1,311 @@
+{
+  "version": 538051347,
+  "unknown": 0,
+  "entries": [
+    {
+      "id": 0,
+      "ja": "こうなったら、相手になってやる！",
+      "en": "If this happens, I'll be your\nopponent!"
+    },
+    {
+      "id": 1,
+      "ja": "<COLOR=0xE60014FF>龍騎</COLOR>の記憶にはアクセスできたけど、\nすでに記憶の扉を閉じようとしているわ。",
+      "en": "<COLOR=0xE60014FF> Ryuki I was able to access </COLOR>'s\nmemories, but I'm already trying to\nclose the door to my memory."
+    },
+    {
+      "id": 2,
+      "ja": "閉じきる前に<COLOR=0x6EDC00FF>アクセスポイント</COLOR>へ向かいましょう！\n…マップを確認してみて。",
+      "en": "Let's head to <COLOR=0x6EDC00FF> access point </COLOR> before\nit closes! ...Check the map."
+    },
+    {
+      "id": 3,
+      "ja": "龍騎は記憶の檻にとらわれ、\nライダーとしての記憶を失っているわ。",
+      "en": "Ryuki is trapped in a cage of\nmemories, I've lost my memory as a\nrider."
+    },
+    {
+      "id": 4,
+      "ja": "<COLOR=0xE60014FF>龍騎</COLOR>の記憶の奥底へ潜り、\n偽の記憶を打ち破って目覚めさせましょう！",
+      "en": "<COLOR=0xE60014FF> Ryuki Dive deep into the memories\nof </COLOR>, Break through your false\nmemories and wake up!"
+    },
+    {
+      "id": 5,
+      "ja": "04　ミッション開始（汎用）",
+      "en": "04 Mission start (general purpose)"
+    },
+    {
+      "id": 6,
+      "ja": "何とか間に合ったわね。\nさあ、<COLOR=0xE60014FF>龍騎</COLOR>を目覚めさせるわよ！",
+      "en": "Somehow I made it in time.\nNow, let's wake up <COLOR=0xE60014FF> Ryuki </COLOR>!"
+    },
+    {
+      "id": 7,
+      "ja": "気をつけて！\n敵が<COLOR=0xE60014FF>龍騎</COLOR>の目覚めを妨害してくるわ。",
+      "en": "Be careful! Enemies will interfere\nwith the awakening of <COLOR=0xE60014FF> Ryuki </COLOR>."
+    },
+    {
+      "id": 8,
+      "ja": "05 敵軍増援 （汎用）",
+      "en": "05 Enemy reinforcements (general\npurpose)"
+    },
+    {
+      "id": 9,
+      "ja": "全部倒してここを切り抜けましょう！",
+      "en": "Let's defeat them all and get\nthrough this!"
+    },
+    {
+      "id": 10,
+      "ja": "戦う必要なんてないんだって…。",
+      "en": "There's no need to fight..."
+    },
+    {
+      "id": 11,
+      "ja": "記憶の檻に反応があったわ。\nこの調子でがんばりましょう！",
+      "en": "There was a reaction in the memory\ncage. Let's do our best at this\npace!"
+    },
+    {
+      "id": 12,
+      "ja": "敵が<COLOR=0xE60014FF>メモリーポッド</COLOR>を設置して、\n<COLOR=0xE60014FF>龍騎</COLOR>に戦いを強要しているわ。",
+      "en": "The enemy installed <COLOR=0xE60014FF> memory pod </COLOR>,\n<COLOR=0xE60014FF> Ryuki is forcing </COLOR> to fight."
+    },
+    {
+      "id": 13,
+      "ja": "マップを確認しながら、\n<COLOR=0xE60014FF>メモリーポッド</COLOR>をすべて破壊しましょう。",
+      "en": "While checking the map,\nDestroy all <COLOR=0xE60014FF> memory pods </COLOR>."
+    },
+    {
+      "id": 14,
+      "ja": "俺は人を守るためにライダーになったんだ！",
+      "en": "I became a rider to protect people!"
+    },
+    {
+      "id": 15,
+      "ja": "記憶の檻が開きそうよ。\nあとひと押しだわ。",
+      "en": "The cage of memory is about to open.\nJust one more push."
+    },
+    {
+      "id": 16,
+      "ja": "24 対決汎用（汎用）",
+      "en": "24 Confrontation general purpose\n(general purpose)"
+    },
+    {
+      "id": 17,
+      "ja": "08　催事開始（汎用）",
+      "en": "08 Start of event (general purpose)"
+    },
+    {
+      "id": 18,
+      "ja": "<COLOR=0xE60014FF>龍騎</COLOR>の記憶から<COLOR=0xE60014FF>ナイト</COLOR>が生み出されたようね。",
+      "en": "It seems that <COLOR=0xE60014FF> Knight </COLOR> was created\nfrom the memory of <COLOR=0xE60014FF> Ryuki </COLOR>."
+    },
+    {
+      "id": 19,
+      "ja": "<COLOR=0xE60014FF>ナイト</COLOR>を倒して、<COLOR=0xE60014FF>龍騎</COLOR>を目覚めさせないと…。",
+      "en": "I have to defeat <COLOR=0xE60014FF> Knight </COLOR> and wake\nup <COLOR=0xE60014FF> Ryuki </COLOR>..."
+    },
+    {
+      "id": 20,
+      "ja": "人を守る為にライダーになったんだから、\nライダーを守ったっていい！",
+      "en": "I became a Rider to protect people,\nIt's okay to protect the rider!"
+    },
+    {
+      "id": 21,
+      "ja": "記憶の檻の扉が、完全に開いたみたいね。\nさあ、<COLOR=0xE60014FF>龍騎</COLOR>のもとへ向かいましょう！",
+      "en": "It seems like the door to the cage\nof memory has opened completely.\nNow, let's head to <COLOR=0xE60014FF> Ryuki </COLOR>!"
+    },
+    {
+      "id": 22,
+      "ja": "気をつけて！\n敵が<COLOR=0xE60014FF>龍騎</COLOR>の目覚めを妨害してくるわ。",
+      "en": "Be careful! Enemies will interfere\nwith the awakening of <COLOR=0xE60014FF> Ryuki </COLOR>."
+    },
+    {
+      "id": 23,
+      "ja": "05 敵軍増援 （汎用）",
+      "en": "05 Enemy reinforcements (general\npurpose)"
+    },
+    {
+      "id": 24,
+      "ja": "全部倒してここを切り抜けましょう！",
+      "en": "Let's defeat them all and get\nthrough this!"
+    },
+    {
+      "id": 25,
+      "ja": "やっと、答えらしいものが出たかもしんない。",
+      "en": "I think I may have finally found an\nanswer."
+    },
+    {
+      "id": 26,
+      "ja": "<COLOR=0xE60014FF>龍騎</COLOR>を倒しましょう！\n偽の記憶を打ち破って目覚めさせるのよ！",
+      "en": "Let's defeat <COLOR=0xE60014FF> Ryuki </COLOR>! Break through\nthe false memories and wake up!"
+    },
+    {
+      "id": 27,
+      "ja": "03　作戦終盤（汎用）",
+      "en": "03 Final stage of the operation\n(general purpose)"
+    },
+    {
+      "id": 28,
+      "ja": "そんな…、間に合わなかったなんて…。",
+      "en": "It's like... I didn't make it in\ntime..."
+    },
+    {
+      "id": 29,
+      "ja": "27　自分死亡（汎用）",
+      "en": "27 Self-death (general purpose)"
+    },
+    {
+      "id": 30,
+      "ja": "俺は、お前を倒す！！\nそのために今まで戦ってきたんだ！！",
+      "en": "I will defeat you! ! That's what\nI've been fighting for! !"
+    },
+    {
+      "id": 31,
+      "ja": "操られてるから、しょうがないんだろうけど…",
+      "en": "I guess I can't help it because I'm\nbeing manipulated..."
+    },
+    {
+      "id": 32,
+      "ja": "そこまであからさまな敵意向けられると、\nけっこう傷つくよなあ…。",
+      "en": "When faced with such open hostility,\nIt's going to hurt quite a bit..."
+    },
+    {
+      "id": 33,
+      "ja": "いや、それはちょっと…違うんじゃないかなあ…？\nそんなこと言っても、通じないんだろうけど…。",
+      "en": "Well, I guess that's a little\ndifferent...? Even if I say that, it\nprobably won't work..."
+    },
+    {
+      "id": 34,
+      "ja": "とにかく…、君の目を覚ますために、\n戦わせてもらうよ！！",
+      "en": "Anyway...to wake you up,\nI'll let you fight! !"
+    },
+    {
+      "id": 35,
+      "ja": "俺がいったい何したんだよ…！\nって、こんなこと突っ込んでも意味ねえのか…。",
+      "en": "What on earth did I do...! So,\nthere's no point in saying something\nlike this..."
+    },
+    {
+      "id": 36,
+      "ja": "ったく…、人のこと親の仇みたいに言いやがって…。",
+      "en": "So... he talks about people like\nthey're his parents' enemies."
+    },
+    {
+      "id": 37,
+      "ja": "あんたにも目覚めてもらわなきゃ困るんだ。\nさあ、戦おうぜ…！",
+      "en": "I'm in trouble unless you wake up\ntoo. Come on, let's fight...!"
+    },
+    {
+      "id": 38,
+      "ja": "俺を倒すためか…。思い出せよ。お前が本当に\nやりたいのは、そんなことだったか？",
+      "en": "Is it to defeat me? Remember. you\nreally Was that what you wanted to\ndo?"
+    },
+    {
+      "id": 39,
+      "ja": "俺を倒すため…？\n残念ながらお前のその願いが叶うことはない。",
+      "en": "To defeat me...? Unfortunately, your\nwish will never come true."
+    },
+    {
+      "id": 40,
+      "ja": "なんだ、なんだ、いきなり盛り上がりやがって！",
+      "en": "What, why, all of a sudden there's\nso much excitement!"
+    },
+    {
+      "id": 41,
+      "ja": "最初からクライマックスは、\n俺の専売特許だろうが！！",
+      "en": "From the beginning, the climax\nIt's my exclusive patent! !"
+    },
+    {
+      "id": 42,
+      "ja": "あなたの目的は、そんなことではないはずです…。\n僕が今からそれを思い出させてあげますよ。",
+      "en": "That shouldn't be your goal...\nI'll remind you of that from now on."
+    },
+    {
+      "id": 43,
+      "ja": "お前とは一度チームを組んだ仲なんだがな…。\n…もっとも別世界での話だが。",
+      "en": "You and I formed a team once...\n...However, this is a story in a\ndifferent world."
+    },
+    {
+      "id": 44,
+      "ja": "この世界でも俺達は互いに手を握らなきゃ\nいけないんだ。",
+      "en": "Even in this world we have to hold\neach other's hands You can't."
+    },
+    {
+      "id": 45,
+      "ja": "なんだか憎めなさそうなヤツだな。",
+      "en": "He seems like a guy I can't hate."
+    },
+    {
+      "id": 46,
+      "ja": "やっぱり君は…ハーフボイルドなんだね。",
+      "en": "After all, you are...half-boiled."
+    },
+    {
+      "id": 47,
+      "ja": "まあな、そう言うなよ、<COLOR=0x78A0FAFF>フィリップ</COLOR>。\nやるべきことは、キッチリやるつもりだぜ。",
+      "en": "Well, don't say that, <COLOR=0x78A0FAFF> Philip </COLOR>. I'm\ngoing to do exactly what needs to be\ndone."
+    },
+    {
+      "id": 48,
+      "ja": "いこう、<COLOR=0x78A0FAFF>翔太郎</COLOR>！",
+      "en": "Let’s go, <COLOR=0x78A0FAFF> Shotaro </COLOR>!"
+    },
+    {
+      "id": 49,
+      "ja": "ああ！\n<COLOR=0xE60014FF>龍騎</COLOR>…、あんたを救ってみせるぜ！",
+      "en": "Oh!\n<COLOR=0xE60014FF> Ryuki </COLOR>...I'll save you!"
+    },
+    {
+      "id": 50,
+      "ja": "そうか…。　ならば、俺もお前の思いに応え、\n全力で振り切らせてもらう！！",
+      "en": "I see... In that case, I will\nrespond to your thoughts, Let me\nshake it off with all my might! !"
+    },
+    {
+      "id": 51,
+      "ja": "俺を倒してもきっと虚しさが残るだけですよ。\nだから俺は、あなたに倒されるわけにはいかない！",
+      "en": "Even if you defeat me, you'll\nprobably only feel empty. That's why\nI can't let you defeat me!"
+    },
+    {
+      "id": 52,
+      "ja": "俺を倒すために…！？\n本当なら光栄なんだけどさあ、",
+      "en": "To defeat me...! ? I'd be honored if\nit was true, but..."
+    },
+    {
+      "id": 53,
+      "ja": "残念ながら、思い込まされてるだけなのよね、それ。",
+      "en": "Unfortunately, that's just what\nwe've been led to believe."
+    },
+    {
+      "id": 54,
+      "ja": "そんな悲しいこと言わないでくれよ、<COLOR=0xE60014FF>龍騎先輩</COLOR>。\n俺は、あんたともダチになるつもりだぜ？",
+      "en": "Please don't say such sad things, <COLOR=0xE60014FF>\nRyuki-senpai </COLOR>. I'm gonna be a friend\nwith you too, right?"
+    },
+    {
+      "id": 55,
+      "ja": "<COLOR=0x78A0FAFF>仮面ライダーフォーゼ</COLOR>、<COLOR=0x78A0FAFF>如月弦太朗</COLOR>！！\nタイマン張らせてもらうぜ！！",
+      "en": "<COLOR=0x78A0FAFF> Kamen Rider Fourze </COLOR>, <COLOR=0x78A0FAFF> Gentaro\nKisaragi </COLOR>! ! Let me put a tieman on\nyou! !"
+    },
+    {
+      "id": 56,
+      "ja": "それが本当にあんたの望む運命？\nいいや、違うね…。",
+      "en": "Is that really the fate you want?\nNo, that's not true..."
+    },
+    {
+      "id": 57,
+      "ja": "<COLOR=0x78A0FAFF>仮面ライダーメテオ</COLOR>…、お前の運命は、俺が決める！",
+      "en": "<COLOR=0x78A0FAFF> Kamen Rider Meteor </COLOR>...I decide your\nfate!"
+    },
+    {
+      "id": 58,
+      "ja": "本当にそんな事のために戦ってきたのか？\n思い出せよ、あんたの本当の使命を！",
+      "en": "Did you really fight for that?\nRemember your true mission!"
+    },
+    {
+      "id": 59,
+      "ja": "そんなまやかしだらけの人生は…、\nこの俺が食ってやるぜ！！",
+      "en": "A life full of deceit...\nI'll eat it! !"
+    },
+    {
+      "id": 60,
+      "ja": "<COLOR=0xE60014FF>龍騎</COLOR>を倒しましょう！\n偽の記憶を打ち破って目覚めさせるのよ！",
+      "en": "Let's defeat <COLOR=0xE60014FF> Ryuki </COLOR>! Break through\nthe false memories and wake up!"
+    }
+  ]
+}

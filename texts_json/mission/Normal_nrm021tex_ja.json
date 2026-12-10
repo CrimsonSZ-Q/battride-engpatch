@@ -1,0 +1,356 @@
+{
+  "version": 538051347,
+  "unknown": 0,
+  "entries": [
+    {
+      "id": 0,
+      "ja": "邪魔しないでください！",
+      "en": "do not disturb!"
+    },
+    {
+      "id": 1,
+      "ja": "<COLOR=0xE60014FF>キバ</COLOR>は記憶の檻にとらわれ、\nライダーとしての記憶を失っているわ。",
+      "en": "<COLOR=0xE60014FF> Kiva </COLOR> is caught in a cage of\nmemories, I've lost my memory as a\nrider."
+    },
+    {
+      "id": 2,
+      "ja": "<COLOR=0xE60014FF>キバ</COLOR>の記憶の奥底へ潜り、\n偽の記憶を打ち破って目覚めさせましょう！",
+      "en": "<COLOR=0xE60014FF> Kiba Dive into the depths of </COLOR>'s\nmemories, Break through your false\nmemories and wake up!"
+    },
+    {
+      "id": 3,
+      "ja": "04　ミッション開始（汎用）",
+      "en": "04 Mission start (general purpose)"
+    },
+    {
+      "id": 4,
+      "ja": "敵が現れたわ。\n戦って、<COLOR=0xE60014FF>キバ</COLOR>の記憶に呼びかけるのよ！",
+      "en": "An enemy has appeared. Fight and\ncall out to the memories of <COLOR=0xE60014FF> Kiva </COLOR>!"
+    },
+    {
+      "id": 5,
+      "ja": "気をつけて！\n敵が<COLOR=0xE60014FF>キバ</COLOR>の目覚めを妨害してくるわ。",
+      "en": "Be careful! Enemies will interfere\nwith the awakening of <COLOR=0xE60014FF> Kiba </COLOR>."
+    },
+    {
+      "id": 6,
+      "ja": "05 敵軍増援 （汎用）",
+      "en": "05 Enemy reinforcements (general\npurpose)"
+    },
+    {
+      "id": 7,
+      "ja": "全部倒してここを切り抜けましょう！",
+      "en": "Let's defeat them all and get\nthrough this!"
+    },
+    {
+      "id": 8,
+      "ja": "どうして僕はダメなんだろう。",
+      "en": "Why am I no good?"
+    },
+    {
+      "id": 9,
+      "ja": "記憶の檻に反応があったわ。\nこの調子でがんばりましょう！",
+      "en": "There was a reaction in the memory\ncage. Let's do our best at this\npace!"
+    },
+    {
+      "id": 10,
+      "ja": "敵が現れたわ。\n戦って、<COLOR=0xE60014FF>キバ</COLOR>の記憶に呼びかけるのよ！",
+      "en": "An enemy has appeared. Fight and\ncall out to the memories of <COLOR=0xE60014FF> Kiva </COLOR>!"
+    },
+    {
+      "id": 11,
+      "ja": "気をつけて！\n敵が<COLOR=0xE60014FF>キバ</COLOR>の目覚めを妨害してくるわ。",
+      "en": "Be careful! Enemies will interfere\nwith the awakening of <COLOR=0xE60014FF> Kiba </COLOR>."
+    },
+    {
+      "id": 12,
+      "ja": "05 敵軍増援 （汎用）",
+      "en": "05 Enemy reinforcements (general\npurpose)"
+    },
+    {
+      "id": 13,
+      "ja": "全部倒してここを切り抜けましょう！",
+      "en": "Let's defeat them all and get\nthrough this!"
+    },
+    {
+      "id": 14,
+      "ja": "24 対決汎用（汎用）",
+      "en": "24 Confrontation general purpose\n(general purpose)"
+    },
+    {
+      "id": 15,
+      "ja": "08　催事開始（汎用）",
+      "en": "08 Start of event (general purpose)"
+    },
+    {
+      "id": 16,
+      "ja": "<COLOR=0xE60014FF>キバ</COLOR>の記憶から<COLOR=0xE60014FF>ダークキバ</COLOR>が生み出されたようね。",
+      "en": "It seems that <COLOR=0xE60014FF> Dark Kiva </COLOR> was\ncreated from the memory of <COLOR=0xE60014FF> Kiva </COLOR>."
+    },
+    {
+      "id": 17,
+      "ja": "<COLOR=0xE60014FF>ダークキバ</COLOR>を倒して、<COLOR=0xE60014FF>キバ</COLOR>を目覚めさせないと…。",
+      "en": "I have to defeat <COLOR=0xE60014FF> Dark Kiva </COLOR> and\nwake up <COLOR=0xE60014FF> Kiva </COLOR>..."
+    },
+    {
+      "id": 18,
+      "ja": "人は変われる！",
+      "en": "People can change!"
+    },
+    {
+      "id": 19,
+      "ja": "記憶の檻が開きそうよ。\nあとひと押しだわ。",
+      "en": "The cage of memory is about to open.\nJust one more push."
+    },
+    {
+      "id": 20,
+      "ja": "敵が現れたわ。\n戦って、<COLOR=0xE60014FF>キバ</COLOR>の記憶に呼びかけるのよ！",
+      "en": "An enemy has appeared. Fight and\ncall out to the memories of <COLOR=0xE60014FF> Kiva </COLOR>!"
+    },
+    {
+      "id": 21,
+      "ja": "気をつけて！\n敵が<COLOR=0xE60014FF>キバ</COLOR>の目覚めを妨害してくるわ。",
+      "en": "Be careful! Enemies will interfere\nwith the awakening of <COLOR=0xE60014FF> Kiba </COLOR>."
+    },
+    {
+      "id": 22,
+      "ja": "05 敵軍増援 （汎用）",
+      "en": "05 Enemy reinforcements (general\npurpose)"
+    },
+    {
+      "id": 23,
+      "ja": "全部倒してここを切り抜けましょう！",
+      "en": "Let's defeat them all and get\nthrough this!"
+    },
+    {
+      "id": 24,
+      "ja": "24 対決汎用（汎用）",
+      "en": "24 Confrontation general purpose\n(general purpose)"
+    },
+    {
+      "id": 25,
+      "ja": "08　催事開始（汎用）",
+      "en": "08 Start of event (general purpose)"
+    },
+    {
+      "id": 26,
+      "ja": "<COLOR=0xE60014FF>キバ</COLOR>の記憶から<COLOR=0xE60014FF>イクサ</COLOR>が生み出されたようね。",
+      "en": "It seems that <COLOR=0xE60014FF> Ixa </COLOR> was created from\nthe memory of <COLOR=0xE60014FF> Kiba </COLOR>."
+    },
+    {
+      "id": 27,
+      "ja": "<COLOR=0xE60014FF>イクサ</COLOR>を倒して、<COLOR=0xE60014FF>キバ</COLOR>を目覚めさせないと…。",
+      "en": "I have to defeat <COLOR=0xE60014FF> Ixa </COLOR> and wake up <COLOR=0xE60014FF>\nKiba </COLOR>..."
+    },
+    {
+      "id": 28,
+      "ja": "僕は、人間とファンガイアとの架け橋になるんだ！",
+      "en": "I will become the bridge between\nhumans and Fangaia!"
+    },
+    {
+      "id": 29,
+      "ja": "記憶の檻の扉が、完全に開いたみたいね。\nさあ、<COLOR=0xE60014FF>キバ</COLOR>のもとへ向かいましょう！",
+      "en": "It seems like the door to the cage\nof memory has opened completely.\nNow, let's head to <COLOR=0xE60014FF> Kiva </COLOR>!"
+    },
+    {
+      "id": 30,
+      "ja": "みんなのために、負けられないんだ！",
+      "en": "For everyone's sake, I can't lose!"
+    },
+    {
+      "id": 31,
+      "ja": "<COLOR=0xE60014FF>キバ</COLOR>を倒しましょう！\n偽の記憶を打ち破って目覚めさせるのよ！",
+      "en": "Let's defeat <COLOR=0xE60014FF> Kiva </COLOR>! Break through\nthe false memories and wake up!"
+    },
+    {
+      "id": 32,
+      "ja": "03　作戦終盤（汎用）",
+      "en": "03 Final stage of the operation\n(general purpose)"
+    },
+    {
+      "id": 33,
+      "ja": "大変！\n記憶の扉が閉まるわ！！",
+      "en": "It’s hard!\nThe door of memory will close! !"
+    },
+    {
+      "id": 34,
+      "ja": "閉じきる前に<COLOR=0x6EDC00FF>アクセスポイント</COLOR>へ向かいましょう！\n…マップを確認してみて。",
+      "en": "Let's head to <COLOR=0x6EDC00FF> access point </COLOR> before\nit closes! ...Check the map."
+    },
+    {
+      "id": 35,
+      "ja": "そんな…、間に合わなかったなんて…。",
+      "en": "It's like... I didn't make it in\ntime..."
+    },
+    {
+      "id": 36,
+      "ja": "27　自分死亡（汎用）",
+      "en": "27 Self-death (general purpose)"
+    },
+    {
+      "id": 37,
+      "ja": "僕がお前達を倒して…、\nみんなを守ってみせる…！！",
+      "en": "I will defeat you...\nI'll protect everyone...! !"
+    },
+    {
+      "id": 38,
+      "ja": "俺を倒しただけで、みんなが守れるなら\nもっと楽なんだろうけどね。",
+      "en": "If you can protect everyone just by\ndefeating me I guess it would be\neasier."
+    },
+    {
+      "id": 39,
+      "ja": "今、君に倒されてあげる訳にはいかないんだ。",
+      "en": "I can't let you defeat me now."
+    },
+    {
+      "id": 40,
+      "ja": "君も仲間を守りたいのか…。\nだったら、俺が目覚めさせてあげなきゃ！",
+      "en": "Do you also want to protect your\nfriends? Then I have to wake you up!"
+    },
+    {
+      "id": 41,
+      "ja": "だから、倒すべき敵も守るべきヤツもお前が\n見てる今の世界は、全部でたらめなんだよ！！",
+      "en": "Therefore, you are the one who\nshould defeat the enemy and the\nperson who should protect you. The\nworld we see now is all bullshit! !"
+    },
+    {
+      "id": 42,
+      "ja": "俺にも守りたいものはある。だから、お前を倒して\n目を覚まさせてやるぜ！",
+      "en": "There are things I want to protect\ntoo. So I'll beat you I'll wake you\nup!"
+    },
+    {
+      "id": 43,
+      "ja": "ここにはお前が守るものなんてない！\n目を覚ますんだ！！",
+      "en": "There's nothing for you to protect\nhere! Wake up! !"
+    },
+    {
+      "id": 44,
+      "ja": "そっか。君にも守りたいモンがあるんだな…。\nだったら、俺が目覚めさせてやるよ。",
+      "en": "I see. I guess you have something\nyou want to protect too... If so,\nI'll wake you up."
+    },
+    {
+      "id": 45,
+      "ja": "おばあちゃんが言っていた。たとえ世界を敵に\n回しても、守るべきものがある、と。",
+      "en": "Grandma said. Even if the world is\nyour enemy Even if I turn, there is\nsomething I need to protect."
+    },
+    {
+      "id": 46,
+      "ja": "わかんねえヤツだな、どいつもこいつも…！",
+      "en": "I don't know who this guy is...!"
+    },
+    {
+      "id": 47,
+      "ja": "守りてえモンがあるなら、\nとっとと俺に殴られて、目を覚ましやがれ！！",
+      "en": "If there is a emon to protect,\nJust hit me and wake up! !"
+    },
+    {
+      "id": 48,
+      "ja": "お前は、俺を旅へと導いたあいつと\n同じヤツなのか、それとも…。",
+      "en": "You are the one who led me on this\njourney Is it the same guy or..."
+    },
+    {
+      "id": 49,
+      "ja": "いや、そんなことはどうでもいい。\n今はとにかく、お前を目覚めさせるだけだ！",
+      "en": "No, it doesn't matter.\nAll I have to do now is wake you up!"
+    },
+    {
+      "id": 50,
+      "ja": "みんなを守りてえなら、\nここで戦ってもしょうがねえだろ…。",
+      "en": "If you can protect everyone,\nThere's no point in fighting here..."
+    },
+    {
+      "id": 51,
+      "ja": "俺達の守るべきもののためにも、\n帰ろうぜ、それぞれの世界へ！",
+      "en": "For the sake of what we must\nprotect, Let's go back to our\nrespective worlds!"
+    },
+    {
+      "id": 52,
+      "ja": "ホント君って…、ハーフボイルドなんだね。",
+      "en": "You really are...half-boiled."
+    },
+    {
+      "id": 53,
+      "ja": "うっせーな…。\n…あいつの目を覚まさせるためだ。",
+      "en": "It's so annoying...\n...To wake him up."
+    },
+    {
+      "id": 54,
+      "ja": "行くぞ、<COLOR=0x78A0FAFF>フィリップ</COLOR>！",
+      "en": "Let's go, <COLOR=0x78A0FAFF> Philip </COLOR>!"
+    },
+    {
+      "id": 55,
+      "ja": "いこう、<COLOR=0x78A0FAFF>翔太郎</COLOR>！",
+      "en": "Let’s go, <COLOR=0x78A0FAFF> Shotaro </COLOR>!"
+    },
+    {
+      "id": 56,
+      "ja": "<COLOR=0xE60014FF>キバ</COLOR>、あんたを救ってみせるぜ！",
+      "en": "<COLOR=0xE60014FF> Kiba </COLOR>, I'll save you!"
+    },
+    {
+      "id": 57,
+      "ja": "俺を倒して守れる物など、何も有りはしない。",
+      "en": "There's nothing that can defeat me\nand protect me."
+    },
+    {
+      "id": 58,
+      "ja": "本当に何かを守りたいなら、\nおとなしく俺に倒されておくんだな。",
+      "en": "If you really want to protect\nsomething, Just let me take you down\nquietly."
+    },
+    {
+      "id": 59,
+      "ja": "さあ…、振り切るぜ！！",
+      "en": "Now...let's shake it off! !"
+    },
+    {
+      "id": 60,
+      "ja": "俺にも守りたいものがあるんだ…。\nだから、俺も君を倒すよ…！",
+      "en": "There's something I want to protect\ntoo... That's why I'll defeat you\ntoo...!"
+    },
+    {
+      "id": 61,
+      "ja": "みんなを守りたい…か。\n受け取ったぜ、あんたの気持ち！",
+      "en": "I want to protect everyone... huh?\nI received your feelings!"
+    },
+    {
+      "id": 62,
+      "ja": "だから、俺が今からあんたをぶっ倒して、\n目を覚まさせてやるよ、ベイビー！",
+      "en": "So I'm going to beat you up now,\nI'll wake you up, baby!"
+    },
+    {
+      "id": 63,
+      "ja": "そりゃ、大きな間違いだぜ。<COLOR=0xE60014FF>キバ先輩</COLOR>！\n俺達はダチになって、一緒にみんなを守るんだ！",
+      "en": "Well, that's a big mistake. <COLOR=0xE60014FF> Kiba\nSenpai </COLOR>! Let's be niggas and protect\neveryone together!"
+    },
+    {
+      "id": 64,
+      "ja": "<COLOR=0x78A0FAFF>仮面ライダーフォーゼ</COLOR>！\nタイマン張らせてもらうぜ！！",
+      "en": "<COLOR=0x78A0FAFF> Kamen Rider Fourze </COLOR>!\nLet me put a tieman on you! !"
+    },
+    {
+      "id": 65,
+      "ja": "一人で守るには、この世界は広すぎる…。\nだからあいつは『絆』を大切にするんだ！",
+      "en": "This world is too big for one person\nto protect alone... That's why he\nvalues ​​``bonds''!"
+    },
+    {
+      "id": 66,
+      "ja": "<COLOR=0x78A0FAFF>仮面ライダーメテオ</COLOR>…、お前の運命は、俺が決める！",
+      "en": "<COLOR=0x78A0FAFF> Kamen Rider Meteor </COLOR>...I decide your\nfate!"
+    },
+    {
+      "id": 67,
+      "ja": "俺も守ってみせる。\nあんたを含め、みんなの『希望』をな！",
+      "en": "I'll protect you too.\nHope for everyone, including you!"
+    },
+    {
+      "id": 68,
+      "ja": "はぁ？そのみんなってのは、どこにいんだよ？\nいい加減、目を覚ませっての！",
+      "en": "Huh? Where are all of them?\nCome on, wake up!"
+    },
+    {
+      "id": 69,
+      "ja": "<COLOR=0xE60014FF>キバ</COLOR>を倒しましょう！\n偽の記憶を打ち破って目覚めさせるのよ！",
+      "en": "Let's defeat <COLOR=0xE60014FF> Kiva </COLOR>! Break through\nthe false memories and wake up!"
+    }
+  ]
+}

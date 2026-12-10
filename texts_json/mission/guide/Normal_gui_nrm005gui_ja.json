@@ -1,0 +1,51 @@
+{
+  "version": 538051347,
+  "unknown": 0,
+  "entries": [
+    {
+      "id": 0,
+      "ja": "敵をすべて倒して先へ進め！",
+      "en": "Defeat all enemies and advance!"
+    },
+    {
+      "id": 1,
+      "ja": "マップを確認して先へ進め！",
+      "en": "Check the map and proceed!"
+    },
+    {
+      "id": 2,
+      "ja": "<COLOR=0x78A0FAFF>ＮＥＷ電王</COLOR>と協力して、敵をすべて倒せ！",
+      "en": "<COLOR=0x78A0FAFF>NEW Cooperate with Den-O </COLOR> and defeat\nall enemies!"
+    },
+    {
+      "id": 3,
+      "ja": "<COLOR=0x78A0FAFF>ＮＥＷ電王</COLOR>と協力して、<COLOR=0xE60014FF>乱れ童子</COLOR>を倒せ！",
+      "en": "<COLOR=0x78A0FAFF>NEW Cooperate with Den-O </COLOR> to defeat <COLOR=0xE60014FF>\nRandoji </COLOR>!"
+    },
+    {
+      "id": 4,
+      "ja": "<COLOR=0xE60014FF>乱れ童子</COLOR>を追いかけて倒せ！",
+      "en": "<COLOR=0xE60014FF> Chasing and defeating </COLOR>!"
+    },
+    {
+      "id": 5,
+      "ja": "<COLOR=0x78A0FAFF>ＮＥＷ電王</COLOR>は敵の数に押され始めている。\n\n<COLOR=0x78A0FAFF>ＮＥＷ電王</COLOR>が力尽きる前に\n<COLOR=0xE60014FF>モノリス</COLOR>をすべて破壊し、合流しろ！",
+      "en": "<COLOR=0x78A0FAFF>NEW Den-O </COLOR> is starting to be\noverwhelmed by the number of\nenemies.\n\n<COLOR=0x78A0FAFF>NEW Den-O Before </COLOR> runs out of power <COLOR=0xE60014FF>\nMonolith Destroy all </COLOR> and join up!"
+    },
+    {
+      "id": 6,
+      "ja": "<COLOR=0xE60014FF>モノリス</COLOR>をすべて破壊しろ！",
+      "en": "<COLOR=0xE60014FF> Monolith Destroy all </COLOR>!"
+    },
+    {
+      "id": 7,
+      "ja": "マップを確認し、<COLOR=0x78A0FAFF>ＮＥＷ電王</COLOR>と合流しろ！",
+      "en": "Check the map and meet up with <COLOR=0x78A0FAFF>NEW\nDen-O </COLOR>!"
+    },
+    {
+      "id": 8,
+      "ja": "<COLOR=0x78A0FAFF>ＮＥＷ電王</COLOR>と協力して、<COLOR=0xE60014FF>アルビノジョーカー</COLOR>を倒せ！",
+      "en": "<COLOR=0x78A0FAFF>NEW Cooperate with Den-O </COLOR> and defeat\n<COLOR=0xE60014FF> Albino Joker </COLOR>!"
+    }
+  ]
+}

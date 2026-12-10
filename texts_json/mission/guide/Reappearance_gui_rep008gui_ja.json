@@ -1,0 +1,26 @@
+{
+  "version": 538051347,
+  "unknown": 0,
+  "entries": [
+    {
+      "id": 0,
+      "ja": "敵をすべて倒せ！",
+      "en": "Defeat all enemies!"
+    },
+    {
+      "id": 1,
+      "ja": "フィールド上に次元の歪みが出現した。\n\n時間内に次元の歪みのもとへと辿り着け！",
+      "en": "A dimensional distortion appeared on\nthe field.\n\nReach the source of the dimensional\ndistortion within the time!"
+    },
+    {
+      "id": 2,
+      "ja": "時間内に次元の歪みのもとへ急げ！",
+      "en": "Hurry to the source of the\ndimensional distortion before the\ntime runs out!"
+    },
+    {
+      "id": 3,
+      "ja": "<COLOR=0xE60014FF>アルビノレオイマジン</COLOR>を倒せ！",
+      "en": "Defeat <COLOR=0xE60014FF> Albino Leo Imagine </COLOR>!"
+    }
+  ]
+}

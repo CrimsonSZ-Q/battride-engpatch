@@ -1,0 +1,76 @@
+{
+  "version": 538051347,
+  "unknown": 0,
+  "entries": [
+    {
+      "id": 0,
+      "ja": "<COLOR=0x78A0FAFF>ガタック</COLOR>が多数のワームに囲まれ、窮地に陥っている。<COLOR=0x78A0FAFF>\n\nガタック</COLOR>の体力が尽きる前に、急いで援護に向かえ！",
+      "en": "<COLOR=0x78A0FAFF> Gatack </COLOR> is surrounded by many worms\nand is in a predicament. <COLOR=0x78A0FAFF>\n\nHurry up and help Gatack </COLOR> before his\nstamina runs out!"
+    },
+    {
+      "id": 1,
+      "ja": "<COLOR=0x78A0FAFF>ガタック</COLOR>のもとへ急げ！",
+      "en": "<COLOR=0x78A0FAFF> Gatack Hurry to </COLOR>!"
+    },
+    {
+      "id": 2,
+      "ja": "<COLOR=0x78A0FAFF>ガタック</COLOR>を守りながら戦え！",
+      "en": "<COLOR=0x78A0FAFF> Gatack Fight while protecting </COLOR>!"
+    },
+    {
+      "id": 3,
+      "ja": "マップを確認しながら先へ進め！",
+      "en": "Proceed forward while checking the\nmap!"
+    },
+    {
+      "id": 4,
+      "ja": "敵をすべて倒し、先へ急げ！",
+      "en": "Defeat all enemies and rush forward!"
+    },
+    {
+      "id": 5,
+      "ja": "マップを確認しながら先へ進め！",
+      "en": "Proceed forward while checking the\nmap!"
+    },
+    {
+      "id": 6,
+      "ja": "<COLOR=0xE60014FF>カッシスワーム</COLOR>を倒せ！",
+      "en": "<COLOR=0xE60014FF> Cassis Swarm Defeat </COLOR>!"
+    },
+    {
+      "id": 7,
+      "ja": "ZECTが基地ごと爆破しようとしている。\n\n爆破される前に、<COLOR=0xE60014FF>カッシスワーム</COLOR>を探しだせ！",
+      "en": "ZECT is about to blow up the entire\nbase.\n\nFind <COLOR=0xE60014FF> Cassis Swarm </COLOR> before it blows\nup!"
+    },
+    {
+      "id": 8,
+      "ja": "時間内に<COLOR=0xE60014FF>カッシスワーム</COLOR>を探し出せ！",
+      "en": "Find <COLOR=0xE60014FF> Cassis Swarm </COLOR> within the time!"
+    },
+    {
+      "id": 9,
+      "ja": "敵をすべて倒し、先へ急げ！",
+      "en": "Defeat all enemies and rush forward!"
+    },
+    {
+      "id": 10,
+      "ja": "時間内に<COLOR=0xE60014FF>カッシスワーム</COLOR>を探し出せ！",
+      "en": "Find <COLOR=0xE60014FF> Cassis Swarm </COLOR> within the time!"
+    },
+    {
+      "id": 11,
+      "ja": "時間内に敵をすべて倒し、先へ急げ！",
+      "en": "Defeat all enemies within the time\nand rush forward!"
+    },
+    {
+      "id": 12,
+      "ja": "<COLOR=0xE60014FF>カッシスワーム</COLOR>のもとへ急げ！",
+      "en": "<COLOR=0xE60014FF> Cassis Swarm Hurry to </COLOR>!"
+    },
+    {
+      "id": 13,
+      "ja": "<COLOR=0xE60014FF>カッシスワーム</COLOR>を倒せ！",
+      "en": "<COLOR=0xE60014FF> Cassis Swarm Defeat </COLOR>!"
+    }
+  ]
+}

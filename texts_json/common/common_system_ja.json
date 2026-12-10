@@ -1,0 +1,186 @@
+{
+  "version": 538051347,
+  "unknown": 0,
+  "entries": [
+    {
+      "id": 0,
+      "ja": "ゲームデータが壊れています。\nゲームを終了して、仮面ライダー バトライド・ウォーのゲームデータの削除を行ってください。",
+      "en": "Game data is corrupted.\nPlease quit the game and delete the Kamen Rider: Battride War game data."
+    },
+    {
+      "id": 1,
+      "ja": "ゲームデータのアクセスに失敗しました。\nゲームを終了して、仮面ライダー バトライド・ウォーのゲームデータの削除を行ってください。",
+      "en": "Failed to access game data.\nPlease quit the game and delete the Kamen Rider: Battride War game data."
+    },
+    {
+      "id": 2,
+      "ja": "仮面ライダー バトライド・ウォーをプレイするには、本ゲームのゲームデータを\nPlayStation\ue0103本体のハードディスクにインストールする必要があります。",
+      "en": "To play Kamen Rider: Battride War, game data\nmust be installed on the PlayStation\ue0103 system storage."
+    },
+    {
+      "id": 3,
+      "ja": "データの書き込み中はHDD アクセスランプが点滅します。\nその間はPlayStation\ue0103本体の電源を切らないでください。",
+      "en": "The HDD access indicator will flash while writing data.\nDo not turn off the PlayStation\ue0103 system during this time."
+    },
+    {
+      "id": 4,
+      "ja": "仮面ライダー バトライド・ウォーをインストール中です。\nインストール中はPlayStation\ue0103本体の電源を切らないでください。",
+      "en": "Installing Kamen Rider: Battride War.\nDo not turn off the PlayStation\ue0103 system while installing."
+    },
+    {
+      "id": 5,
+      "ja": "仮面ライダー バトライド・ウォーのインストールが完了しました。",
+      "en": "Kamen Rider: Battride War installation completed."
+    },
+    {
+      "id": 6,
+      "ja": "ゲームデータをインストール中にエラーが発生しました。\nゲームを終了してください。",
+      "en": "An error occurred while installing game data.\nPlease quit the game."
+    },
+    {
+      "id": 7,
+      "ja": "ハードディスクの空き容量が不足しています。\n空き容量があと（ゲームデータの容量）B以上必要です。",
+      "en": "Insufficient free space on system storage.\nAt least (game data size) B more free space is required."
+    },
+    {
+      "id": 8,
+      "ja": "ゲームを終了して、ハードディスクの空き容量を確保してください。",
+      "en": "Please quit the game and free up storage space."
+    },
+    {
+      "id": 9,
+      "ja": "システムチェック中です。",
+      "en": "Checking system..."
+    },
+    {
+      "id": 10,
+      "ja": "トロフィーデータをインストール中です。\nインストール中はPlayStation\ue0103本体の電源を切らないでください。",
+      "en": "Installing trophy data.\nDo not turn off the PlayStation\ue0103 system while installing."
+    },
+    {
+      "id": 11,
+      "ja": "トロフィーデータをチェック中です。",
+      "en": "Checking trophy data..."
+    },
+    {
+      "id": 12,
+      "ja": "仮面ライダー バトライド・ウォーはオートセーブに対応しています。\nオートセーブ中にはHDDアクセスランプが点滅しますので、\nその間は PlayStation\ue0103本体の電源を切らないでください。",
+      "en": "Kamen Rider: Battride War supports auto-save.\nThe HDD indicator will flash while auto-saving.\nDo not turn off the PlayStation\ue0103 system during this time."
+    },
+    {
+      "id": 13,
+      "ja": "セーブデータチェック中・",
+      "en": "Checking save data."
+    },
+    {
+      "id": 14,
+      "ja": "セーブデータチェック中・・",
+      "en": "Checking save data.."
+    },
+    {
+      "id": 15,
+      "ja": "セーブデータチェック中・・・",
+      "en": "Checking save data..."
+    },
+    {
+      "id": 16,
+      "ja": "セーブデータチェック中・・・・",
+      "en": "Checking save data...."
+    },
+    {
+      "id": 17,
+      "ja": "セーブデータへのアクセスに失敗しました。\nセーブデータが破損している可能性があります。\n破損しているセーブデータを削除してください。",
+      "en": "Failed to access save data.\nThe save data may be corrupted.\nPlease delete the corrupted save data."
+    },
+    {
+      "id": 18,
+      "ja": "セーブデータのユーザーIDが一致しませんでした。\nユーザーが一致しないセーブデータを削除することをお勧めします。",
+      "en": "The save data user ID does not match.\nIt is recommended to delete save data that does not match the user."
+    },
+    {
+      "id": 19,
+      "ja": "セーブデータへのアクセスに失敗しました。\nハードディスクが損傷している可能性があります。",
+      "en": "Failed to access save data.\nThe storage drive may be damaged."
+    },
+    {
+      "id": 20,
+      "ja": "再度セーブデータのロードを行います。",
+      "en": "Retrying save data load."
+    },
+    {
+      "id": 21,
+      "ja": "セーブデータが見つかりませんでした。\n新規セーブデータを作成します。",
+      "en": "No save data found.\nCreating new save data."
+    },
+    {
+      "id": 22,
+      "ja": "セーブデータを作成しています・",
+      "en": "Creating save data."
+    },
+    {
+      "id": 23,
+      "ja": "セーブデータを作成しています・・",
+      "en": "Creating save data.."
+    },
+    {
+      "id": 24,
+      "ja": "セーブデータを作成しています・・・",
+      "en": "Creating save data..."
+    },
+    {
+      "id": 25,
+      "ja": "セーブデータを作成しています・・・・",
+      "en": "Creating save data...."
+    },
+    {
+      "id": 26,
+      "ja": "セーブデータの作成が終了しました。",
+      "en": "Save data creation completed."
+    },
+    {
+      "id": 27,
+      "ja": "セーブデータの作成に失敗しました。\nハードディスクが損傷している可能性があります。",
+      "en": "Failed to create save data.\nThe storage drive may be damaged."
+    },
+    {
+      "id": 28,
+      "ja": "再度セーブデータの作成を行います。",
+      "en": "Retrying save data creation."
+    },
+    {
+      "id": 29,
+      "ja": "ゲームを終了させるか\n再度セーブデータのロードを行ってください。",
+      "en": "Please quit the game\nor retry loading save data."
+    },
+    {
+      "id": 30,
+      "ja": "ゲームを終了させるか\n再度セーブデータの作成を行ってください。",
+      "en": "Please quit the game\nor retry creating save data."
+    },
+    {
+      "id": 31,
+      "ja": "セーブデータへのアクセスに失敗しました。",
+      "en": "Failed to access save data."
+    },
+    {
+      "id": 32,
+      "ja": "セーブデータの作成に失敗しました。\nハードディスクの空き容量が不足しています。\n空き容量があと",
+      "en": "Failed to create save data.\nInsufficient free storage space.\nAt least "
+    },
+    {
+      "id": 33,
+      "ja": "B以上必要です。\nゲームを終了して、ハードディスクの空き容量を確保してください。",
+      "en": "B more is required.\nPlease quit the game and free up storage space."
+    },
+    {
+      "id": 34,
+      "ja": "このセーブデータは他のユーザーが作成したものです。\nこのセーブデータを使用してゲームを続けると\n以降のトロフィーが獲得できなくなります。",
+      "en": "This save data was created by another user.\nIf you continue using this save data,\nyou will not be able to earn trophies."
+    },
+    {
+      "id": 35,
+      "ja": "トロフィーを再度獲得するには、ゲームを一度終了し\n他のユーザーが作成していないセーブデータを使うか\n新規でゲームを開始する必要があります。",
+      "en": "To earn trophies again, quit the game and use\nsave data created by your user or start a new game."
+    }
+  ]
+}

@@ -1,0 +1,36 @@
+{
+  "version": 538051347,
+  "unknown": 0,
+  "entries": [
+    {
+      "id": 0,
+      "ja": "くっ！　ここは退かせてもらいます。",
+      "en": "Damn it!　I have to leave here."
+    },
+    {
+      "id": 1,
+      "ja": "やろう！　逃げやがった！",
+      "en": "Let's do it! He ran away!"
+    },
+    {
+      "id": 2,
+      "ja": "あいつとはいずれまた戦う事になるわ。ひとまず、戻りましょう。",
+      "en": "I'll have to fight him again\nsomeday. For now, let's go back."
+    },
+    {
+      "id": 3,
+      "ja": "ケッ！　ものたりねえぜ！",
+      "en": "Keh! It's not worth it!"
+    },
+    {
+      "id": 4,
+      "ja": "おりゃ！",
+      "en": "Here we go!"
+    },
+    {
+      "id": 5,
+      "ja": "ぐあ！",
+      "en": "Guah!"
+    }
+  ]
+}

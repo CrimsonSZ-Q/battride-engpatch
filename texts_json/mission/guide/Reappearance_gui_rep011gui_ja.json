@@ -1,0 +1,51 @@
+{
+  "version": 538051347,
+  "unknown": 0,
+  "entries": [
+    {
+      "id": 0,
+      "ja": "<COLOR=0xE60014FF>ウェザー・ドーパント</COLOR>を倒せ！",
+      "en": "Defeat <COLOR=0xE60014FF> Weather Dopant </COLOR>!"
+    },
+    {
+      "id": 1,
+      "ja": "<COLOR=0x78A0FAFF>アクセル</COLOR>を追いかけろ！",
+      "en": "Chase <COLOR=0x78A0FAFF> Axel </COLOR>!"
+    },
+    {
+      "id": 2,
+      "ja": "敵をすべて倒して先へ進め！",
+      "en": "Defeat all enemies and advance!"
+    },
+    {
+      "id": 3,
+      "ja": "<COLOR=0x78A0FAFF>アクセル</COLOR>は<COLOR=0xE60014FF>ウェザー・ドーパント</COLOR>と戦っている。<COLOR=0x78A0FAFF>\n\nアクセル</COLOR>の体力が尽きる前に、急いで援護に向かえ！",
+      "en": "<COLOR=0x78A0FAFF> accelerator </COLOR> is fighting <COLOR=0xE60014FF> weather\ndopant </COLOR>. <COLOR=0x78A0FAFF>\n\nHurry up and help Axel </COLOR> before his\nstamina runs out!"
+    },
+    {
+      "id": 4,
+      "ja": "<COLOR=0x78A0FAFF>アクセル</COLOR>の体力が尽きる前に、急いで援護に向かえ！",
+      "en": "Hurry up and help <COLOR=0x78A0FAFF> Axel </COLOR> before his\nstamina runs out!"
+    },
+    {
+      "id": 5,
+      "ja": "<COLOR=0xE60014FF>ウェザー・ドーパント</COLOR>が遠くから気象攻撃を仕掛けてきた。\n\n気象攻撃の予兆を察知し、避けながら進め！",
+      "en": "<COLOR=0xE60014FF> Weather Dopant </COLOR> launched a weather\nattack from a distance.\n\nDetect the signs of weather attacks\nand proceed while avoiding them!"
+    },
+    {
+      "id": 6,
+      "ja": "敵をすべて倒して先へ進め！",
+      "en": "Defeat all enemies and advance!"
+    },
+    {
+      "id": 7,
+      "ja": "敵をすべて倒して先へ進め！",
+      "en": "Defeat all enemies and advance!"
+    },
+    {
+      "id": 8,
+      "ja": "<COLOR=0xE60014FF>ウェザー・ドーパント</COLOR>を倒せ！",
+      "en": "Defeat <COLOR=0xE60014FF> Weather Dopant </COLOR>!"
+    }
+  ]
+}

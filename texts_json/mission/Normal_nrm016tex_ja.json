@@ -1,0 +1,291 @@
+{
+  "version": 538051347,
+  "unknown": 0,
+  "entries": [
+    {
+      "id": 0,
+      "ja": "ったく！俺には俺の都合ってもんがあるってのに！",
+      "en": "Taku! Even though I have things that\nare convenient for me!"
+    },
+    {
+      "id": 1,
+      "ja": "<COLOR=0xE60014FF>ファイズ</COLOR>の記憶にはアクセスできたけど、\nすでに記憶の扉を閉じようとしているわ。",
+      "en": "<COLOR=0xE60014FF> Faiz I was able to access </COLOR>'s\nmemories, but I'm already trying to\nclose the door to my memory."
+    },
+    {
+      "id": 2,
+      "ja": "閉じきる前に<COLOR=0x6EDC00FF>アクセスポイント</COLOR>へ向かいましょう！\n…マップを確認してみて。",
+      "en": "Let's head to <COLOR=0x6EDC00FF> access point </COLOR> before\nit closes! ...Check the map."
+    },
+    {
+      "id": 3,
+      "ja": "<COLOR=0xE60014FF>ファイズ</COLOR>は記憶の檻にとらわれ、\nライダーとしての記憶を失っているわ。",
+      "en": "<COLOR=0xE60014FF> Faiz </COLOR> is caught in a cage of\nmemory, I've lost my memory as a\nrider."
+    },
+    {
+      "id": 4,
+      "ja": "<COLOR=0xE60014FF>ファイズ</COLOR>の記憶の奥底へ潜り、\n偽の記憶を打ち破って目覚めさせましょう！",
+      "en": "<COLOR=0xE60014FF> Faiz Dive deep into the memories of\n</COLOR>, Break through your false memories\nand wake up!"
+    },
+    {
+      "id": 5,
+      "ja": "04　ミッション開始（汎用）",
+      "en": "04 Mission start (general purpose)"
+    },
+    {
+      "id": 6,
+      "ja": "何とか間に合ったわね。\nさあ、<COLOR=0xE60014FF>ファイズ</COLOR>を目覚めさせるわよ！",
+      "en": "Somehow I made it in time.\nNow, let's wake up <COLOR=0xE60014FF> Faiz </COLOR>!"
+    },
+    {
+      "id": 7,
+      "ja": "敵が<COLOR=0xE60014FF>メモリーポッド</COLOR>を設置して、\n<COLOR=0xE60014FF>ファイズ</COLOR>に戦いを強要しているわ。",
+      "en": "The enemy installed <COLOR=0xE60014FF> memory pod </COLOR>,\n<COLOR=0xE60014FF> Faiz is forcing </COLOR> to fight."
+    },
+    {
+      "id": 8,
+      "ja": "マップを確認しながら、\n<COLOR=0xE60014FF>メモリーポッド</COLOR>をすべて破壊しましょう。",
+      "en": "While checking the map,\nDestroy all <COLOR=0xE60014FF> memory pods </COLOR>."
+    },
+    {
+      "id": 9,
+      "ja": "おいおい、冗談じゃないぜ。",
+      "en": "Hey, I'm not kidding."
+    },
+    {
+      "id": 10,
+      "ja": "記憶の檻に反応があったわ。\nこの調子でがんばりましょう！",
+      "en": "There was a reaction in the memory\ncage. Let's do our best at this\npace!"
+    },
+    {
+      "id": 11,
+      "ja": "敵が現れたわ。\n戦って、<COLOR=0xE60014FF>ファイズ</COLOR>の記憶に呼びかけるのよ！",
+      "en": "An enemy has appeared. Fight and\ncall upon the memories of <COLOR=0xE60014FF> Faiz </COLOR>!"
+    },
+    {
+      "id": 12,
+      "ja": "気をつけて！\n敵が<COLOR=0xE60014FF>ファイズ</COLOR>の目覚めを妨害してくるわ。",
+      "en": "Be careful! Enemies will interfere\nwith the awakening of <COLOR=0xE60014FF> Faiz </COLOR>."
+    },
+    {
+      "id": 13,
+      "ja": "05 敵軍増援 （汎用）",
+      "en": "05 Enemy reinforcements (general\npurpose)"
+    },
+    {
+      "id": 14,
+      "ja": "全部倒してここを切り抜けましょう！",
+      "en": "Let's defeat them all and get\nthrough this!"
+    },
+    {
+      "id": 15,
+      "ja": "24 対決汎用（汎用）",
+      "en": "24 Confrontation general purpose\n(general purpose)"
+    },
+    {
+      "id": 16,
+      "ja": "08　催事開始（汎用）",
+      "en": "08 Start of event (general purpose)"
+    },
+    {
+      "id": 17,
+      "ja": "<COLOR=0xE60014FF>ファイズ</COLOR>の記憶から<COLOR=0xE60014FF>カイザ</COLOR>が生み出されたようね。",
+      "en": "It seems that <COLOR=0xE60014FF> Kaiza </COLOR> was created\nfrom the memory of <COLOR=0xE60014FF> Faiz </COLOR>."
+    },
+    {
+      "id": 18,
+      "ja": "<COLOR=0xE60014FF>カイザ</COLOR>を倒して、<COLOR=0xE60014FF>ファイズ</COLOR>を目覚めさせないと…。",
+      "en": "I have to defeat <COLOR=0xE60014FF> Kaiza </COLOR> and wake up\n<COLOR=0xE60014FF> Faiz </COLOR>..."
+    },
+    {
+      "id": 19,
+      "ja": "俺には夢がない。けど、夢を守る事はできる！",
+      "en": "I have no dreams. But you can\nprotect your dreams!"
+    },
+    {
+      "id": 20,
+      "ja": "記憶の檻の扉が、完全に開いたみたいね。\nさあ、<COLOR=0xE60014FF>ファイズ</COLOR>のもとへ向かいましょう！",
+      "en": "It seems like the door to the cage\nof memory has opened completely.\nNow, let's head to <COLOR=0xE60014FF> Faiz </COLOR>!"
+    },
+    {
+      "id": 21,
+      "ja": "俺は戦う。人間として。ファイズとして。",
+      "en": "I will fight. As a human being. As\nFaiz."
+    },
+    {
+      "id": 22,
+      "ja": "<COLOR=0xE60014FF>ファイズ</COLOR>を倒しましょう！\n偽の記憶を打ち破って目覚めさせるのよ！",
+      "en": "Let's defeat <COLOR=0xE60014FF> Faiz </COLOR>! Break through\nthe false memories and wake up!"
+    },
+    {
+      "id": 23,
+      "ja": "03　作戦終盤（汎用）",
+      "en": "03 Final stage of the operation\n(general purpose)"
+    },
+    {
+      "id": 24,
+      "ja": "そんな…、間に合わなかったなんて…。",
+      "en": "It's like... I didn't make it in\ntime..."
+    },
+    {
+      "id": 25,
+      "ja": "27　自分死亡（汎用）",
+      "en": "27 Self-death (general purpose)"
+    },
+    {
+      "id": 26,
+      "ja": "お前は…、俺が倒す！！",
+      "en": "You...I will defeat you! !"
+    },
+    {
+      "id": 27,
+      "ja": "本当は君も戦いたくないんだろ？でも、俺達は\n戦わなきゃならないんだ。元の世界に戻るために！",
+      "en": "You don't really want to fight, do\nyou? But we I have to fight. To\nreturn to my original world!"
+    },
+    {
+      "id": 28,
+      "ja": "君も本当は、戦いが好きなタイプじゃないだろ？\n…だから戦って、俺が目覚めさせてあげるよ。",
+      "en": "You're not really the type who likes\nfighting, are you? ...So fight and\nI'll wake you up."
+    },
+    {
+      "id": 29,
+      "ja": "いきなりかよ！\nもうちょっと会話らしい会話ねえのか？",
+      "en": "Suddenly! Isn't this a bit more of a\nconversation?"
+    },
+    {
+      "id": 30,
+      "ja": "思い出せ！\nお前にも守るべき世界があるはずだろ！！",
+      "en": "Remember! You must have a world to\nprotect too! !"
+    },
+    {
+      "id": 31,
+      "ja": "苦しいよな。\nお互い、望まない戦いを強いられるってのは。",
+      "en": "It's painful. Both of us are forced\ninto a fight we don't want."
+    },
+    {
+      "id": 32,
+      "ja": "それでも、俺達は戦わなきゃならないんだ。\n元の世界に戻るために…！",
+      "en": "Still, we have to fight.\nTo return to my original world...!"
+    },
+    {
+      "id": 33,
+      "ja": "おばあちゃんが言っていた。俺は世界の中心だと…。\nだから、お前も俺が救ってやる。",
+      "en": "Grandma said. I'm the center of the\nworld... So I'll save you too."
+    },
+    {
+      "id": 34,
+      "ja": "<COLOR=0x78A0FAFF>良太郎</COLOR>を元の世界に戻してやるためには、\nてめえらの力も必要なんだとよ…。",
+      "en": "<COLOR=0x78A0FAFF> RyotaroIn order to return </COLOR> to its\noriginal world, I think we need more\nstrength..."
+    },
+    {
+      "id": 35,
+      "ja": "だから、俺は全力でてめえを叩き起こす！！",
+      "en": "That's why I'll do my best to wake\nTemee up! !"
+    },
+    {
+      "id": 36,
+      "ja": "倒されませんよ…。僕の大切な記憶を\n守るために…！そして、あなたのためにも…！",
+      "en": "You won't be defeated... my precious\nmemories To protect...! And for you\ntoo...!"
+    },
+    {
+      "id": 37,
+      "ja": "あの世界でのお前は、大切な人の夢を守るため\n戦っていた。この世界のお前はどうなんだ？",
+      "en": "In that world, you were there to\nprotect the dreams of your loved\nones. They were fighting. What about\nyou in this world?"
+    },
+    {
+      "id": 38,
+      "ja": "随分、愛想のねえやつだな…。",
+      "en": "He's quite an unfriendly person..."
+    },
+    {
+      "id": 39,
+      "ja": "検索、「<COLOR=0xE60014FF>仮面ライダーファイズ</COLOR>」\n君に関してはすべて知り終えたよ。",
+      "en": "Search, \"<COLOR=0xE60014FF> Kamen Rider Faiz </COLOR>\"\nI've learned everything about you."
+    },
+    {
+      "id": 40,
+      "ja": "興味深いね…。",
+      "en": "Interesting..."
+    },
+    {
+      "id": 41,
+      "ja": "あまりプライバシーまで踏み込むなよ。\n人にはそれぞれいろんな事情があるんだ。",
+      "en": "Don't invade privacy too much. Each\nperson has different circumstances."
+    },
+    {
+      "id": 42,
+      "ja": "いこう、<COLOR=0x78A0FAFF>翔太郎</COLOR>！",
+      "en": "Let’s go, <COLOR=0x78A0FAFF> Shotaro </COLOR>!"
+    },
+    {
+      "id": 43,
+      "ja": "ったく…、相変わらずマイペースだな。\nつきあうこっちの身にもなれってんだ…。",
+      "en": "I guess...it's still my own pace. I\nwant to put myself in the shoes of\nsomeone I hang out with..."
+    },
+    {
+      "id": 44,
+      "ja": "まあいいや…。\n<COLOR=0xE60014FF>ファイズ</COLOR>、あんたを救ってみせるぜ！",
+      "en": "Oh well...\n<COLOR=0xE60014FF> Faiz </COLOR>, I'll save you!"
+    },
+    {
+      "id": 45,
+      "ja": "倒されはせんっ…！！\n所長が待ってるからな…。",
+      "en": "I won't be defeated...! !\nThe director is waiting..."
+    },
+    {
+      "id": 46,
+      "ja": "俺のことを待ってる人がいるように、\nあなたのことを待ってる人もいるはずです。",
+      "en": "Like there's someone waiting for me,\nThere must be someone waiting for\nyou."
+    },
+    {
+      "id": 47,
+      "ja": "だから…、負けませんよ、俺は！",
+      "en": "So...I won't lose!"
+    },
+    {
+      "id": 48,
+      "ja": "それで終わり…？\nせめてもうちょっと意気込みとかさあ…。",
+      "en": "Is that the end...? At least have a\nlittle more enthusiasm..."
+    },
+    {
+      "id": 49,
+      "ja": "…まあ、いっか。\n幾ら語り合っても本心じゃないもんな！",
+      "en": "…Well, I guess. No matter how much\nwe talk, we don't really mean it!"
+    },
+    {
+      "id": 50,
+      "ja": "倒されるわけにはいかねえ。\n<COLOR=0xE60014FF>ファイズ先輩</COLOR>…、俺はあんたともダチになるからな！",
+      "en": "I can't afford to be defeated. <COLOR=0xE60014FF> Faiz\nSenpai </COLOR>...I'll be friends with you\ntoo!"
+    },
+    {
+      "id": 51,
+      "ja": "<COLOR=0x8DB4E2FF>仮</COLOR><COLOR=0x78A0FAFF>面ライダーフォーゼ</COLOR>、<COLOR=0x78A0FAFF>如月弦太朗</COLOR>！\nタイマン張らせてもらうぜ！！",
+      "en": "<COLOR=0x8DB4E2FF> Temporary </COLOR><COLOR=0x78A0FAFF> Rider Fourze </COLOR>, <COLOR=0x78A0FAFF> Gentaro\nKisaragi </COLOR>! Let me put a tieman on\nyou! !"
+    },
+    {
+      "id": 52,
+      "ja": "倒れるかどうかは、俺が決めることだ。\nそして…！",
+      "en": "It's up to me to decide whether I\nwill fall or not. and…!"
+    },
+    {
+      "id": 53,
+      "ja": "お前の運命は、俺が決める！！\nホゥワチャーッ！！！",
+      "en": "I decide your fate! !\nWhatcha! ! !"
+    },
+    {
+      "id": 54,
+      "ja": "倒されやしない！\nあんたのためにもな！！",
+      "en": "I won't be defeated!\nFor you too! !"
+    },
+    {
+      "id": 55,
+      "ja": "クーッ、面白ぇっ！\n食うか食われるか、勝負だっ！！",
+      "en": "Coo, that's interesting!\nEat or be eaten, it's a game! !"
+    },
+    {
+      "id": 56,
+      "ja": "<COLOR=0xE60014FF>ファイズ</COLOR>を倒しましょう！\n偽の記憶を打ち破って目覚めさせるのよ！",
+      "en": "Let's defeat <COLOR=0xE60014FF> Faiz </COLOR>! Break through\nthe false memories and wake up!"
+    }
+  ]
+}

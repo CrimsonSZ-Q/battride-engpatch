@@ -1,0 +1,416 @@
+{
+  "version": 538051347,
+  "unknown": 0,
+  "entries": [
+    {
+      "id": 0,
+      "ja": "<COLOR=0xE60014FF>スーパーアポロガイス</COLOR><COLOR=0xFF0000FF>ト</COLOR>が\n決闘を申し込んできたわ。",
+      "en": "<COLOR=0xE60014FF> Super Apollo Geis </COLOR> <COLOR=0xFF0000FF> </COLOR>\nI've challenged you to a duel."
+    },
+    {
+      "id": 1,
+      "ja": "この先で待ち構えているそうよ。\n先へ進みましょう。",
+      "en": "Looks like it's waiting for you\nright here. Let's move on."
+    },
+    {
+      "id": 2,
+      "ja": "罠！？\n閉じ込められてしまったみたいね。",
+      "en": "Trap! ?\nLooks like you're trapped."
+    },
+    {
+      "id": 3,
+      "ja": "キシャーッ！！",
+      "en": "Kisha! !"
+    },
+    {
+      "id": 4,
+      "ja": "俺は負けない！",
+      "en": "I won't lose!"
+    },
+    {
+      "id": 5,
+      "ja": "ったく。次から次に…。",
+      "en": "A lot. One after another..."
+    },
+    {
+      "id": 6,
+      "ja": "彼らは、<COLOR=0xE60014FF>乱れ童子</COLOR>に<COLOR=0xE60014FF>ホースオルフェノク</COLOR>…。\nくるわ！気をつけて！！",
+      "en": "They are <COLOR=0xE60014FF> Random Doji </COLOR>, <COLOR=0xE60014FF> Horse\nOrphnoch </COLOR>... Come on! be careful! !"
+    },
+    {
+      "id": 7,
+      "ja": "08　催事発生（汎用）",
+      "en": "08 Event occurrence (general\npurpose)"
+    },
+    {
+      "id": 8,
+      "ja": "罠！？\n閉じ込められてしまったみたいね。",
+      "en": "Trap! ?\nLooks like you're trapped."
+    },
+    {
+      "id": 9,
+      "ja": "キシャーッ！！",
+      "en": "Kisha! !"
+    },
+    {
+      "id": 10,
+      "ja": "俺は負けない！",
+      "en": "I won't lose!"
+    },
+    {
+      "id": 11,
+      "ja": "彼らは、<COLOR=0xE60014FF>乱れ童子</COLOR>に<COLOR=0xE60014FF>ホースオルフェノク</COLOR>…。\nくるわ！気をつけて！！",
+      "en": "They are <COLOR=0xE60014FF> Random Doji </COLOR>, <COLOR=0xE60014FF> Horse\nOrphnoch </COLOR>... Come on! be careful! !"
+    },
+    {
+      "id": 12,
+      "ja": "<COLOR=0x78A0FAFF>海東</COLOR>、何をしている！\n仲間ってやつは嫌いじゃなかったのか？",
+      "en": "<COLOR=0x78A0FAFF> Kaito </COLOR>, what are you doing!\nDon't you hate your friends?"
+    },
+    {
+      "id": 13,
+      "ja": "君と戦うという最高のお宝を、\n誰にも渡したくないんでね。",
+      "en": "The greatest treasure of fighting\nwith you, I don't want to give it to\nanyone."
+    },
+    {
+      "id": 14,
+      "ja": "<COLOR=0x78A0FAFF>ディエンド</COLOR>と協力して戦いましょう！",
+      "en": "Let's fight together with <COLOR=0x78A0FAFF> Diend </COLOR>!"
+    },
+    {
+      "id": 15,
+      "ja": "僕は仮面ライダーディエンド。\n通りすがりの仮面ライダーさ。",
+      "en": "I am Kamen Rider Diend.\nA Kamen Rider passing by."
+    },
+    {
+      "id": 16,
+      "ja": "誰だか知らないが、\n大ショッカーを倒すのに協力してもらうよ。",
+      "en": "I don't know who it is, but I'll ask\nfor your help in defeating the Great\nShocker."
+    },
+    {
+      "id": 17,
+      "ja": "07　救援来着（汎用）",
+      "en": "07 Relief arrival (general purpose)"
+    },
+    {
+      "id": 18,
+      "ja": "<COLOR=0x78A0FAFF>ディエンド</COLOR>と協力して戦いましょう！",
+      "en": "Let's fight together with <COLOR=0x78A0FAFF> Diend </COLOR>!"
+    },
+    {
+      "id": 19,
+      "ja": "くっ、上空からの爆弾攻撃よ！！\n気をつけて！",
+      "en": "Damn, it's a bomb attack from the\nsky! ! be careful!"
+    },
+    {
+      "id": 20,
+      "ja": "やはり<COLOR=0xE60014FF>アポロガイスト</COLOR>は決闘なんて\nするつもりないようだね。",
+      "en": "After all, <COLOR=0xE60014FF> Apollo Geist </COLOR> is a duel\nIt seems like you have no intention\nof doing so."
+    },
+    {
+      "id": 21,
+      "ja": "<COLOR=0xE60014FF>乱れ童子</COLOR>と<COLOR=0xE60014FF>ホースオルフェノク</COLOR>を倒し、\n罠を打ち破りましょう！",
+      "en": "Defeat <COLOR=0xE60014FF> Random Douji </COLOR> and <COLOR=0xE60014FF> Horse\nOrphnoch </COLOR>, Let's break the trap!"
+    },
+    {
+      "id": 22,
+      "ja": "爆弾の方は止まらず、か…。",
+      "en": "The bomb won't stop, huh..."
+    },
+    {
+      "id": 23,
+      "ja": "きっと爆弾を指揮している敵がいるはずだ。\n二手に分かれてそいつらを倒そう。",
+      "en": "There must be an enemy commanding\nthe bombs. Let's split into two\ngroups and defeat them."
+    },
+    {
+      "id": 24,
+      "ja": "<COLOR=0x78A0FAFF>ディエンド</COLOR>とは別行動ね。\n爆弾を指揮している敵を探しましょう。",
+      "en": "<COLOR=0x78A0FAFF> Diend It's a different action from\n</COLOR>. Look for the enemy commanding the\nbomb."
+    },
+    {
+      "id": 25,
+      "ja": "爆弾は止まっていないわね。",
+      "en": "The bomb hasn't stopped."
+    },
+    {
+      "id": 26,
+      "ja": "きっと爆弾を指揮している敵がいるはずだ。\n二手に分かれてそいつらを倒そう。",
+      "en": "There must be an enemy commanding\nthe bombs. Let's split into two\ngroups and defeat them."
+    },
+    {
+      "id": 27,
+      "ja": "<COLOR=0x78A0FAFF>ディエンド</COLOR>とは別行動ね。\n爆弾を指揮している敵を探しましょう。",
+      "en": "<COLOR=0x78A0FAFF> Diend It's a different action from\n</COLOR>. Look for the enemy commanding the\nbomb."
+    },
+    {
+      "id": 28,
+      "ja": "爆弾は止まっていないわね。",
+      "en": "The bomb hasn't stopped."
+    },
+    {
+      "id": 29,
+      "ja": "きっと爆弾を指揮している敵がいるはずよ。\n探しましょう。",
+      "en": "There must be an enemy commanding\nthe bombs. Let's look for it."
+    },
+    {
+      "id": 30,
+      "ja": "爆弾の指揮をしている敵の位置を掴んだわ。\nマップに示してある場所に向かいましょう。",
+      "en": "I've located the enemy commanding\nthe bombs. Head to the location\nmarked on the map."
+    },
+    {
+      "id": 31,
+      "ja": "どんな攻撃も返してやろう！",
+      "en": "I'll return any attack!"
+    },
+    {
+      "id": 32,
+      "ja": "俺に戦いを挑もうなんてな。",
+      "en": "Don't try to challenge me to a\nfight."
+    },
+    {
+      "id": 33,
+      "ja": "<COLOR=0xE60014FF>カッシスワーム</COLOR>が爆弾を指揮しているのよ。",
+      "en": "<COLOR=0xE60014FF> Cassis Swarm </COLOR> is commanding the\nbomb."
+    },
+    {
+      "id": 34,
+      "ja": "<COLOR=0xE60014FF>カッシスワーム</COLOR>を倒しましょう！",
+      "en": "<COLOR=0xE60014FF> Cassis Swarm Let's defeat </COLOR>!"
+    },
+    {
+      "id": 35,
+      "ja": "どんな攻撃も返してやろう！",
+      "en": "I'll return any attack!"
+    },
+    {
+      "id": 36,
+      "ja": "24　対決汎用（汎用）",
+      "en": "24 Confrontation general purpose\n(general purpose)"
+    },
+    {
+      "id": 37,
+      "ja": "<COLOR=0xFF0000FF>カッシスワーム</COLOR>が爆弾を指揮しているのよ。",
+      "en": "<COLOR=0xFF0000FF> Cassis Swarm </COLOR> is commanding the\nbomb."
+    },
+    {
+      "id": 38,
+      "ja": "<COLOR=0xFF0000FF>カッシスワーム</COLOR>を倒しましょう！",
+      "en": "<COLOR=0xFF0000FF> Cassis Swarm Let's defeat </COLOR>!"
+    },
+    {
+      "id": 39,
+      "ja": "まだ止まらないのか…！",
+      "en": "It hasn't stopped yet...!"
+    },
+    {
+      "id": 40,
+      "ja": "他にも爆弾を指揮しているヤツがいるみたいだね…。",
+      "en": "Looks like there's someone else\ncontrolling the bombs..."
+    },
+    {
+      "id": 41,
+      "ja": "指揮をしている敵を倒して爆弾を止めましょう。",
+      "en": "Defeat the commanding enemy to stop\nthe bomb."
+    },
+    {
+      "id": 42,
+      "ja": "まだ爆弾が止まらないわ…。\n他にも指揮している敵がいるようね。",
+      "en": "The bomb hasn't stopped yet... Looks\nlike there are other enemies under\nyour command."
+    },
+    {
+      "id": 43,
+      "ja": "指揮をしている敵を倒して爆弾を止めましょう。",
+      "en": "Defeat the commanding enemy to stop\nthe bomb."
+    },
+    {
+      "id": 44,
+      "ja": "爆弾の指揮をしている敵の位置を掴んだわ。\nマップに示してある場所に向かいましょう。",
+      "en": "I've located the enemy commanding\nthe bombs. Head to the location\nmarked on the map."
+    },
+    {
+      "id": 45,
+      "ja": "散々、邪魔をしてくれたな！　\nだが、もう終わりだ！",
+      "en": "You've gotten in my way a lot!　\nBut it's over!"
+    },
+    {
+      "id": 46,
+      "ja": "さて…、片付けるか…。",
+      "en": "Now...let's clean it up..."
+    },
+    {
+      "id": 47,
+      "ja": "<COLOR=0xE60014FF>カッシスワーム</COLOR>を倒して爆弾を止めましょう！",
+      "en": "<COLOR=0xE60014FF> Cassis Swarm Defeat </COLOR> and stop the\nbomb!"
+    },
+    {
+      "id": 48,
+      "ja": "散々、邪魔をしてくれたな！　\nだが、もう終わりだ！",
+      "en": "You've gotten in my way a lot!　\nBut it's over!"
+    },
+    {
+      "id": 49,
+      "ja": "24　対決汎用（汎用）",
+      "en": "24 Confrontation general purpose\n(general purpose)"
+    },
+    {
+      "id": 50,
+      "ja": "<COLOR=0xE60014FF>カッシスワーム</COLOR>を倒して爆弾を止めましょう！",
+      "en": "<COLOR=0xE60014FF> Cassis Swarm Defeat </COLOR> and stop the\nbomb!"
+    },
+    {
+      "id": 51,
+      "ja": "ようやく爆弾は止まったみたいだね。\nそれから<COLOR=0x78A0FAFF>士</COLOR>…、<COLOR=0xE60014FF>アポロガイスト</COLOR>は山頂にいる。",
+      "en": "Looks like the bomb has finally\nstopped. Then <COLOR=0x78A0FAFF>, </COLOR>..., <COLOR=0xE60014FF> Apollogeist </COLOR>\nis at the top of the mountain."
+    },
+    {
+      "id": 52,
+      "ja": "だが、彼が甦らせた怪人がうようよいる。\n決闘なんて嘘っぱちだったんだ。",
+      "en": "However, the monsters he brought\nback to life are everywhere. The\nduel was a lie."
+    },
+    {
+      "id": 53,
+      "ja": "構うものか！…俺はすべてを破壊する。\n死ぬのはヤツらだ！",
+      "en": "What do you care about? ...I will\ndestroy everything. They're the ones\nwho die!"
+    },
+    {
+      "id": 54,
+      "ja": "<COLOR=0xE60014FF>スーパーアポロガイスト</COLOR>は山頂にいるわ。\n気を引き締めて向かいましょう。",
+      "en": "<COLOR=0xE60014FF> Super Apollo Geist </COLOR> is at the top\nof the mountain. Let's brace\nourselves and head on over."
+    },
+    {
+      "id": 55,
+      "ja": "ようやく爆弾は止まったみたいだね。\nそれと、<COLOR=0xE60014FF>アポロガイスト</COLOR>が到着したみたいだ。",
+      "en": "Looks like the bomb has finally\nstopped. Also, it looks like <COLOR=0xE60014FF>\nApollogeist </COLOR> has arrived."
+    },
+    {
+      "id": 56,
+      "ja": "けど、まわりには彼が甦らせた強敵がうようよいる。\n決闘なんてするつもりはないようだね。",
+      "en": "However, there are many strong\nenemies around him that he has\nresurrected. It doesn't seem like\nyou're planning on having a duel."
+    },
+    {
+      "id": 57,
+      "ja": "03　作戦終盤（汎用）",
+      "en": "03 Final stage of the operation\n(general purpose)"
+    },
+    {
+      "id": 58,
+      "ja": "<COLOR=0xE60014FF>スーパーアポロガイスト</COLOR>は山頂にいるわ。\n気を引き締めて向かいましょう。",
+      "en": "<COLOR=0xE60014FF> Super Apollo Geist </COLOR> is at the top\nof the mountain. Let's brace\nourselves and head on over."
+    },
+    {
+      "id": 59,
+      "ja": "爆弾が止まったわね…。それから<COLOR=0x78A0FAFF>ディケイド</COLOR>、\n<COLOR=0xE60014FF>スーパーアポロガイスト</COLOR>は山頂にいるみたいよ。",
+      "en": "The bomb has stopped... Then <COLOR=0x78A0FAFF> Decade\n</COLOR>, <COLOR=0xE60014FF> Super Apollo Geist </COLOR> seems to be\non the top of the mountain."
+    },
+    {
+      "id": 60,
+      "ja": "けれど、彼が甦らせた怪人がうようよいるわ。\n決闘なんてする気なかったみたいね。",
+      "en": "However, there are many monsters\nthat he brought back to life. It\nseemed like he had no intention of\nfighting a duel."
+    },
+    {
+      "id": 61,
+      "ja": "構うものか！…俺はすべてを破壊する。\n死ぬのはヤツらだ！",
+      "en": "What do you care about? ...I will\ndestroy everything. They're the ones\nwho die!"
+    },
+    {
+      "id": 62,
+      "ja": "山頂へ…。\n気を引き締めて向かいましょう。",
+      "en": "To the top of the mountain... Let's\nbrace ourselves and head on over."
+    },
+    {
+      "id": 63,
+      "ja": "爆弾が止まったわね…。それから、\n<COLOR=0xE60014FF>スーパーアポロガイスト</COLOR>は山頂にいるみたいよ。",
+      "en": "The bomb has stopped... Then, <COLOR=0xE60014FF> Super\nApollo Geist </COLOR> seems to be on the top\nof the mountain."
+    },
+    {
+      "id": 64,
+      "ja": "けれど、彼が甦らせた怪人がうようよいるわ。\n決闘なんてする気なかったみたいね。",
+      "en": "However, there are many monsters\nthat he brought back to life. It\nseemed like he had no intention of\nfighting a duel."
+    },
+    {
+      "id": 65,
+      "ja": "03　作戦終盤（汎用）",
+      "en": "03 Final stage of the operation\n(general purpose)"
+    },
+    {
+      "id": 66,
+      "ja": "山頂へ…。\n気を引き締めて向かいましょう。",
+      "en": "To the top of the mountain... Let's\nbrace ourselves and head on over."
+    },
+    {
+      "id": 67,
+      "ja": "一騎打ちが聞いてあきれるな！",
+      "en": "Don't be surprised when you hear\nabout one-on-one combat!"
+    },
+    {
+      "id": 68,
+      "ja": "黙れ！貴様との決着をつけ、\n私は世界にとって最高に迷惑なヤツとなるのだ！",
+      "en": "Shut up! I will settle things with\nyou, I'm going to be the biggest\nnuisance to the world!"
+    },
+    {
+      "id": 69,
+      "ja": "<COLOR=0xE60014FF>スーパーアポロガイスト</COLOR>を倒しましょう！",
+      "en": "Defeat <COLOR=0xE60014FF> Super Apollo Geist </COLOR>!"
+    },
+    {
+      "id": 70,
+      "ja": "24　対決汎用（汎用）",
+      "en": "24 Confrontation general purpose\n(general purpose)"
+    },
+    {
+      "id": 71,
+      "ja": "さあ、決着をつけようではないか！",
+      "en": "Now, let's settle the matter!"
+    },
+    {
+      "id": 72,
+      "ja": "<COLOR=0xE60014FF>スーパーアポロガイスト</COLOR>を倒しましょう！",
+      "en": "Defeat <COLOR=0xE60014FF> Super Apollo Geist </COLOR>!"
+    },
+    {
+      "id": 73,
+      "ja": "<COLOR=0xE60014FF>ホースオルフェノク</COLOR>が現れたわ…。気をつけて！！",
+      "en": "<COLOR=0xE60014FF> Horse Orphnoch </COLOR> has appeared... be\ncareful! !"
+    },
+    {
+      "id": 74,
+      "ja": "<COLOR=0x78A0FAFF>士</COLOR>！僕も戦おう。\n仲間という最高のお宝のためにね。",
+      "en": "<COLOR=0x78A0FAFF>shi</COLOR>! I'll fight too. For the sake of\nmy greatest treasure, my friends."
+    },
+    {
+      "id": 75,
+      "ja": "<COLOR=0x78A0FAFF>海東</COLOR>…。わかった、こいつを倒して\n俺たちの旅を続けよう！",
+      "en": "<COLOR=0x78A0FAFF> Kaito </COLOR>…. Okay, kill this guy.\nLet's continue our journey!"
+    },
+    {
+      "id": 76,
+      "ja": "<COLOR=0x78A0FAFF>ディエンド</COLOR>と協力して\n<COLOR=0xE60014FF>スーパーアポロガイスト</COLOR>を倒しましょう！",
+      "en": "<COLOR=0x78A0FAFF> Diend In cooperation with </COLOR>\nDefeat <COLOR=0xE60014FF> Super Apollo Geist </COLOR>!"
+    },
+    {
+      "id": 77,
+      "ja": "見ていてくれたまえ。これがボクの戦い方だ。",
+      "en": "Please keep watching. This is how I\nfight."
+    },
+    {
+      "id": 78,
+      "ja": "<COLOR=0x78A0FAFF>ディエンド</COLOR>と協力して\n<COLOR=0xE60014FF>スーパーアポロガイスト</COLOR>を倒しましょう！",
+      "en": "<COLOR=0x78A0FAFF> Diend In cooperation with </COLOR>\nDefeat <COLOR=0xE60014FF> Super Apollo Geist </COLOR>!"
+    },
+    {
+      "id": 79,
+      "ja": "こんなところで…。",
+      "en": "In a place like this..."
+    },
+    {
+      "id": 80,
+      "ja": "<COLOR=0x78A0FAFF>ディエンド</COLOR>は戻ったみたいね。",
+      "en": "<COLOR=0x78A0FAFF> Diend </COLOR> seems to be back."
+    },
+    {
+      "id": 81,
+      "ja": "くっ、上空からの爆弾攻撃よ！！\n気をつけて！",
+      "en": "Damn, it's a bomb attack from the\nsky! ! be careful!"
+    }
+  ]
+}

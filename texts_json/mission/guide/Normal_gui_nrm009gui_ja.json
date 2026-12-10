@@ -1,0 +1,71 @@
+{
+  "version": 538051347,
+  "unknown": 0,
+  "entries": [
+    {
+      "id": 0,
+      "ja": "敵をすべて倒して先へ進め！",
+      "en": "Defeat all enemies and advance!"
+    },
+    {
+      "id": 1,
+      "ja": "仲間と分断されてしまった。\n合流への最短の道は封鎖されている。\n\n他の道を探し、一刻も早く仲間のもとへと駆けつけろ！",
+      "en": "I was separated from my friends. The\nshortest path to the confluence is\nblocked.\n\nFind another way and rush to your\nfriends as soon as possible!"
+    },
+    {
+      "id": 2,
+      "ja": "マップを確認して先へ進め！",
+      "en": "Check the map and proceed!"
+    },
+    {
+      "id": 3,
+      "ja": "<COLOR=0xE60014FF>壁</COLOR>は<COLOR=0xE60014FF>バリアジェネレーター</COLOR>を破壊することで\n消滅させることができる。\n\n邪魔な<COLOR=0xE60014FF>壁</COLOR>を突破し、先へ進め！",
+      "en": "<COLOR=0xE60014FF> wall </COLOR> by destroying <COLOR=0xE60014FF> barrier\ngenerator </COLOR> It can be made to\ndisappear.\n\nBreak through the obstructive <COLOR=0xE60014FF> wall </COLOR>\nand move forward!"
+    },
+    {
+      "id": 4,
+      "ja": "<COLOR=0xE60014FF>壁</COLOR>を壊して、先へ進め！",
+      "en": "Destroy the <COLOR=0xE60014FF> wall </COLOR> and move forward!"
+    },
+    {
+      "id": 5,
+      "ja": "マップを確認して先へ進め！",
+      "en": "Check the map and proceed!"
+    },
+    {
+      "id": 6,
+      "ja": "敵をすべて倒して先へ進め！",
+      "en": "Defeat all enemies and advance!"
+    },
+    {
+      "id": 7,
+      "ja": "マップを確認して先へ進め！",
+      "en": "Check the map and proceed!"
+    },
+    {
+      "id": 8,
+      "ja": "<COLOR=0x78A0FAFF>ギャレン</COLOR>と共に、敵をすべて倒して先へ進め！",
+      "en": "Defeat all enemies and move forward\nwith <COLOR=0x78A0FAFF> Galen </COLOR>!"
+    },
+    {
+      "id": 9,
+      "ja": "<COLOR=0xE60014FF>水のエル</COLOR>のもとへ行け！",
+      "en": "<COLOR=0xE60014FF> Elle of Water Go to </COLOR>!"
+    },
+    {
+      "id": 10,
+      "ja": "<COLOR=0x78A0FAFF>ギャレン</COLOR>と共に、<COLOR=0xE60014FF>水のエル</COLOR>を倒せ！",
+      "en": "Defeat <COLOR=0xE60014FF> Water Elle </COLOR> with <COLOR=0x78A0FAFF> Galen </COLOR>!"
+    },
+    {
+      "id": 11,
+      "ja": "<COLOR=0xE60014FF>水のエル</COLOR>を倒せ！",
+      "en": "Defeat <COLOR=0xE60014FF> Water El </COLOR>!"
+    },
+    {
+      "id": 12,
+      "ja": "ボスをすべて倒せ！",
+      "en": "Defeat all bosses!"
+    }
+  ]
+}

@@ -1,0 +1,136 @@
+{
+  "version": 538051347,
+  "unknown": 0,
+  "entries": [
+    {
+      "id": 0,
+      "ja": "キシャーッ！！",
+      "en": "Kisha! !"
+    },
+    {
+      "id": 1,
+      "ja": "<COLOR=0xE60014FF>乱れ童子</COLOR>が攻めてきたわ。\n撃退しましょう。",
+      "en": "<COLOR=0xE60014FF> Randoji </COLOR> has attacked.\nLet's repel it."
+    },
+    {
+      "id": 2,
+      "ja": "04　作戦開始（汎用）",
+      "en": "04 Operation start (general purpose)"
+    },
+    {
+      "id": 3,
+      "ja": "<COLOR=0xE60014FF>壁</COLOR>が邪魔で森に潜む<COLOR=0xE60014FF>乱れ童子</COLOR>に辿り着けないわ。\n<COLOR=0xE60014FF>壁</COLOR>を破壊しながら進みましょう。",
+      "en": "<COLOR=0xE60014FF> wall </COLOR> is in the way so I can't\nreach <COLOR=0xE60014FF> and </COLOR> hiding in the forest.\nProceed while destroying the <COLOR=0xE60014FF> wall </COLOR>."
+    },
+    {
+      "id": 4,
+      "ja": "敵もこの<COLOR=0xE60014FF>壁</COLOR>で思うように動けなくなっているわ。\n壊す<COLOR=0xE60014FF>壁</COLOR>は慎重に選びましょう。",
+      "en": "The enemy is also unable to move as\ndesired due to this <COLOR=0xE60014FF> wall </COLOR>. Choose\nthe <COLOR=0xE60014FF> wall </COLOR> to destroy carefully."
+    },
+    {
+      "id": 5,
+      "ja": "敵に増援が来たわ！\n囲まれないように注意して！",
+      "en": "Reinforcements have arrived for the\nenemy! Be careful not to get\nsurrounded!"
+    },
+    {
+      "id": 6,
+      "ja": "05　敵軍増援（汎用）",
+      "en": "05 Enemy reinforcements (general\npurpose)"
+    },
+    {
+      "id": 7,
+      "ja": "視界が悪いうえに浮遊機雷だなんて…。\n移動には、くれぐれも注意して！！",
+      "en": "Visibility was poor and there were\nfloating mines... Be careful when\nmoving! !"
+    },
+    {
+      "id": 8,
+      "ja": "17　事態悪化（汎用）",
+      "en": "17　Situation worsening (general\npurpose)"
+    },
+    {
+      "id": 9,
+      "ja": "いたわ！\n<COLOR=0xE60014FF>乱れ童子</COLOR>よ！",
+      "en": "There it was!\n<COLOR=0xE60014FF> Random Douji </COLOR>!"
+    },
+    {
+      "id": 10,
+      "ja": "24　対決汎用（汎用）",
+      "en": "24 Confrontation general purpose\n(general purpose)"
+    },
+    {
+      "id": 11,
+      "ja": "ヘッヘッ！",
+      "en": "Hehehe!"
+    },
+    {
+      "id": 12,
+      "ja": "00　状況変化（汎用）",
+      "en": "00 Situation change (general\npurpose)"
+    },
+    {
+      "id": 13,
+      "ja": "逃げられた！？\n…引き続き探索を行いましょう。",
+      "en": "I escaped! ?\n…Continue exploring."
+    },
+    {
+      "id": 14,
+      "ja": "いたわ！体力が回復してるみたい！\n気をつけて！",
+      "en": "There it was! It seems like my\nphysical strength is recovering! be\ncareful!"
+    },
+    {
+      "id": 15,
+      "ja": "24　対決汎用（汎用）",
+      "en": "24 Confrontation general purpose\n(general purpose)"
+    },
+    {
+      "id": 16,
+      "ja": "ヒャヒャ！",
+      "en": "Hey hey!"
+    },
+    {
+      "id": 17,
+      "ja": "くっ、逃げられたわね！",
+      "en": "Damn, you managed to escape!"
+    },
+    {
+      "id": 18,
+      "ja": "今度こそ、一気にたたみかけましょう！",
+      "en": "This time, let's fold it all at\nonce!"
+    },
+    {
+      "id": 19,
+      "ja": "03　作戦終盤（汎用）",
+      "en": "03 Final stage of the operation\n(general purpose)"
+    },
+    {
+      "id": 20,
+      "ja": "ウゥゥゥゥ……。",
+      "en": "Uuuuuu..."
+    },
+    {
+      "id": 21,
+      "ja": "キャッ！\n戦いの影響であたりが崩壊しだしたみたい…。",
+      "en": "Kya! It looks like the area has\nstarted to collapse due to the\neffects of the battle..."
+    },
+    {
+      "id": 22,
+      "ja": "<COLOR=0x6EDC00FF>アクセスポイント</COLOR>が開いたわ！\n急いで脱出しましょう。さぁはやく！",
+      "en": "<COLOR=0x6EDC00FF> access point </COLOR> is now open!\nLet's escape quickly. Hurry up!"
+    },
+    {
+      "id": 23,
+      "ja": "そんな…間に合わなかったわ…。",
+      "en": "I didn't make it in time..."
+    },
+    {
+      "id": 24,
+      "ja": "27　自分死亡（汎用）",
+      "en": "27 Self-death (general purpose)"
+    },
+    {
+      "id": 25,
+      "ja": "<COLOR=0x78A0FAFF>オーズ</COLOR>が救援に来てくれるみたいね。\n来る前に倒して、驚かせてあげましょう。",
+      "en": "Looks like <COLOR=0x78A0FAFF> O's </COLOR> is coming to the\nrescue. Surprise them by defeating\nthem before they arrive."
+    }
+  ]
+}

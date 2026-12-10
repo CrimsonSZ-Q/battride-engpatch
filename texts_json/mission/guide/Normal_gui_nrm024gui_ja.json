@@ -1,0 +1,46 @@
+{
+  "version": 538051347,
+  "unknown": 0,
+  "entries": [
+    {
+      "id": 0,
+      "ja": "<COLOR=0xE60014FF>メモリーポッド</COLOR>をすべて破壊しろ！",
+      "en": "Destroy all <COLOR=0xE60014FF> memory pods </COLOR>!"
+    },
+    {
+      "id": 1,
+      "ja": "マップを確認して先へ進め！",
+      "en": "Check the map and proceed!"
+    },
+    {
+      "id": 2,
+      "ja": "敵をすべて倒して先へ進め！",
+      "en": "Defeat all enemies and advance!"
+    },
+    {
+      "id": 3,
+      "ja": "<COLOR=0xE60014FF>バース</COLOR>を倒せ！",
+      "en": "Defeat <COLOR=0xE60014FF> Birth </COLOR>!"
+    },
+    {
+      "id": 4,
+      "ja": "マップを確認して先へ進め！",
+      "en": "Check the map and proceed!"
+    },
+    {
+      "id": 5,
+      "ja": "<COLOR=0xE60014FF>オーズ</COLOR>を倒し、目覚めさせろ！",
+      "en": "Defeat <COLOR=0xE60014FF> Oz and wake up </COLOR>!"
+    },
+    {
+      "id": 6,
+      "ja": "<COLOR=0x6EDC00FF>アクセスポイント</COLOR>へ急げ！",
+      "en": "Hurry to <COLOR=0x6EDC00FF> access point </COLOR>!"
+    },
+    {
+      "id": 7,
+      "ja": "<COLOR=0xE60014FF>オーズ</COLOR>の記憶の世界は敵によって閉じられようとしている。\n\n記憶の扉が閉じきる前に、<COLOR=0x6EDC00FF>アクセスポイント</COLOR>から脱出しろ！",
+      "en": "<COLOR=0xE60014FF> Oz </COLOR>'s world of memories is about to\nbe closed by the enemy.\n\nEscape from <COLOR=0x6EDC00FF> access point </COLOR> before\nthe door of memory closes!"
+    }
+  ]
+}

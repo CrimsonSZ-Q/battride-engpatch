@@ -1,0 +1,221 @@
+{
+  "version": 538051347,
+  "unknown": 0,
+  "entries": [
+    {
+      "id": 0,
+      "ja": "この学校のどこかに<COLOR=0xE60014FF>メモリータンク</COLOR>が４つあるはずよ。\n探し出して破壊しましょう。",
+      "en": "There should be four <COLOR=0xE60014FF> memory tanks </COLOR>\nsomewhere in this school. Find it\nand destroy it."
+    },
+    {
+      "id": 1,
+      "ja": "ミッション開始汎用",
+      "en": "Mission start general purpose"
+    },
+    {
+      "id": 2,
+      "ja": "とにかく、邪魔だけはしないでもらえるかな。",
+      "en": "Anyway, I wonder if you could just\nstay out of my way."
+    },
+    {
+      "id": 3,
+      "ja": "さっそくお出迎えね。\n敵を全部倒してここを切り抜けましょう！",
+      "en": "Let's welcome you right away. Let's\ndefeat all the enemies and get\nthrough this!"
+    },
+    {
+      "id": 4,
+      "ja": "増援だわ。\n全部倒してここを切り抜けましょう！",
+      "en": "It's reinforcements. Let's defeat\nthem all and get through this!"
+    },
+    {
+      "id": 5,
+      "ja": "増援対応汎用",
+      "en": "General purpose for reinforcements"
+    },
+    {
+      "id": 6,
+      "ja": "マップを見て。<COLOR=0xE60014FF>メモリータンク</COLOR>の反応が見つかったわ。\nどうやら３つはこの近くにあるみたい。",
+      "en": "Look at the map. I found the\nreaction for <COLOR=0xE60014FF> memory tank </COLOR>.\nApparently there are three of them\nnearby."
+    },
+    {
+      "id": 7,
+      "ja": "<COLOR=0xE60014FF>メモリータンク</COLOR>を破壊しましょう。",
+      "en": "Destroy the <COLOR=0xE60014FF> memory tank </COLOR>."
+    },
+    {
+      "id": 8,
+      "ja": "やっかいな場所にヘリがいるわね。先に倒した方が\n<COLOR=0xE60014FF>メモリータンク</COLOR>の破壊に専念できるかもしれないわ。",
+      "en": "There's a helicopter in a\ntroublesome place. Whoever defeats\nit first I might be able to focus on\ndestroying the <COLOR=0xE60014FF> memory tank </COLOR>."
+    },
+    {
+      "id": 9,
+      "ja": "やったわ！ヘリの破壊に成功よ！\nこれで<COLOR=0xE60014FF>メモリータンク</COLOR>の方に専念できるわね。",
+      "en": "I did it! Successfully destroyed the\nhelicopter! Now I can concentrate on\nthe <COLOR=0xE60014FF> memory tank </COLOR>."
+    },
+    {
+      "id": 10,
+      "ja": "事態好転汎用",
+      "en": "General purpose for improving the\nsituation"
+    },
+    {
+      "id": 11,
+      "ja": "やったわ！破壊成功よ！\n残りも破壊しましょう！",
+      "en": "I did it! Successful destruction!\nLet's destroy the rest!"
+    },
+    {
+      "id": 12,
+      "ja": "自分多撃汎用",
+      "en": "Self-multi-attack general purpose"
+    },
+    {
+      "id": 13,
+      "ja": "やったわ！破壊成功よ！\n残りも破壊しましょう！",
+      "en": "I did it! Successful destruction!\nLet's destroy the rest!"
+    },
+    {
+      "id": 14,
+      "ja": "自分多撃汎用",
+      "en": "Self-multi-attack general purpose"
+    },
+    {
+      "id": 15,
+      "ja": "やったわ！３つめも破壊成功よ！",
+      "en": "I did it! The third one was also\nsuccessfully destroyed!"
+    },
+    {
+      "id": 16,
+      "ja": "敵の増援が南北からここに向かっているみたい。\nまずは南の敵を撃退しましょう。",
+      "en": "It looks like enemy reinforcements\nare heading here from the north and\nsouth. First, let's defeat the enemy\nin the south."
+    },
+    {
+      "id": 17,
+      "ja": "例の増援だわ。\n全部倒してここを切り抜けましょう！",
+      "en": "Just reinforcements. Let's defeat\nthem all and get through this!"
+    },
+    {
+      "id": 18,
+      "ja": "増援対応汎用",
+      "en": "General purpose for reinforcements"
+    },
+    {
+      "id": 19,
+      "ja": "最後の一つはどこかしら…。\nここまでくる間に反応はなかったのだけど…。",
+      "en": "I wonder where the last one is...\nThere was no response until this\npoint..."
+    },
+    {
+      "id": 20,
+      "ja": "北東に大きなエネルギーの反応が現れたわ。\n敵の増援とは違うみたい…。",
+      "en": "A large energy reaction has appeared\nin the northeast. It seems different\nfrom enemy reinforcements..."
+    },
+    {
+      "id": 21,
+      "ja": "何か手がかりがあるかもしれないわ、\nここを切り抜けたらいってみましょう。",
+      "en": "Maybe there's some clue. Let's see\nif we can get through this."
+    },
+    {
+      "id": 22,
+      "ja": "それと、東側のルートには敵が入った形跡があるわ。\n罠が張られているかもしれないわね。",
+      "en": "Also, there are signs that enemies\nhave entered the eastern route.\nThere may be a trap set."
+    },
+    {
+      "id": 23,
+      "ja": "逆に西側には敵の気配はないけど、距離があるわ。\n進むルートを考えてから決めた方がいいわね。",
+      "en": "On the other hand, there is no sign\nof the enemy to the west, but there\nis a distance. It's better to think\nabout the route you want to take\nbefore deciding."
+    },
+    {
+      "id": 24,
+      "ja": "催事発生汎用",
+      "en": "General purpose event occurrence"
+    },
+    {
+      "id": 25,
+      "ja": "あれは<COLOR=0x6EDC00FF>ワープゲート</COLOR>！メモリータンクのある場所に\nつながっているかもしれないわ。　いってみましょう。",
+      "en": "That is <COLOR=0x6EDC00FF> warp gate </COLOR>! Where the\nmemory tank is It might be\nconnected. Let's go."
+    },
+    {
+      "id": 26,
+      "ja": "ここは…、月面！？",
+      "en": "This is...the moon! ?"
+    },
+    {
+      "id": 27,
+      "ja": "！！地図を見て！\n<COLOR=0xE60014FF>メモリータンク</COLOR>の反応だわ。先に進みましょう。",
+      "en": "! ! Look at the map! <COLOR=0xE60014FF> memory tank </COLOR>\nreaction. Let's move on."
+    },
+    {
+      "id": 28,
+      "ja": "最後の<COLOR=0xE60014FF>メモリータンク</COLOR>よ。破壊して！",
+      "en": "The last <COLOR=0xE60014FF> memory tank </COLOR>. Destroy it!"
+    },
+    {
+      "id": 29,
+      "ja": "これは！？敵の罠？",
+      "en": "This is it! ? Enemy trap?"
+    },
+    {
+      "id": 30,
+      "ja": "増援対応汎用",
+      "en": "General purpose for reinforcements"
+    },
+    {
+      "id": 31,
+      "ja": "アルビノレオイマジン対決汎用",
+      "en": "Albino Leo Imagine Showdown General\nPurpose"
+    },
+    {
+      "id": 32,
+      "ja": "対決汎用",
+      "en": "Showdown general purpose"
+    },
+    {
+      "id": 33,
+      "ja": "アルビノレオイマジンを倒して！",
+      "en": "Defeat Albino Leo Imagine!"
+    },
+    {
+      "id": 34,
+      "ja": "カイザ共闘汎用",
+      "en": "Kaiza joint fight general purpose"
+    },
+    {
+      "id": 35,
+      "ja": "救援来着汎用",
+      "en": "Relief arrival general purpose"
+    },
+    {
+      "id": 36,
+      "ja": "作戦終了汎用",
+      "en": "Operation end general purpose"
+    },
+    {
+      "id": 37,
+      "ja": "NP離脱汎用",
+      "en": "NP withdrawal general purpose"
+    },
+    {
+      "id": 38,
+      "ja": "<COLOR=0x78A0FAFF>カイザ</COLOR>は戻ったみたいね。",
+      "en": "It looks like <COLOR=0x78A0FAFF> Kaiza </COLOR> is back."
+    },
+    {
+      "id": 39,
+      "ja": "相方死亡汎用",
+      "en": "General purpose for partner death"
+    },
+    {
+      "id": 40,
+      "ja": "邪魔なんだよ！\n俺の思い通りにならないものは全て！",
+      "en": "It's bothering me!\nEverything that doesn't go my way!"
+    },
+    {
+      "id": 41,
+      "ja": "俺は別に一人でも構わない。",
+      "en": "I don't mind being alone."
+    },
+    {
+      "id": 42,
+      "ja": "<COLOR=0x78A0FAFF>カイザ</COLOR>は戻ったみたいね。",
+      "en": "It looks like <COLOR=0x78A0FAFF> Kaiza </COLOR> is back."
+    }
+  ]
+}

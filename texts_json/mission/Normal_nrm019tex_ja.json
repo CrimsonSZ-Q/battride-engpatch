@@ -1,0 +1,306 @@
+{
+  "version": 538051347,
+  "unknown": 0,
+  "entries": [
+    {
+      "id": 0,
+      "ja": "おばあちゃんが言っていた。俺は選ばれし男だ。",
+      "en": "Grandma said. I'm the chosen man."
+    },
+    {
+      "id": 1,
+      "ja": "<COLOR=0xE60014FF>カブト</COLOR>は記憶の檻にとらわれ、\nライダーとしての記憶を失っているわ。",
+      "en": "<COLOR=0xE60014FF> Kabuto </COLOR> is caught in a cage of\nmemories, I've lost my memory as a\nrider."
+    },
+    {
+      "id": 2,
+      "ja": "<COLOR=0xE60014FF>カブト</COLOR>の記憶の奥底へ潜り、\n偽の記憶を打ち破って目覚めさせましょう！",
+      "en": "<COLOR=0xE60014FF> Kabuto Dive deep into the memories\nof </COLOR>, Break through your false\nmemories and wake up!"
+    },
+    {
+      "id": 3,
+      "ja": "04　ミッション開始（汎用）",
+      "en": "04 Mission start (general purpose)"
+    },
+    {
+      "id": 4,
+      "ja": "敵が<COLOR=0xE60014FF>メモリーポッド</COLOR>を設置して、\n<COLOR=0xE60014FF>カブト</COLOR>に戦いを強要しているわ。",
+      "en": "The enemy installed <COLOR=0xE60014FF> memory pod </COLOR>,\n<COLOR=0xE60014FF> Kabuto is forcing </COLOR> to fight."
+    },
+    {
+      "id": 5,
+      "ja": "マップを確認しながら、\n<COLOR=0xE60014FF>メモリーポッド</COLOR>をすべて破壊しましょう。",
+      "en": "While checking the map,\nDestroy all <COLOR=0xE60014FF> memory pods </COLOR>."
+    },
+    {
+      "id": 6,
+      "ja": "天は俺を見放したか。",
+      "en": "Has heaven abandoned me?"
+    },
+    {
+      "id": 7,
+      "ja": "記憶の檻に反応があったわ。\nこの調子でがんばりましょう！",
+      "en": "There was a reaction in the memory\ncage. Let's do our best at this\npace!"
+    },
+    {
+      "id": 8,
+      "ja": "敵が現れたわ。\n戦って、<COLOR=0xE60014FF>カブト</COLOR>の記憶に呼びかけるのよ！",
+      "en": "An enemy has appeared. Fight and\ncall upon the memories of <COLOR=0xE60014FF> Kabuto </COLOR>!"
+    },
+    {
+      "id": 9,
+      "ja": "気をつけて！\n敵が<COLOR=0xE60014FF>カブト</COLOR>の目覚めを妨害してくるわ。",
+      "en": "Be careful! Enemies will interfere\nwith the awakening of <COLOR=0xE60014FF> Kabuto </COLOR>."
+    },
+    {
+      "id": 10,
+      "ja": "05 敵軍増援 （汎用）",
+      "en": "05 Enemy reinforcements (general\npurpose)"
+    },
+    {
+      "id": 11,
+      "ja": "全部倒してここを切り抜けましょう！",
+      "en": "Let's defeat them all and get\nthrough this!"
+    },
+    {
+      "id": 12,
+      "ja": "よく見ておけ！本当の太陽の輝きを。",
+      "en": "Look carefully! The true brilliance\nof the sun."
+    },
+    {
+      "id": 13,
+      "ja": "記憶の檻が開きそうよ。\nあとひと押しだわ。",
+      "en": "The cage of memory is about to open.\nJust one more push."
+    },
+    {
+      "id": 14,
+      "ja": "敵が現れたわ。\n戦って、<COLOR=0xE60014FF>カブト</COLOR>の記憶に呼びかけるのよ！",
+      "en": "An enemy has appeared. Fight and\ncall upon the memories of <COLOR=0xE60014FF> Kabuto </COLOR>!"
+    },
+    {
+      "id": 15,
+      "ja": "気をつけて！\n敵が<COLOR=0xE60014FF>カブト</COLOR>の目覚めを妨害してくるわ。",
+      "en": "Be careful! Enemies will interfere\nwith the awakening of <COLOR=0xE60014FF> Kabuto </COLOR>."
+    },
+    {
+      "id": 16,
+      "ja": "05 敵軍増援 （汎用）",
+      "en": "05 Enemy reinforcements (general\npurpose)"
+    },
+    {
+      "id": 17,
+      "ja": "全部倒してここを切り抜けましょう！",
+      "en": "Let's defeat them all and get\nthrough this!"
+    },
+    {
+      "id": 18,
+      "ja": "24 対決汎用（汎用）",
+      "en": "24 Confrontation general purpose\n(general purpose)"
+    },
+    {
+      "id": 19,
+      "ja": "08　催事開始（汎用）",
+      "en": "08 Start of event (general purpose)"
+    },
+    {
+      "id": 20,
+      "ja": "<COLOR=0xE60014FF>カブト</COLOR>の記憶から<COLOR=0xE60014FF>ガタック</COLOR>が生み出されたようね。",
+      "en": "It seems that <COLOR=0xE60014FF> Gatack </COLOR> was created\nfrom the memory of <COLOR=0xE60014FF> Kabuto </COLOR>."
+    },
+    {
+      "id": 21,
+      "ja": "<COLOR=0xE60014FF>ガタック</COLOR>を倒して、<COLOR=0xE60014FF>カブト</COLOR>を目覚めさせないと…。",
+      "en": "I have to defeat <COLOR=0xE60014FF> Gatack </COLOR> and wake\nup <COLOR=0xE60014FF> Kabuto </COLOR>..."
+    },
+    {
+      "id": 22,
+      "ja": "おばあちゃんが言っていた。俺は選ばれし男だ。",
+      "en": "Grandma said. I'm the chosen man."
+    },
+    {
+      "id": 23,
+      "ja": "記憶の檻の扉が、完全に開いたみたいね。\nさあ、<COLOR=0xE60014FF>カブト</COLOR>のもとへ向かいましょう！",
+      "en": "It seems like the door to the cage\nof memory has opened completely.\nNow, let's head to <COLOR=0xE60014FF> Kabuto </COLOR>!"
+    },
+    {
+      "id": 24,
+      "ja": "おばあちゃんが言っていた。\n正義とは俺自身。俺が正義だ、と…。",
+      "en": "Grandma said.\nJustice is me. I am justice..."
+    },
+    {
+      "id": 25,
+      "ja": "<COLOR=0xE60014FF>カブト</COLOR>を倒しましょう！\n偽の記憶を打ち破って目覚めさせるのよ！",
+      "en": "Let's defeat <COLOR=0xE60014FF> Kabuto </COLOR>! Break through\nthe false memories and wake up!"
+    },
+    {
+      "id": 26,
+      "ja": "03　作戦終盤（汎用）",
+      "en": "03 Final stage of the operation\n(general purpose)"
+    },
+    {
+      "id": 27,
+      "ja": "大変！\n記憶の扉が閉まるわ！！",
+      "en": "It’s hard!\nThe door of memory will close! !"
+    },
+    {
+      "id": 28,
+      "ja": "閉じきる前に<COLOR=0x6EDC00FF>アクセスポイント</COLOR>へ向かいましょう！\n…マップを確認してみて。",
+      "en": "Let's head to <COLOR=0x6EDC00FF> access point </COLOR> before\nit closes! ...Check the map."
+    },
+    {
+      "id": 29,
+      "ja": "そんな…、間に合わなかったなんて…。",
+      "en": "It's like... I didn't make it in\ntime..."
+    },
+    {
+      "id": 30,
+      "ja": "27　自分死亡（汎用）",
+      "en": "27 Self-death (general purpose)"
+    },
+    {
+      "id": 31,
+      "ja": "世界を敵に回してでも、俺には守るべきものがある。\n命が惜しければ、今すぐここを立ち去るがいい。",
+      "en": "Even if I make the world my enemy, I\nhave something to protect. If you\ndon't want to lose your life, leave\nnow."
+    },
+    {
+      "id": 32,
+      "ja": "俺も同じだよ。ただ、大事なものを…、\nみんなの笑顔を守りたいだけなんだ。",
+      "en": "I'm the same way. However, something\nimportant... I just want to protect\neveryone's smiles."
+    },
+    {
+      "id": 33,
+      "ja": "だから、必ず君を目覚めさてみせる…！\n君の笑顔も守りたいから。",
+      "en": "That's why I'll definitely wake you\nup...! Because I want to protect\nyour smile too."
+    },
+    {
+      "id": 34,
+      "ja": "まあ、愚かじゃないとは言えないけどさ…、\nこの勝負の勝ちは譲らないよ。",
+      "en": "Well, I can't say it's not stupid...\nI won't give up on winning this\nbattle."
+    },
+    {
+      "id": 35,
+      "ja": "誰が、愚か者だよ！人がせっかく目覚めさせて\nやろうとしてんのに…！",
+      "en": "Who is the fool? Someone took the\ntrouble to wake me up I'm trying to\ndo it...!"
+    },
+    {
+      "id": 36,
+      "ja": "世界を敵に回しても、か…、\nその考え方には俺も賛成だ。",
+      "en": "Even if I make the world my enemy...\nI also agree with that idea."
+    },
+    {
+      "id": 37,
+      "ja": "だから、自分の守りたいもののために\n俺はとりあえず、あんたを倒す！",
+      "en": "Therefore, for what I want to\nprotect I will definitely defeat\nyou!"
+    },
+    {
+      "id": 38,
+      "ja": "愚かだろうが何だろうが、\nお前にも目覚めてもらわなきゃ困るんだよ。",
+      "en": "I don't care if it's stupid or not,\nI'm in trouble unless you wake up\ntoo."
+    },
+    {
+      "id": 39,
+      "ja": "命は惜しいけどね…。俺も鍛えてるから、\nそう簡単にやられるつもりはないぜ？",
+      "en": "It's a shame that I lost my life,\nbut... I'm training too, so You're\nnot going to let me do it that\neasily, are you?"
+    },
+    {
+      "id": 40,
+      "ja": "ああン？俺を挑発してるつもりか？\n上等だ！後悔するなよ！？",
+      "en": "Oh? Are you trying to provoke me?\nIt's top notch! Don't regret it! ?"
+    },
+    {
+      "id": 41,
+      "ja": "立ち去る訳にはいかないよ…。\n僕にも守りたいものがあるんだ！",
+      "en": "There's no way I can leave... I have\nsomething I want to protect too!"
+    },
+    {
+      "id": 42,
+      "ja": "俺も手を貸してやるよ。\nお前が守るべきものを、守れるようにな。",
+      "en": "I'll lend a hand too. Be able to\nprotect what you need to protect."
+    },
+    {
+      "id": 43,
+      "ja": "…だから、おとなしく俺にやられておけ！",
+      "en": "...So, be quiet and let me do it!"
+    },
+    {
+      "id": 44,
+      "ja": "誰が愚か者だって？",
+      "en": "Who is stupid?"
+    },
+    {
+      "id": 45,
+      "ja": "ごまかしやがったな。\n…まあ、いいか。",
+      "en": "You cheated.\n...Well, okay."
+    },
+    {
+      "id": 46,
+      "ja": "<COLOR=0xE60014FF>カブト</COLOR>、あんたを救ってみせるぜ！",
+      "en": "<COLOR=0xE60014FF> Kabuto </COLOR>, I'll save you!"
+    },
+    {
+      "id": 47,
+      "ja": "俺に質問するなっ…！！\n俺はただ貴様の目を覚ましに来ただけだ！",
+      "en": "Don't ask me questions...! !\nI just came to wake you up!"
+    },
+    {
+      "id": 48,
+      "ja": "…俺も、守りたいものがあるんだ。\n守りたい約束も…。",
+      "en": "...I also have something I want to\nprotect. There are also promises I\nwant to keep..."
+    },
+    {
+      "id": 49,
+      "ja": "だから、ここで引き下がるわけにはいかない。\n全力で行かせてもらうよ！",
+      "en": "Therefore, we cannot back down here.\nI'll do my best to let you go!"
+    },
+    {
+      "id": 50,
+      "ja": "世界を敵に回しても、か…。\nくーーっ！　いいこというな、兄ちゃん！！",
+      "en": "Even if I make the world my enemy...\nCool! Don't say anything nice,\nbrother! !"
+    },
+    {
+      "id": 51,
+      "ja": "けどな…、こっちも\n引き下がるわけにはいかないんだわ。",
+      "en": "But... this too\nI can't back down."
+    },
+    {
+      "id": 52,
+      "ja": "俺にも守りたいモン、けっこうあるからさ！",
+      "en": "There are quite a few things I want\nto protect too!"
+    },
+    {
+      "id": 53,
+      "ja": "ああ、そうだ。あんたと戦って…、\nそしてダチになる男、<COLOR=0x78A0FAFF>如月弦太朗</COLOR>だ！！",
+      "en": "Ah, that's right. Fighting with\nyou... And the man who will become\nmy friend, <COLOR=0x78A0FAFF> Gentaro Kisaragi </COLOR>! !"
+    },
+    {
+      "id": 54,
+      "ja": "<COLOR=0x78A0FAFF>仮面ライダーフォーゼ</COLOR>！\nタイマン張らせてもらうぜ！！",
+      "en": "<COLOR=0x78A0FAFF> Kamen Rider Fourze </COLOR>!\nLet me put a tieman on you! !"
+    },
+    {
+      "id": 55,
+      "ja": "愚かかどうかは、戦ってから言ってもらおうか。",
+      "en": "I'll let you tell me if it's stupid\nor not after we fight."
+    },
+    {
+      "id": 56,
+      "ja": "<COLOR=0x78A0FAFF>仮面ライダーメテオ</COLOR>…、お前の運命は、俺が決める！",
+      "en": "<COLOR=0x78A0FAFF> Kamen Rider Meteor </COLOR>...I decide your\nfate!"
+    },
+    {
+      "id": 57,
+      "ja": "立ち去るわけにはいかないな。\n俺にも守るべきものがあるんでね…！",
+      "en": "I can't just leave.\nI have something to protect too...!"
+    },
+    {
+      "id": 58,
+      "ja": "随分、自信家なんだな、お前。\nその自信が本気か試してやるぜ。",
+      "en": "You're quite confident, aren't you?\nI'll test if your confidence is\ntrue."
+    },
+    {
+      "id": 59,
+      "ja": "<COLOR=0xE60014FF>カブト</COLOR>を倒しましょう！\n偽の記憶を打ち破って目覚めさせるのよ！",
+      "en": "Let's defeat <COLOR=0xE60014FF> Kabuto </COLOR>! Break through\nthe false memories and wake up!"
+    }
+  ]
+}

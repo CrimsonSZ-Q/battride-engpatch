@@ -1,0 +1,381 @@
+{
+  "version": 538051347,
+  "unknown": 0,
+  "entries": [
+    {
+      "id": 0,
+      "ja": "仮面ライダークウガ シリーズ",
+      "en": "Kamen Rider Kuuga series"
+    },
+    {
+      "id": 1,
+      "ja": "仮面ライダーアギト シリーズ",
+      "en": "Kamen Rider Agito series"
+    },
+    {
+      "id": 2,
+      "ja": "仮面ライダー龍騎 シリーズ",
+      "en": "Kamen Rider Ryuki series"
+    },
+    {
+      "id": 3,
+      "ja": "仮面ライダー５５５ シリーズ",
+      "en": "Kamen Rider 555 series"
+    },
+    {
+      "id": 4,
+      "ja": "仮面ライダー剣 シリーズ",
+      "en": "Kamen Rider Sword Series"
+    },
+    {
+      "id": 5,
+      "ja": "仮面ライダー響鬼 シリーズ",
+      "en": "Kamen Rider Hibiki series"
+    },
+    {
+      "id": 6,
+      "ja": "仮面ライダーカブト シリーズ",
+      "en": "Kamen Rider Kabuto series"
+    },
+    {
+      "id": 7,
+      "ja": "仮面ライダー電王 シリーズ",
+      "en": "Kamen Rider Den-O series"
+    },
+    {
+      "id": 8,
+      "ja": "仮面ライダーキバ シリーズ",
+      "en": "Kamen Rider Kiva series"
+    },
+    {
+      "id": 9,
+      "ja": "仮面ライダーディケイド シリーズ",
+      "en": "Kamen Rider Decade series"
+    },
+    {
+      "id": 10,
+      "ja": "仮面ライダーＷ シリーズ",
+      "en": "Kamen Rider W series"
+    },
+    {
+      "id": 11,
+      "ja": "仮面ライダーオーズ シリーズ",
+      "en": "Kamen Rider OOO series"
+    },
+    {
+      "id": 12,
+      "ja": "仮面ライダーフォーゼ シリーズ",
+      "en": "Kamen Rider Fourze Series"
+    },
+    {
+      "id": 13,
+      "ja": "仮面ライダーウィザード シリーズ",
+      "en": "Kamen Rider Wizard series"
+    },
+    {
+      "id": 14,
+      "ja": "仮面ライダー バトライド・ウォー",
+      "en": "Kamen Rider Battride War"
+    },
+    {
+      "id": 15,
+      "ja": "クウガ",
+      "en": "Kuuga"
+    },
+    {
+      "id": 16,
+      "ja": "ン・ダグバ・ゼバ",
+      "en": "N Dagba Zeba"
+    },
+    {
+      "id": 17,
+      "ja": "アギト",
+      "en": "Agito"
+    },
+    {
+      "id": 18,
+      "ja": "Ｇ３－Ｘ",
+      "en": "G3-X"
+    },
+    {
+      "id": 19,
+      "ja": "水のエル",
+      "en": "Water El"
+    },
+    {
+      "id": 20,
+      "ja": "龍騎",
+      "en": "Ryuki"
+    },
+    {
+      "id": 21,
+      "ja": "ナイト",
+      "en": "Knight"
+    },
+    {
+      "id": 22,
+      "ja": "オーディン",
+      "en": "Odin"
+    },
+    {
+      "id": 23,
+      "ja": "ファイズ",
+      "en": "Faiz"
+    },
+    {
+      "id": 24,
+      "ja": "カイザ",
+      "en": "Kaixa"
+    },
+    {
+      "id": 25,
+      "ja": "ホースオルフェノク",
+      "en": "Horse Orphnoch"
+    },
+    {
+      "id": 26,
+      "ja": "ブレイド",
+      "en": "Blade"
+    },
+    {
+      "id": 27,
+      "ja": "ギャレン",
+      "en": "Garren"
+    },
+    {
+      "id": 28,
+      "ja": "ジョーカー",
+      "en": "Joker"
+    },
+    {
+      "id": 29,
+      "ja": "響鬼",
+      "en": "Hibiki"
+    },
+    {
+      "id": 30,
+      "ja": "威吹鬼",
+      "en": "Ibuki"
+    },
+    {
+      "id": 31,
+      "ja": "乱れ童子",
+      "en": "Random Douji"
+    },
+    {
+      "id": 32,
+      "ja": "カブト",
+      "en": "Kabuto"
+    },
+    {
+      "id": 33,
+      "ja": "ガタック",
+      "en": "Gatack"
+    },
+    {
+      "id": 34,
+      "ja": "カッシスワーム",
+      "en": "Cassis worm"
+    },
+    {
+      "id": 35,
+      "ja": "電王",
+      "en": "Den-O"
+    },
+    {
+      "id": 36,
+      "ja": "モモタロス",
+      "en": "Momotaros"
+    },
+    {
+      "id": 37,
+      "ja": "ウラタロス",
+      "en": "Urataros"
+    },
+    {
+      "id": 38,
+      "ja": "キンタロス",
+      "en": "Quintaros"
+    },
+    {
+      "id": 39,
+      "ja": "リュウタロス",
+      "en": "Ryutaros"
+    },
+    {
+      "id": 40,
+      "ja": "ゼロノス",
+      "en": "Zeronos"
+    },
+    {
+      "id": 41,
+      "ja": "ＮＥＷ電王",
+      "en": "NEW Den-O"
+    },
+    {
+      "id": 42,
+      "ja": "アルビノレオ　イマジン",
+      "en": "Albino Leo Imagine"
+    },
+    {
+      "id": 43,
+      "ja": "キバ",
+      "en": "Kiva"
+    },
+    {
+      "id": 44,
+      "ja": "キバットバットⅢ世",
+      "en": "Kivatbat III"
+    },
+    {
+      "id": 45,
+      "ja": "キバットバットⅡ世",
+      "en": "Kivatbat II"
+    },
+    {
+      "id": 46,
+      "ja": "キバーラ",
+      "en": "Kivara"
+    },
+    {
+      "id": 47,
+      "ja": "イクサ",
+      "en": "Ixa"
+    },
+    {
+      "id": 48,
+      "ja": "ダークキバ",
+      "en": "Dark Kiva"
+    },
+    {
+      "id": 49,
+      "ja": "バットファンガイア",
+      "en": "Batfangaia"
+    },
+    {
+      "id": 50,
+      "ja": "ディケイド",
+      "en": "Decade"
+    },
+    {
+      "id": 51,
+      "ja": "ディエンド",
+      "en": "Diend"
+    },
+    {
+      "id": 52,
+      "ja": "スーパーアポロガイスト",
+      "en": "Super Apollo Geist"
+    },
+    {
+      "id": 53,
+      "ja": "ショッカー",
+      "en": "Shocker Combatant"
+    },
+    {
+      "id": 54,
+      "ja": "Ｗ",
+      "en": "W"
+    },
+    {
+      "id": 55,
+      "ja": "ファングジョーカー",
+      "en": "Fang Joker"
+    },
+    {
+      "id": 56,
+      "ja": "アクセル",
+      "en": "Accel"
+    },
+    {
+      "id": 57,
+      "ja": "エターナル",
+      "en": "Eternal"
+    },
+    {
+      "id": 58,
+      "ja": "スカル",
+      "en": "Skull"
+    },
+    {
+      "id": 59,
+      "ja": "ウェザー・ドーパント",
+      "en": "Weather Dopant"
+    },
+    {
+      "id": 60,
+      "ja": "オーズ",
+      "en": "OOO"
+    },
+    {
+      "id": 61,
+      "ja": "バース",
+      "en": "Birth"
+    },
+    {
+      "id": 62,
+      "ja": "アンク",
+      "en": "Ankh"
+    },
+    {
+      "id": 63,
+      "ja": "恐竜グリード",
+      "en": "Dinosaur Greed"
+    },
+    {
+      "id": 64,
+      "ja": "フォーゼ",
+      "en": "Fourze"
+    },
+    {
+      "id": 65,
+      "ja": "メテオ",
+      "en": "Meteor"
+    },
+    {
+      "id": 66,
+      "ja": "サジタリウス・ゾディアーツ",
+      "en": "Sagittarius Zodiarts"
+    },
+    {
+      "id": 67,
+      "ja": "ウィザード",
+      "en": "Wizard"
+    },
+    {
+      "id": 68,
+      "ja": "ビースト",
+      "en": "Beast"
+    },
+    {
+      "id": 69,
+      "ja": "フェニックス",
+      "en": "Phoenix"
+    },
+    {
+      "id": 70,
+      "ja": "カナリア",
+      "en": "Canary"
+    },
+    {
+      "id": 71,
+      "ja": "カラス",
+      "en": "Crow"
+    },
+    {
+      "id": 72,
+      "ja": "アルビノジョーカー",
+      "en": "Albino Joker"
+    },
+    {
+      "id": 73,
+      "ja": "テディ",
+      "en": "Teddy"
+    },
+    {
+      "id": 74,
+      "ja": "魔皇竜タツロット",
+      "en": "Demon Emperor Dragon Tatsurot"
+    }
+  ]
+}

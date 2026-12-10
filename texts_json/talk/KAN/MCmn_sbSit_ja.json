@@ -1,0 +1,216 @@
+{
+  "version": 538051347,
+  "unknown": 0,
+  "entries": [
+    {
+      "id": 0,
+      "ja": "もう敵を<COLOR=0x6EDC00FF>%d</COLOR>体も倒したのね。\n思ったよりやるじゃない！",
+      "en": "You've already defeated <COLOR=0x6EDC00FF>%d</COLOR> enemies.\nYou'll do better than you think!"
+    },
+    {
+      "id": 1,
+      "ja": "<COLOR=0x6EDC00FF>%d</COLOR>体撃破よ！さすがね！",
+      "en": "Defeat <COLOR=0x6EDC00FF>%d</COLOR>! As expected!"
+    },
+    {
+      "id": 2,
+      "ja": "<COLOR=0x6EDC00FF>%d</COLOR>体も倒すなんて…。\nちょっと敵がかわいそうになってきたわ…。",
+      "en": "<COLOR=0x6EDC00FF>%d</COLOR> I can't believe I even defeated\nthat body... I'm starting to feel\nsorry for the enemy..."
+    },
+    {
+      "id": 3,
+      "ja": "<COLOR=0x6EDC00FF>%d</COLOR>体も倒すなんて…。\nすごすぎるわ！",
+      "en": "<COLOR=0x6EDC00FF>%d</COLOR> I can't believe I even defeated\nthat body... It's amazing!"
+    },
+    {
+      "id": 4,
+      "ja": "すごい…、<COLOR=0x6EDC00FF>%d</COLOR>体もの敵を倒したわ。\nやっぱり私の目に狂いはなかったのね！",
+      "en": "Amazing... I defeated <COLOR=0x6EDC00FF>%d</COLOR> enemies.\nThere was nothing crazy in my eyes\nafter all!"
+    },
+    {
+      "id": 5,
+      "ja": "<COLOR=0x6EDC00FF>%d</COLOR>体も倒すなんて…。衝撃だわ…。",
+      "en": "<COLOR=0x6EDC00FF>%d</COLOR> I can't believe I even defeated\nthat body... It's shocking..."
+    },
+    {
+      "id": 6,
+      "ja": "<COLOR=0x6EDC00FF>%d</COLOR>コンボ達成よ。\n順調！順調！",
+      "en": "<COLOR=0x6EDC00FF>%d</COLOR> combo achieved.\nGoing well! Going well!"
+    },
+    {
+      "id": 7,
+      "ja": "<COLOR=0x6EDC00FF>%d</COLOR>コンボよ。\n素晴らしいわ！",
+      "en": "<COLOR=0x6EDC00FF>%d</COLOR> combo.\nThat's amazing!"
+    },
+    {
+      "id": 8,
+      "ja": "<COLOR=0x6EDC00FF>%d</COLOR>コンボだなんて…。\n見とれちゃうくらいすごいわ…。",
+      "en": "<COLOR=0x6EDC00FF>%d</COLOR> combo... It's so amazing that I\ncan't help but admire it..."
+    },
+    {
+      "id": 9,
+      "ja": "<COLOR=0x6EDC00FF>%d</COLOR>コンボだなんて…。\n完成された流れの攻撃だわ…。",
+      "en": "<COLOR=0x6EDC00FF>%d</COLOR> combo...\nIt's a perfectly executed attack..."
+    },
+    {
+      "id": 10,
+      "ja": "<COLOR=0x6EDC00FF>%d</COLOR>コンボ！？\nまるで流れるように攻撃がつながっているわ…。",
+      "en": "<COLOR=0x6EDC00FF>%d</COLOR> combo! ?\nThe attacks seem to flow together..."
+    },
+    {
+      "id": 11,
+      "ja": "<COLOR=0x6EDC00FF>%d</COLOR>コンボ！？\n相手の攻撃を完全に寄せ付けてないわ…。",
+      "en": "<COLOR=0x6EDC00FF>%d</COLOR> combo! ? I can't completely block\nmy opponent's attacks..."
+    },
+    {
+      "id": 12,
+      "ja": "しっかりして！\nあなたは仮面ライダーなのよ！？",
+      "en": "Stay strong!\nYou are Kamen Rider! ?"
+    },
+    {
+      "id": 13,
+      "ja": "しっかりして！\nここが踏ん張りどころよ！",
+      "en": "Stay strong!\nThis is the place to hold on!"
+    },
+    {
+      "id": 14,
+      "ja": "ダミー（呼び出されません）",
+      "en": "dummy (not called)"
+    },
+    {
+      "id": 15,
+      "ja": "大変！<COLOR=0x78A0FAFF>%s</COLOR>がピンチだわ！\nお願い、助けにいってあげて！",
+      "en": "It’s hard! <COLOR=0x78A0FAFF>%s</COLOR> is in a pinch!\nPlease, go help me!"
+    },
+    {
+      "id": 16,
+      "ja": "<COLOR=0x78A0FAFF>%s</COLOR>がピンチだわ！\n急いで！彼を失うわけにはいかないわ！",
+      "en": "<COLOR=0x78A0FAFF>%s</COLOR> is in a pinch!\nHurry! I can't lose him!"
+    },
+    {
+      "id": 17,
+      "ja": "さすがね！あなたとなら、この先も\nうまくやってけそうだわ。",
+      "en": "As expected! With you, from here on\ntoo I think I'll do well."
+    },
+    {
+      "id": 18,
+      "ja": "ふう…。うまくいったわね。",
+      "en": "Huh…. It went well."
+    },
+    {
+      "id": 19,
+      "ja": "ダミー（呼び出されません）",
+      "en": "dummy (not called)"
+    },
+    {
+      "id": 20,
+      "ja": "ダミー（呼び出されません）",
+      "en": "dummy (not called)"
+    },
+    {
+      "id": 21,
+      "ja": "ダミー（呼び出されません）",
+      "en": "dummy (not called)"
+    },
+    {
+      "id": 22,
+      "ja": "ダミー（呼び出されません）",
+      "en": "dummy (not called)"
+    },
+    {
+      "id": 23,
+      "ja": "ダミー（呼び出されません）",
+      "en": "dummy (not called)"
+    },
+    {
+      "id": 24,
+      "ja": "ダミー（呼び出されません）",
+      "en": "dummy (not called)"
+    },
+    {
+      "id": 25,
+      "ja": "注意して！\n<COLOR=0x78A0FAFF>%s</COLOR>が攻撃を受けてるわ！",
+      "en": "Be careful!\n<COLOR=0x78A0FAFF>%s</COLOR> is under attack!"
+    },
+    {
+      "id": 26,
+      "ja": "<COLOR=0x78A0FAFF>%s</COLOR>が攻撃を受けてるわ！\n目の前の敵より、守ることに専念して！",
+      "en": "<COLOR=0x78A0FAFF>%s</COLOR> is under attack! Focus on\nprotecting yourself rather than the\nenemy in front of you!"
+    },
+    {
+      "id": 27,
+      "ja": "大変！<COLOR=0x78A0FAFF>%s</COLOR>がひどくやられてるわ！\n守りに行ってあげて！",
+      "en": "It’s hard! <COLOR=0x78A0FAFF>%s</COLOR> is being hit hard!\nGo and protect me!"
+    },
+    {
+      "id": 28,
+      "ja": "<COLOR=0x78A0FAFF>%s</COLOR>が攻撃を受けてるわ！\nあれを壊されたらお終いよ！",
+      "en": "<COLOR=0x78A0FAFF>%s</COLOR> is under attack!\nIf you break that, it's over!"
+    },
+    {
+      "id": 29,
+      "ja": "っ！<COLOR=0x78A0FAFF>%s</COLOR>が壊れちゃう寸前だわ！\n急いで守りに行ってあげて！",
+      "en": "Oh! <COLOR=0x78A0FAFF>%s</COLOR> is about to break!\nHurry up and protect me!"
+    },
+    {
+      "id": 30,
+      "ja": "<COLOR=0x78A0FAFF>%s</COLOR>がもう持たないわ。\nこのままでは作戦失敗よ！",
+      "en": "<COLOR=0x78A0FAFF>%s</COLOR> doesn't have it anymore. If this\ncontinues, the mission will fail!"
+    },
+    {
+      "id": 31,
+      "ja": "…タイムリミットね。\n残念だけどミッション失敗だわ。",
+      "en": "...Time limit. Unfortunately, the\nmission has failed."
+    },
+    {
+      "id": 32,
+      "ja": "ミッションのリミットまであと<COLOR=0x6EDC00FF>５分</COLOR>よ。\n急いで！",
+      "en": "<COLOR=0x6EDC00FF> 5 minutes left until the mission\nlimit </COLOR>. Hurry!"
+    },
+    {
+      "id": 33,
+      "ja": "ミッションのリミットまであと<COLOR=0x6EDC00FF>３分</COLOR>よ。\n急いで！",
+      "en": "<COLOR=0x6EDC00FF> 3 minutes left until the mission\nlimit </COLOR>. Hurry!"
+    },
+    {
+      "id": 34,
+      "ja": "ミッションのリミットまであと<COLOR=0x6EDC00FF>１分</COLOR>よ。\n急いで！",
+      "en": "<COLOR=0x6EDC00FF> 1 minute left until the mission\nlimit </COLOR>. Hurry!"
+    },
+    {
+      "id": 35,
+      "ja": "ミッションのリミットまであと<COLOR=0x6EDC00FF>３０秒</COLOR>よ。\n急いで！",
+      "en": "<COLOR=0x6EDC00FF> 30 seconds left until the mission\nlimit </COLOR>. Hurry!"
+    },
+    {
+      "id": 36,
+      "ja": "ダミー（呼び出されません）",
+      "en": "dummy (not called)"
+    },
+    {
+      "id": 37,
+      "ja": "ダミー（呼び出されません）",
+      "en": "dummy (not called)"
+    },
+    {
+      "id": 38,
+      "ja": "ダミー（呼び出されません）",
+      "en": "dummy (not called)"
+    },
+    {
+      "id": 39,
+      "ja": "ダミー（呼び出されません）",
+      "en": "dummy (not called)"
+    },
+    {
+      "id": 40,
+      "ja": "ダミー（呼び出されません）",
+      "en": "dummy (not called)"
+    },
+    {
+      "id": 41,
+      "ja": "ダミー（呼び出されません）",
+      "en": "dummy (not called)"
+    }
+  ]
+}

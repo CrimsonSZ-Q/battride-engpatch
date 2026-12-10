@@ -1,0 +1,151 @@
+{
+  "version": 538051347,
+  "unknown": 0,
+  "entries": [
+    {
+      "id": 0,
+      "ja": "・通常攻撃\nを入力すると通常攻撃が行えます。\n連続して入力するとコンボ攻撃がつながります。\n・必殺技、フィニッシュ攻撃\n、、+を入力すると必殺攻撃\nフィニッシュ攻撃が行えます。\n通常攻撃を中止して威力の高い技を出す事ができます。",
+      "en": "- Normal attack Typing  allows you to\nperform a normal attack. Continuous\ninput will result in a combo attack.\n- Special move, finishing attack Special\nattack when inputting , , + A\nfinishing attack can be performed. You\ncan cancel a normal attack and perform a\npowerful technique."
+    },
+    {
+      "id": 1,
+      "ja": "・変身アクション\n長押しもしくは方向キー下を押すと\n選択中のフォームに変身する事ができます。\nまた方向キーの左右で変身先を変える事ができます。\n変身アクションはキャラクターによって異なります。\n様々なキャラクターで変身アクションを試してみよう。",
+      "en": "- Transformation action  Long press or\npress the down arrow key You can\ntransform into the selected form. You\ncan also change the transformation\ndestination using the left and right\ndirection keys. Transformation actions\nvary depending on the character. Try out\ntransformation actions with various\ncharacters."
+    },
+    {
+      "id": 2,
+      "ja": "・ライダーグライド\n+を入力すると超必殺ゲージを消費して\n強力な移動技を放てます。\n攻撃を受けている時でも発動可能な為\n緊急回避技としても活用できます。",
+      "en": "- Rider Glide If you input +, the\nsuper special gauge will be consumed.\nUnleash powerful movement techniques. It\ncan be activated even when under attack.\nIt can also be used as an emergency\navoidance technique."
+    },
+    {
+      "id": 3,
+      "ja": "・超必殺\n超必殺ゲージがＭＡＸの状態でを入力すると\n超必殺ゲージを全て消費して\n超必殺変身を行う事ができます。",
+      "en": "- Super deadly If you input  when the\nsuper special gauge is at MAX Consume\nall the super special gauge You can\nperform a super special transformation."
+    },
+    {
+      "id": 4,
+      "ja": "・メモリーエネルギー\nステージ上を移動していると\n壁に道をふさがれる事があります。\nこの場合は敵を倒し、メモリーエネルギーを\n減らす事で壁の開放を行う事ができます。",
+      "en": "- Memory energy while moving on stage\nYour path may be blocked by a wall. In\nthis case, defeat the enemy and collect\nmemory energy. By reducing it, you can\nopen up the wall."
+    },
+    {
+      "id": 5,
+      "ja": "・バイク操作\nでバイクに乗車する事が可能です。\nで前進する事が出来、で降車を行います。\nバイク乗車中は様々なアクションを行う事ができます。",
+      "en": "- Bike operation You can ride a\nmotorcycle at . You can move forward\nat  and get off at . You can perform\nvarious actions while riding a bike."
+    },
+    {
+      "id": 6,
+      "ja": "・ドリフト\nカーブ操作中に（ブレーキ）を入力すると\nドリフトで急カーブが行えます。\n\n・スライドターン\n走行中にを入力すると\n１８０度ターンが行えます。",
+      "en": "- Drift If you input  (brake) during\ncurve operation You can make sharp turns\nby drifting.\n\n- Slide turn If you enter  while\ndriving Can perform 180 degree turns."
+    },
+    {
+      "id": 7,
+      "ja": "・フィニッシュ攻撃\nボスの体力が一定以下になるとボスの頭上に\nフィニッシュアイコンが表示されます。\nその際に+のフィニッシュ攻撃を当てる事で\nボスを撃破する事ができます。",
+      "en": "- Finishing attack When the boss's\nphysical strength falls below a certain\nlevel, it will appear above the boss's\nhead. A finish icon will be displayed.\nAt that time, by applying the finishing\nattack of + You can defeat the boss."
+    },
+    {
+      "id": 8,
+      "ja": "予備",
+      "en": "Spare"
+    },
+    {
+      "id": 9,
+      "ja": "通常攻撃",
+      "en": "Normal attack"
+    },
+    {
+      "id": 10,
+      "ja": "必殺技、フィニッシュ攻撃",
+      "en": "Special move, finishing attack"
+    },
+    {
+      "id": 11,
+      "ja": "ライダーグライド",
+      "en": "Rider Glide"
+    },
+    {
+      "id": 12,
+      "ja": "超必殺",
+      "en": "Super deadly"
+    },
+    {
+      "id": 13,
+      "ja": "変身",
+      "en": "Transformation"
+    },
+    {
+      "id": 14,
+      "ja": "アクセル",
+      "en": "Accel"
+    },
+    {
+      "id": 15,
+      "ja": "ブレーキ",
+      "en": "Brake"
+    },
+    {
+      "id": 16,
+      "ja": "ドリフト",
+      "en": "Drift"
+    },
+    {
+      "id": 17,
+      "ja": "スライドターン",
+      "en": "Slide Turn"
+    },
+    {
+      "id": 18,
+      "ja": "降車",
+      "en": "Getting off"
+    },
+    {
+      "id": 19,
+      "ja": "",
+      "en": ""
+    },
+    {
+      "id": 20,
+      "ja": ",,+",
+      "en": ",,+"
+    },
+    {
+      "id": 21,
+      "ja": "+",
+      "en": "+"
+    },
+    {
+      "id": 22,
+      "ja": "",
+      "en": ""
+    },
+    {
+      "id": 23,
+      "ja": "長押し",
+      "en": " Long press"
+    },
+    {
+      "id": 24,
+      "ja": ",",
+      "en": ","
+    },
+    {
+      "id": 25,
+      "ja": "",
+      "en": ""
+    },
+    {
+      "id": 26,
+      "ja": "+,+",
+      "en": "+,+"
+    },
+    {
+      "id": 27,
+      "ja": "",
+      "en": ""
+    },
+    {
+      "id": 28,
+      "ja": "",
+      "en": ""
+    }
+  ]
+}

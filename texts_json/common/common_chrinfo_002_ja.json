@@ -1,0 +1,36 @@
+{
+  "version": 538051347,
+  "unknown": 0,
+  "entries": [
+    {
+      "id": 0,
+      "ja": "バランスタイプの「ソード」、テクニカルタイプの\n「ロッド」、パワータイプの「アックス」、\n遠距離タイプの「ガン」の４つのフォームで戦う。\n上手くフォームを切り替えながら進んで行こう。\nゲームを進めるとライナーフォームも\n使用可能になるぞ！特殊能力として、\n技をキャンセルして挑発をする事が可能。\n挑発中に攻撃すると、超必殺ゲージが\n増加していくぞ！\n「クライマックスフォーム」では\n各フォーム特有の必殺技を使用する事ができる！\nまた電王は「ライナーフォーム」中に超必殺技を\n使用すると「電車斬り」が発動可能だ！",
+      "en": "Fights using four distinct forms:\nbalance-type 'Sword', technical-type 'Rod',\npower-type 'Ax', and ranged-type 'Gun'.\nAdvance through battles while adeptly\nswitching forms. As you progress, 'Liner\nForm' will also become available! His\nspecial ability allows canceling moves into\na taunt. Attacking during a taunt steadily\ncharges the Climax Gauge! In 'Climax Form',\nunleash special attacks unique to each form!\nFurthermore, using a Climax Finisher while\nin Liner Form activates the mighty 'Densha\nGiri' (Train Slash)!"
+    },
+    {
+      "id": 1,
+      "ja": "スタンダートな「キバ」、スピーディな「ガルル」\n遠距離タイプの「バッシャー」パワータイプの\n「ドッガ」の４つのフォームを駆使して戦う。\n全てのフォームでジャンプキャンセルを行えることが\nこのキャラクター最大の特徴。\nまた、「キバ」フォームでは滑空行動も可能。\n必殺技と組み合わせて、オリジナルコンボを作ろう！\nまた、各フォームの必殺技は\n広範囲の敵に対して攻撃出来るので、\n敵の数が増えたら必殺技で一掃しよう。\n「エンペラーフォーム」の\n「エンペラームーンブレイク」は\n周囲の敵を巻き込みつつ移動する事が可能な技だ！",
+      "en": "Masters four combat forms: standard 'Kiva',\nspeedy 'Garulu', ranged 'Basshaa', and\npower-type 'Dogga'. His greatest trait is\nthe ability to jump-cancel out of attacks in\nevery form. In 'Kiva' Form, gliding is also\npossible. Combine moves with jump cancels to\ncreate your own original combos! Each form's\nspecial moves cover a wide area, so unleash\nthem to clear out dense crowds of enemies.\n'Emperor Form's 'Emperor Moon Break' engulfs\nsurrounding enemies while charging through\nthe battlefield!"
+    },
+    {
+      "id": 2,
+      "ja": "使いやすい通常技と必殺技を併せ持つスタンダードな\nキャラクター。特殊能力として「カメンライド」が\n可能で選択したライダーに変身出来る。\n変身したライダーの必殺技を使用出来るようになる。\n敵の特徴やミッションの内容に合わせて\nカメンライドを駆使しよう。\n超必殺技として使用できる\n「コンプリートフォーム」の\n「ファイナルアタックライド」は\n選択中のライダーの超必殺技が使い放題になる。\nもはや反則的な性能だ！",
+      "en": "A well-balanced character equipped with\neasy-to-use normal and special moves. His\nunique ability is 'Kamen Ride', allowing him\nto transform into various Kamen Riders. Upon\ntransforming, he can utilize that Rider's\nspecial attacks. Use Kamen Ride flexibly\ndepending on enemy traits and mission\nobjectives. His ultimate form, 'Complete\nForm', activates 'Final Attack Ride',\ngranting unlimited use of the selected\nRider's Climax Finishers. An overwhelmingly\noverpowered ability!"
+    },
+    {
+      "id": 3,
+      "ja": "ジャンプキャンセルを持ち、接近戦が得意な\n「サイクロンジョーカー」。\nリーチが長く、範囲攻撃が優秀な「ヒートメタル」。\n飛び道具を持ち、遠距離攻撃が得意な\n「ルナトリガー」。\n必殺技に対応したメモリで変身する。\n必殺技の性能を把握し、フォームチェンジを\n使いこなそう！\n「サイクロンジョーカーエクストリーム」の\n「ダブルエクストリーム」は、\n周囲の敵を巻き込みながら必殺の一撃を与える！\nこのフォームでは「ビッカーシールド」\n「プリズムソード」を使用した多彩な技が使えるぞ！",
+      "en": "'CycloneJoker' excels in close combat with\njump-cancel capability. 'HeatMetal' features\nlong reach and outstanding wide-area\nattacks. 'LunaTrigger' commands projectiles\nand excels at long range. Transform using\nthe Gaia Memory corresponding to each\nspecial move. Master form changes by\nunderstanding each form's distinct\nadvantages! 'CycloneJokerXtreme's 'Double\nXtreme' delivers a devastating finishing\nblow while pulling in surrounding foes! In\nthis form, access a versatile arsenal\nutilizing the 'Bicker Shield' and 'Prism\nSword'!"
+    },
+    {
+      "id": 4,
+      "ja": "使いやすい通常技と必殺技を兼ね備えた\nバランスの良いキャラクター。\n最大６種類のフォームに変身し立ち回る事が可能。\n分身技が強力な「ガタキリバ」、すばやい攻撃で\n敵を圧倒する「ラトラーター」\n敵をまとめて吹き飛ばせる「サゴーゾ」\n中距離で牽制出来る「シャウタ」\n空中戦に特化した「タジャドル」\nそしてバランスタイプの「タトバ」。\n戦況に合わせてコンボを使いこなそう。\n「プトティラ」の「ストレインドゥーム」は周囲の敵を\n一掃する事が可能だ！",
+      "en": "A superbly balanced character featuring\naccessible normal and special moves. Capable\nof adapting to battles by transforming into\nup to 6 different Combo forms:\ncloning-specialist 'Gatakiriba', high-speed\nattacker 'Latorartar', shockwave-slamming\n'Sagohzo', mid-range controller 'ShaUtar',\naerial-combat master 'Tajadol', and balanced\n'Tatoba'. Master each combo to match the\nflow of battle. 'Putotyra's 'Strain Doom'\ncan wipe out all surrounding foes in one\nstrike!"
+    },
+    {
+      "id": 5,
+      "ja": "数々のスイッチを切り替えての、目まぐるしい攻撃が\n特徴的なキャラクター。\n「ベースステイツ」では通常コンボ中にスイッチの\n攻撃に切り替え別攻撃に派生させる事が出来る。\n臨機応変にスイッチを切り替えて戦おう！\n「エレキステイツ」は近距離攻撃、\n「ファイヤーステイツ」は遠距離攻撃\nそして「マグネットステイツ」は圧倒的な火力で\n敵を圧倒する事ができる。\n「コズミックステイツ」の\n「ライダー超銀河フィニッシュ」は広範囲\n高火力な一撃だ！",
+      "en": "A dynamic character defined by rapid-fire\nswitching of various Astroswitches. In 'Base\nStates', switch attacks mid-combo to branch\ninto different module strikes. Adapt and\nfight by flexibly toggling switches! 'Elek\nStates' commands close-range electricity,\n'Fire States' provides long-range firepower,\nand 'Magnet States' crushes foes with\noverwhelming heavy artillery. 'Cosmic\nStates's 'Rider Super Galaxy Finish' is a\ncolossal strike boasting vast range and\nastronomical firepower!"
+    }
+  ]
+}

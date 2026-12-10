@@ -1,0 +1,146 @@
+{
+  "version": 538051347,
+  "unknown": 0,
+  "entries": [
+    {
+      "id": 0,
+      "ja": "敵の部隊がこの辺りに集結しているらしい。\n攻め込まれる前にとっとと片づけて戻るぞ。",
+      "en": "It seems that enemy troops are\ngathering around here. I'll clean it\nup quickly and go back before I get\nattacked."
+    },
+    {
+      "id": 1,
+      "ja": "ったく、<COLOR=0x78A0FAFF>カナリア</COLOR>め、\n面倒なこと押しつけやがって…。",
+      "en": "Oh, <COLOR=0x78A0FAFF> canary </COLOR>, You're forcing\ntroublesome things on me..."
+    },
+    {
+      "id": 2,
+      "ja": "まずはこの先にいる部隊を倒さないとな。\nさっさといくぞ。",
+      "en": "First we have to defeat the troops\nahead. Let's go quickly."
+    },
+    {
+      "id": 3,
+      "ja": "04　作戦開始（汎用）",
+      "en": "04 Operation start (general purpose)"
+    },
+    {
+      "id": 4,
+      "ja": "さっそくのお出ましだ。\n全部倒して切り抜けるぞ！",
+      "en": "It's time to go. I'll defeat them\nall and get through!"
+    },
+    {
+      "id": 5,
+      "ja": "05　敵軍増援（汎用）",
+      "en": "05 Enemy reinforcements (general\npurpose)"
+    },
+    {
+      "id": 6,
+      "ja": "ん？どうやら<COLOR=0x6EDC00FF>ワープホール</COLOR>が出たみたいだな。\nいってみるか。",
+      "en": "Huh? It looks like <COLOR=0x6EDC00FF> warp hole </COLOR> has\nbeen released. Shall we go and try\nit?"
+    },
+    {
+      "id": 7,
+      "ja": "16 事態好転（汎用）",
+      "en": "16 Improved situation (general\npurpose)"
+    },
+    {
+      "id": 8,
+      "ja": "ほう…、こいつは学校ってやつか…。",
+      "en": "Hmm...this is a school..."
+    },
+    {
+      "id": 9,
+      "ja": "どうやら<COLOR=0xE60014FF>メモリーポッド</COLOR>が複数あるみたいだな。\nさっさと全部つぶしてもらおうか。",
+      "en": "Apparently there are multiple <COLOR=0xE60014FF>\nmemory pods and </COLOR>. Would you like me\nto quickly crush it all?"
+    },
+    {
+      "id": 10,
+      "ja": "よし、あと３つだ。\nさっさと壊せよ。",
+      "en": "Okay, three more.\nDestroy it quickly."
+    },
+    {
+      "id": 11,
+      "ja": "あと２つだ。\n気を抜くなよ！",
+      "en": "There are two more left.\nDon't let your guard down!"
+    },
+    {
+      "id": 12,
+      "ja": "あと１つだ。\n思ったよりは早かったな。",
+      "en": "There's one more thing left.\nIt was faster than I expected."
+    },
+    {
+      "id": 13,
+      "ja": "ん？全部壊したと思ったら今度は<COLOR=0x6EDC00FF>ワープホール</COLOR>か？\n仕方ない、行ってみるか。",
+      "en": "Huh? I thought I destroyed\neverything, but now it's <COLOR=0x6EDC00FF> warp hole\n</COLOR>? I can't help it, should I go and\ntry it?"
+    },
+    {
+      "id": 14,
+      "ja": "マップを確認してみろ。\nワープホールの位置がわかるはずだ。",
+      "en": "Check the map. You should know the\nlocation of the warp hole."
+    },
+    {
+      "id": 15,
+      "ja": "ちっ、厄介なのが来たな…。さっさと倒して\n<COLOR=0xE60014FF>メモリーポッド</COLOR>とかいうのを壊すぞ。",
+      "en": "Tsk, something troublesome has\narrived... Kill it quickly <COLOR=0xE60014FF> Memory\nPod </COLOR> or something like that will be\ndestroyed."
+    },
+    {
+      "id": 16,
+      "ja": "24 対決汎用 （汎用）",
+      "en": "24 Confrontation general purpose\n(general purpose)"
+    },
+    {
+      "id": 17,
+      "ja": "24 対決汎用 （汎用）",
+      "en": "24 Confrontation general purpose\n(general purpose)"
+    },
+    {
+      "id": 18,
+      "ja": "通してくれるつもりはなさそうだな。\n倒して先に進むぞ。",
+      "en": "It doesn't seem like they're going\nto let me through. Defeat it and\nmove on."
+    },
+    {
+      "id": 19,
+      "ja": "24 対決汎用 （汎用）",
+      "en": "24 Confrontation general purpose\n(general purpose)"
+    },
+    {
+      "id": 20,
+      "ja": "24 対決汎用 （汎用）",
+      "en": "24 Confrontation general purpose\n(general purpose)"
+    },
+    {
+      "id": 21,
+      "ja": "血の気の多そうなやつだ。\n倒すまでは放してくれなさそうだな。",
+      "en": "He looks like he has a lot of blood.\nIt looks like he won't let go until\nI defeat him."
+    },
+    {
+      "id": 22,
+      "ja": "24 対決汎用 （汎用）",
+      "en": "24 Confrontation general purpose\n(general purpose)"
+    },
+    {
+      "id": 23,
+      "ja": "24 対決汎用 （汎用）",
+      "en": "24 Confrontation general purpose\n(general purpose)"
+    },
+    {
+      "id": 24,
+      "ja": "なんだ…？また月面に逆戻りか…。\nん？敵の反応があるな…。いってみるか…。",
+      "en": "What...? Will it return to the moon\nagain? yeah? There's a reaction from\nthe enemy... Shall I try it..."
+    },
+    {
+      "id": 25,
+      "ja": "05　敵軍増援（汎用）",
+      "en": "05 Enemy reinforcements (general\npurpose)"
+    },
+    {
+      "id": 26,
+      "ja": "ちっ、二人同時とはやってくれるな。\nおい、ここは片方ずつ倒すしかないな。",
+      "en": "Tsk, you can't do it with both of us\nat the same time. Hey, here we have\nno choice but to defeat one side at\na time."
+    },
+    {
+      "id": 27,
+      "ja": "先に<COLOR=0xE60014FF>スカル</COLOR>から狙え。<COLOR=0xE60014FF>スーパーアポロガイスト</COLOR>は\n何か様子がおかしい…。",
+      "en": "Aim at <COLOR=0xE60014FF> Skull </COLOR> first. <COLOR=0xE60014FF> Super Apollo\nGeist </COLOR> Something isn't right..."
+    }
+  ]
+}

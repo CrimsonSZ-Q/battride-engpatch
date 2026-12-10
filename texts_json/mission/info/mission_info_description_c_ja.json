@@ -1,0 +1,306 @@
+{
+  "version": 538051347,
+  "unknown": 0,
+  "entries": [
+    {
+      "id": 0,
+      "ja": "何者かの声で目が覚めたウィザード。\n彼の目に映ったのは無数の『敵』と、\n『仮面ライダー』たちだった……。\nライダーとしての戦い方を思い出せ！\n※このミッションはウィザードでプレイします。",
+      "en": "A wizard woke up to the sound of\nsomeone's voice. What he saw was\ncountless \"enemies\", They were\n``Kamen Riders''... Remember how to\nfight as a rider! *This mission will\nbe played as a wizard."
+    },
+    {
+      "id": 1,
+      "ja": "ウェザー・ドーパントがアジトに攻めてきた！\n天候を変幻自在に操り、神出鬼没に現れる\nウェザー・ドーパントを撃退しろ！",
+      "en": "Weather Dopant has attacked the\nhideout! Manipulates the weather in\na phantasmagoric manner and appears\nout of nowhere. Defeat the weather\ndopant!"
+    },
+    {
+      "id": 2,
+      "ja": "乱れ童子がアジトを襲撃している！\n森の中を自由に移動する乱れ童子を、\nバリアジェネレーターを破壊しながら\n追い詰め、撃退しろ！",
+      "en": "Random Douji is attacking the\nhideout! A wild child who moves\nfreely in the forest, While\ndestroying the barrier generator\nCorner it and repel it!"
+    },
+    {
+      "id": 3,
+      "ja": "ホースオルフェノクが侵攻の準備をしている！\nメモリーポッドを設置し、戦略的に攻めてくる\nホースオルフェノクを撃退しろ！",
+      "en": "Horse Orphnoch is preparing to\ninvade! They will set up memory pods\nand attack strategically. Defeat the\nHorse Orphnoch!"
+    },
+    {
+      "id": 4,
+      "ja": "一度倒したはずのウェザー・ドーパント、乱れ童子、\nホースオルフェノクが再び攻めてきた！\n彼らをすべて撃退しろ！",
+      "en": "Weather Dopant, who should have been\ndefeated once, Randoji, Horse\nOrphnoch is attacking again! Fight\nthem all off!"
+    },
+    {
+      "id": 5,
+      "ja": "敵が大部隊を率いて侵攻してきた！\nカナリアとライダーたちにとって『大事なもの』を\n敵の大部隊から守り通せ！",
+      "en": "The enemy has led a large army and\ninvaded! ``What's important'' for\ncanaries and riders Defend against\nlarge enemy forces!"
+    },
+    {
+      "id": 6,
+      "ja": "エターナルらを手中に収めた敵が\n総攻撃を仕掛けてきた！\nＷとともに恐竜グリードが指揮する部隊を打ち破れ！",
+      "en": "The enemy who has captured the\nEternals We've launched an all-out\nattack! Defeat the troops commanded\nby Greed the Dinosaur with W!"
+    },
+    {
+      "id": 7,
+      "ja": "動揺するライダーたちのもとに、多数の敵が攻めてきた！\n設置されたメモリータンクをすべて破壊し、\n敵を撃退しろ！",
+      "en": "A large number of enemies attack the\nshaken riders! Destroy all installed\nmemory tanks, Defeat the enemy!"
+    },
+    {
+      "id": 8,
+      "ja": "ムネモシュネの位置を特定するため、さらに\nネットワークの深部へとアクセスを試みるカナリア。\n動けないライダーたちのもとへ、カラス率いる敵が迫る！\n敵を撃退し、アクセスを続けるカナリアを守れ！",
+      "en": "To locate Mnemosyne, further Canary\nattempts to access the depths of the\nnetwork. Enemies led by Crow are\napproaching the riders who can't\nmove! Defeat the enemy and protect\nthe canary that continues to access!"
+    },
+    {
+      "id": 9,
+      "ja": "神殿へ向かい、地下を進むライダーたち。\nしかし、それを察知していたカラスは\n強固な防衛線を張っていた。\n次々と襲いかかる強敵を倒し、道を切り開け！",
+      "en": "Riders heading towards the temple\nand proceeding underground. However,\nthe crow who noticed this They had\nset up a strong defense line. Defeat\nthe powerful enemies that attack you\none after another and clear the way!"
+    },
+    {
+      "id": 10,
+      "ja": "カナリアを救出し、ムネモシュネを\n破壊するために、神殿へと急ぐライダーたち。\nだが、神殿ではカラスが彼らを待ち構えていた。\nカラスを倒し、ムネモシュネを破壊しろ！",
+      "en": "Rescue the canary and Mnemosyne\nRiders rush to the temple to destroy\nit. However, a crow was waiting for\nthem at the temple. Defeat the crow\nand destroy Mnemosyne!"
+    },
+    {
+      "id": 11,
+      "ja": "圧倒的な敵を前に、『究極の闇』をもたらすかも\nしれない、『凄まじき戦士』になることを戸惑うクウガ。\nしかし、このままではン・ダグバ・ゼバには敵わない。\n『凄まじき戦士』となってン・ダグバ・ゼバを倒せ！\n※このミッションはクウガでプレイします。",
+      "en": "In the face of an overwhelming\nenemy, it may bring the ``ultimate\ndarkness'' Kuuga is confused about\nbecoming a ``terrifying warrior.''\nHowever, as things stand, they are\nno match for N'Dagba Zeba. Become a\n“terrible warrior” and defeat\nN’Dagba Zeba! *This mission will be\nplayed as Kuuga."
+    },
+    {
+      "id": 12,
+      "ja": "過去の闘いの記憶から、水のエルへの恐怖心が\nぬぐいきれないアギト。そんなアギトを、これまで\n共に戦ってきた氷川が励ましてくれるのだった。\n恐怖に打ち勝ち、水のエルを倒せ！\n※このミッションはアギトでプレイします。",
+      "en": "From memories of past battles, fear\nof water El Agito cannot be wiped\naway. Until now, such Agito Hikawa,\nwho has fought alongside him, gives\nhim encouragement. Overcome your\nfear and defeat the El of Water!\n*This mission will be played as\nAgito."
+    },
+    {
+      "id": 13,
+      "ja": "とらわれてしまった神崎優衣を助け出すため、\nミラーワールドへと踏み込んだ龍騎の前に、\nオーディンが立ちはだかる！時を同じくして現れた\n謎の協力者と共に、オーディンを打ち破れ！\n※このミッションは龍騎でプレイします。",
+      "en": "In order to rescue Yui Kanzaki, who\nis trapped, Before Ryuki stepped\ninto the mirror world, Odin stands\nin the way! appeared at the same\ntime Defeat Odin with your\nmysterious allies! *This mission\nwill be played as Ryuki."
+    },
+    {
+      "id": 14,
+      "ja": "人間を捨てたホースオルフェノクは、軍勢を従えて、\n人間の夢を守ろうとするファイズの前に立ちはだかる。\nホースオルフェノクのもとへ向かい、撃破せよ！\n※このミッションはファイズでプレイします。",
+      "en": "Horse Orphnoch, who abandoned\nhumans, led an army, Faiz stands in\nthe way as he tries to protect the\ndreams of humans. Head to the Horse\nOrphnoch and defeat it! *This\nmission will be played as Faiz."
+    },
+    {
+      "id": 15,
+      "ja": "ジョーカーがバトルファイトの勝者となり、\n世界のリセットが始まってしまった。\n際限なく現れるダークローチをかき分け、\nジョーカーのもとへ向かえ！\n※このミッションはブレイドでプレイします。",
+      "en": "Joker is the winner of the battle\nfight, The world reset has begun.\nPushing through the endless dark\nroaches, Head to the Joker! *This\nmission will be played with Blade."
+    },
+    {
+      "id": 16,
+      "ja": "魔化魍の変異種である『乱れ童子』が現れた。\n響鬼は先行した威吹鬼を追い、山中へと入っていく。\n変幻自在に森の中を飛び回る乱れ童子を追い、\n威吹鬼と協力して撃破せよ！\n※このミッションは響鬼でプレイします。",
+      "en": "A mutant type of demonic mackerel,\n``Disturbed Douji'', has appeared.\nHibuki chases Ibuki, who was ahead\nof him, and goes into the mountains.\nChasing a wild child who flies\naround the forest in a\nphantasmagoric manner, Cooperate\nwith the Ibuki demon and defeat him!\n*This mission will be played as\nHibiki."
+    },
+    {
+      "id": 17,
+      "ja": "妹を取り戻すため、皆既日蝕へ向かったカブト。\nその間、カッシスワームの侵攻を食い止めるガタック。\nしかし、敵の強力な攻撃の前に絶対絶命になってしまう。\n窮地に陥ったガタックを助け、カッシスワームを倒せ！\n※このミッションはカブトでプレイします。",
+      "en": "Kabuto heads towards a total solar\neclipse to get his sister back.\nMeanwhile, Gatak stops the invasion\nof Cassisworm. However, he is\ncompletely doomed by the enemy's\npowerful attack. Help Gatack who is\nin trouble and defeat Cassis Worm!\n*This mission will be played as\nKabuto."
+    },
+    {
+      "id": 18,
+      "ja": "アルビノレオイマジンが、野上良太郎の姉、\n野上愛理を狙って行動を開始した。\n時空の歪を追いかけ、ゼロノスと協力して\nアルビノレオイマジンを倒せ！\n※このミッションは電王でプレイします。",
+      "en": "Albino Leo Imagine is Ryotaro\nNogami's older sister. They started\ntaking action targeting Airi Nogami.\nChasing the distortion of space-time\nand cooperating with Zeronos Defeat\nAlbino Leo Imagine! *This mission\nwill be played as Den-O."
+    },
+    {
+      "id": 19,
+      "ja": "自らがキングであると宣言したキバのもとに、\nダークキバが戦いを申しこむ。そこへ突如として\n赤い光球が飛来した。バリアを破壊しながら進み、\n過去の亡霊を再び打ち砕け！\n※このミッションはキバでプレイします。",
+      "en": "Under Kiba, who declared himself the\nking, Dark Kiva challenges you to a\nfight. Suddenly there A red ball of\nlight came flying. Proceed while\ndestroying the barrier, Shatter the\nghosts of the past once again! *This\nmission will be played in Kiva."
+    },
+    {
+      "id": 20,
+      "ja": "ディケイドに決闘を申し込むスーパーアポロガイスト。\nしかし、それはディケイドをおびき出すためで、\n採石場には卑劣な罠が多数仕掛けられていた。\n罠をかいくぐり、スーパーアポロガイストを倒すのだ！\n※このミッションはディケイドでプレイします。",
+      "en": "Super Apollo Geist challenges Decade\nto a duel. However, it was to lure\nDecade out. Many sneaky traps were\nset in the quarry. Evade the traps\nand defeat the Super Apollogeist!\n*This mission will be played in\ndecades."
+    },
+    {
+      "id": 21,
+      "ja": "遂にウェザー・ドーパントにたどり着いたＷとアクセル。\n去っていってしまったウェザーを前に、アクセルが暴走。\n一人でウェザーを追いかけてしまう。\nアクセルのもとに急ぎ、ウェザー・ドーパントを倒せ！\n※このミッションはＷでプレイします。",
+      "en": "W and Axel finally arrive at Weather\nDopant. Axel goes out of control in\nfront of Weather who has left. I end\nup chasing Weather all by myself.\nRush to Axel and defeat Weather\nDopant! *This mission is played with\nW."
+    },
+    {
+      "id": 22,
+      "ja": "恐竜グリードは、メダルの器を暴走させ、\n世界の終末を始めようとしている。\nあふれ出た屑ヤミーからバリケードを守り、\n待ち構える恐竜グリードを倒せ！\n※このミッションはオーズでプレイします。",
+      "en": "Dinosaur Greed causes the medal\nvessel to go out of control. The end\nof the world is about to begin.\nProtect the barricade from the\noverflowing trash, Defeat the\nwaiting dinosaur Greed! *This\nmission will be played in OOO."
+    },
+    {
+      "id": 23,
+      "ja": "サジタリウス・ゾディアーツが地上の壊滅と引き換えに\nダークネビュラを開こうとしている。\nメテオと協力し、サジタリウスの野望を打ち砕け！\nそしてサジタリウスの支配から天高を解き放て！\n※このミッションはフォーゼでプレイします。",
+      "en": "Sagittarius Zodiarts in exchange for\nthe destruction of the earth I'm\nabout to open Dark Nebula. Cooperate\nwith Meteor and crush Sagittarius'\nambition! And release Tendaka from\nthe control of Sagittarius! *This\nmission will be played with Fourze."
+    },
+    {
+      "id": 24,
+      "ja": "赤いファントム『フェニックス』がゲートの少年を\n絶望させるために、少年の親を探している。\n少年、そしてウィザード本人にとっても大事な\n両親の記憶を守り、フェニックスを打ち破れ！\n※このミッションはウィザードでプレイします。",
+      "en": "The red phantom \"Phoenix\" takes the\nboy at the gate I'm looking for the\nboy's parents to make him despair.\nimportant to the boy and the wizard\nhimself. Protect your parents'\nmemories and defeat the Phoenix!\n*This mission will be played as a\nwizard."
+    },
+    {
+      "id": 25,
+      "ja": "この『鳥籠』世界を維持・管理しているのは、\n『ムネモシュネ』という装置であることが判明した。\nムネモシュネの位置を特定するため、\nアクセスポイントを開き、そこへ急行しろ！",
+      "en": "The people who maintain and manage\nthis “Birdcage” world are: It turned\nout to be a device called\n``Mnemosyne''. To locate Mnemosyne,\nOpen the access point and rush\nthere!"
+    },
+    {
+      "id": 26,
+      "ja": "アクセスポイントで見つかったキーワードからは\nムネモシュネの位置は特定できていない。\nしかし、引き続き情報を手に入れる必要がある。\nアクセスポイントを開き、そこへ急行しろ！",
+      "en": "From the keywords found at the\naccess point Mnemosyne's location\nhas not been determined. But we\nstill need to stay informed. Open\nthe access point and rush there!"
+    },
+    {
+      "id": 27,
+      "ja": "アクセスポイントで見つかったのは謎のキーワード\nだけだった。これが意味する事はまだわからないが、\n引き続き情報を手に入れる必要がある。\nアクセスポイントを開き、そこへ急行しろ！",
+      "en": "Mysterious keyword found on access\npoint It was just that. I still\ndon't know what this means, but We\nneed to continue to obtain\ninformation. Open the access point\nand rush there!"
+    },
+    {
+      "id": 28,
+      "ja": "他のライダーを探すべく、探索を続けるライダーたち。\nビーストの居場所が判明したが、彼はファントムを狙う\nライバルが来たと勘違いしているようだ。\n誤解を解き、ビーストを仲間にしろ！",
+      "en": "Riders continue their search to find\nother riders. The Beast's location\nis discovered, but he targets the\nPhantom. It seems that he mistakenly\nthinks that a rival has arrived.\nClear up the misunderstanding and\nmake the beast your friend!"
+    },
+    {
+      "id": 29,
+      "ja": "他のライダーを探すべく、歩みを進めるライダーたち。\nこの山中にＮＥＷ電王がいることがわかったが、\nそこに敵の影が忍び寄っていた。\n彼らより先に、ＮＥＷ電王を探し出せ！",
+      "en": "Riders move forward in search of\nother riders. I found out that there\nis a NEW Den-O in this mountain, The\nshadow of the enemy was creeping up\nthere. Find the NEW Den-O before\nthey do!"
+    },
+    {
+      "id": 30,
+      "ja": "他のライダーの話を聞いた、ライダーたち。\nエターナルの力を借りるべく、街へとやってきたが、\nその街は何者かに襲われていた。\n襲撃者から街を救い、エターナルを仲間にしろ！",
+      "en": "Riders who listened to other riders.\nI came to the city to borrow the\npower of Eternal, but The city was\nbeing attacked by someone. Save the\ncity from the attackers and recruit\nEternals!"
+    },
+    {
+      "id": 31,
+      "ja": "他のライダーを探し続けるライダーたち。\n廃倉庫で、スカルが潜入捜査中であることが判明した。　\nスカルの依頼を完遂し、彼に協力を求めろ！",
+      "en": "Riders continue to search for other\nriders. It turns out that Skull is\nworking undercover in an abandoned\nwarehouse. Complete Skull's request\nand ask for his cooperation!"
+    },
+    {
+      "id": 32,
+      "ja": "これまで手に入ったキーワードから、\n何かしらの文章が作れそうだ。\nおそらくあと１つ手に入れれば完成するだろう。\nアクセスポイントを開き、そこへ急行しろ！",
+      "en": "From the keywords you have obtained\nso far, I think I can write some\nsentences. Probably if I get one\nmore, I'll be done. Open the access\npoint and rush there!"
+    },
+    {
+      "id": 33,
+      "ja": "『裏切り者』は気になるが、\n調査を止めるわけにもいかない。\nカナリアがシステムにアクセスする時間を稼ぐため、\n陽動に出て敵をひきつけろ！",
+      "en": "I'm curious about \"Traitor\", We\ncan't stop the investigation. To buy\ntime for the canary to access the\nsystem, Go on a diversion and\nattract the enemy!"
+    },
+    {
+      "id": 34,
+      "ja": "ムネモシュネのある神殿へと向かうライダーたち。\nだが、眼前に堅牢な要塞のような廃倉庫が立ちはだかる。\n地理的にここを避けて進むことはできない。\n大量の敵を蹴散らし、先へと進め！",
+      "en": "The riders head to the temple where\nMnemosyne is located. However, an\nabandoned warehouse that looks like\na solid fortress stands in front of\nthem. Geographically speaking, it is\nimpossible to avoid this area. Kick\noff a large number of enemies and\nmove forward!"
+    },
+    {
+      "id": 35,
+      "ja": "スーパーアポロガイストの言う『メモリータンク』。\nそれを破壊することでカナリアの記憶が\n戻る可能性があるという。\n厳重に守られたメモリータンクをすべて破壊しろ！",
+      "en": "Super Apollogeist calls it a \"memory\ntank.\" By destroying it, Canary's\nmemory will be restored. There is a\npossibility that he will return.\nDestroy all the heavily guarded\nmemory tanks!"
+    },
+    {
+      "id": 36,
+      "ja": "まだムネモシュネにつながる有力な情報は\n手に入っていない。しかし、他に有効打がない以上、\n引き続き情報を手に入れる必要がある。\nアクセスポイントを開き、そこへ急行しろ！",
+      "en": "There is still significant\ninformation that leads to Mnemosyne.\nNot available. However, since there\nis no other effective attack, We\nneed to continue to obtain\ninformation. Open the access point\nand rush there!"
+    },
+    {
+      "id": 37,
+      "ja": "クウガは記憶の檻にとらわれ、\n仮面ライダーとしての魂をなくしかけている。　\n彼の深層心理にダイブし、記憶をたどることで、\nみんなの笑顔のために戦うという気持ちを奮い立たせろ！",
+      "en": "Kuuga is trapped in a cage of\nmemories, He is losing his soul as a\nKamen Rider. By diving into his deep\npsychology and tracing his memories,\nInspire your will to fight for\neveryone's smiles!"
+    },
+    {
+      "id": 38,
+      "ja": "アギトは記憶の檻にとらわれ、\n仮面ライダーとしての魂をなくしかけている。　\n彼の深層心理にダイブし、記憶をたどることで、\n人類のために戦うという気持ちを奮い立たせろ！",
+      "en": "Agito is trapped in a cage of\nmemories, He is losing his soul as a\nKamen Rider. By diving into his deep\npsychology and tracing his memories,\nInspire your will to fight for\nhumanity!"
+    },
+    {
+      "id": 39,
+      "ja": "龍騎は記憶の檻にとらわれ、\n仮面ライダーとしての魂をなくしかけている。　\n彼の深層心理にダイブし、記憶をたどることで、\n何を願っていたのかを思い出させろ！",
+      "en": "Ryuki is trapped in a cage of\nmemories, He is losing his soul as a\nKamen Rider. By diving into his deep\npsychology and tracing his memories,\nRemind me of what I was hoping for!"
+    },
+    {
+      "id": 40,
+      "ja": "ファイズは記憶の檻にとらわれ、仮面ライダーとしての\n魂をなくしかけている。彼の記憶をたどることで、\n何を守りたかったのかを思い出させろ！\n※進めるとファイズ、クウガ、龍騎、フォーゼ、\n　ディケイドが使用可能！",
+      "en": "Faiz is trapped in a cage of\nmemories, and as a Kamen Rider. I'm\nlosing my soul. By following his\nmemory, Remind me of what I wanted\nto protect! *As you progress, Faiz,\nKuuga, Ryuki, Fourze, Decade is\navailable!"
+    },
+    {
+      "id": 41,
+      "ja": "ブレイドは記憶の檻にとらわれ、\n仮面ライダーとしての魂をなくしかけている。　\n彼の深層心理にダイブし、記憶をたどることで、\n彼が何を守りたかったのか、思い出させろ！",
+      "en": "Blade is trapped in a cage of\nmemories, He is losing his soul as a\nKamen Rider. By diving into his deep\npsychology and tracing his memories,\nRemind him of what he wanted to\nprotect!"
+    },
+    {
+      "id": 42,
+      "ja": "響鬼は記憶の檻にとらわれ、仮面ライダーとしての\n魂をなくしかけている。彼の記憶をたどることで、\n彼が戦う覚悟を思い出させろ！\n※進めると響鬼、カブト、キバ、オーズが使用可能！",
+      "en": "Hibiki is trapped in a cage of\nmemories, and as a Kamen Rider. I'm\nlosing my soul. By following his\nmemory, Remind him of his\ndetermination to fight! *As you\nprogress, you can use Hibiki,\nKabuto, Kiba, and Oars!"
+    },
+    {
+      "id": 43,
+      "ja": "カブトは記憶の檻にとらわれ、\n仮面ライダーとしての魂をなくしかけている。　\n彼の深層心理にダイブし、記憶をたどることで、\n総てを司るものとしての誇りを奮い立たせろ！",
+      "en": "Kabuto is trapped in a cage of\nmemories, He is losing his soul as a\nKamen Rider. By diving into his deep\npsychology and tracing his memories,\nInspire your pride as the one who\ncontrols everything!"
+    },
+    {
+      "id": 44,
+      "ja": "電王は記憶の檻にとらわれ、\n仮面ライダーとしての魂をなくしかけている。　\n彼の深層心理にダイブし、記憶をたどることで、\n忘れている大事な仲間のことを思い出させろ！",
+      "en": "Den-O is trapped in a cage of\nmemories, He is losing his soul as a\nKamen Rider. By diving into his deep\npsychology and tracing his memories,\nRemind your forgotten important\nfriends!"
+    },
+    {
+      "id": 45,
+      "ja": "キバは記憶の檻にとらわれ、\n仮面ライダーとしての魂をなくしかけている。　\n彼の深層心理にダイブし、記憶をたどることで、\nファンガイアと人間の架け橋になる決意を思い出させろ！",
+      "en": "Kiba is trapped in a cage of\nmemories, He is losing his soul as a\nKamen Rider. By diving into his deep\npsychology and tracing his memories,\nRemind me of my determination to\nbecome a bridge between Fangaia and\nhumans!"
+    },
+    {
+      "id": 46,
+      "ja": "ディケイドは記憶の檻にとらわれ、\n仮面ライダーとしての魂をなくしかけている。　\n彼の深層心理にダイブし、記憶をたどることで、\n出会った仲間との旅を思い出させろ！",
+      "en": "Decade is trapped in a cage of\nmemories, He is losing his soul as a\nKamen Rider. By diving into his deep\npsychology and tracing his memories,\nReminisce the journey with the\nfriends you met!"
+    },
+    {
+      "id": 47,
+      "ja": "Ｗは記憶の檻にとらわれ、仮面ライダーとしての\n魂をなくしかけている。彼らの記憶をたどることで、\n彼らが向き合った罪と覚悟を思い出させろ！\n※進めるとＷ、電王、ブレイド、アギトが使用可能！",
+      "en": "W is trapped in a cage of memories,\nand as a Kamen Rider. I'm losing my\nsoul. By following their memories,\nRemind them of the sins they faced\nand their resolve! *If you advance,\nyou can use W, Den-O, Blade, and\nAgito!"
+    },
+    {
+      "id": 48,
+      "ja": "オーズは記憶の檻にとらわれ、\n仮面ライダーとしての魂をなくしかけている。　\n彼の深層心理にダイブし、記憶をたどることで、\n彼が本当に欲したものを思い起こさせろ！",
+      "en": "Oz is trapped in a cage of memories,\nHe is losing his soul as a Kamen\nRider. By diving into his deep\npsychology and tracing his memories,\nRemind him of what he really wanted!"
+    },
+    {
+      "id": 49,
+      "ja": "フォーゼは記憶の檻にとらわれ、\n仮面ライダーとしての魂をなくしかけている。　\n彼の深層心理にダイブし、記憶をたどることで、\n友達との絆を思い起こさせろ！",
+      "en": "Fourze is trapped in a cage of\nmemories, He is losing his soul as a\nKamen Rider. By diving into his deep\npsychology and tracing his memories,\nRemind yourself of the bonds you\nhave with your friends!"
+    },
+    {
+      "id": 50,
+      "ja": "メモリーポイントを移送中の敵に遭遇した。\n敵の戦力を削ぎ、大量のメモリーポイントを\n手に入れる千載一遇のチャンスだ！\n時間内にできるだけ多くの大ショッカー戦闘員を倒せ！",
+      "en": "Encountered an enemy who was\ntransferring memory points. Reduce\nthe enemy's strength and collect a\nlarge amount of memory points. This\nis a once-in-a-lifetime chance to\nget it! Defeat as many Big Shocker\nfighters as possible within the\ntime!"
+    },
+    {
+      "id": 51,
+      "ja": "ダミー　ＣＯＰ２",
+      "en": "Dummy COP2"
+    },
+    {
+      "id": 52,
+      "ja": "ダミー　ＣＯＰ３",
+      "en": "Dummy COP3"
+    },
+    {
+      "id": 53,
+      "ja": "ダミー　ＣＯＰ４",
+      "en": "Dummy COP4"
+    },
+    {
+      "id": 54,
+      "ja": "ダミー　ＣＯＰ５",
+      "en": "Dummy COP5"
+    },
+    {
+      "id": 55,
+      "ja": "ダミー　ＣＯＰ６",
+      "en": "Dummy COP6"
+    },
+    {
+      "id": 56,
+      "ja": "ダミー　ＣＯＰ７",
+      "en": "Dummy COP7"
+    },
+    {
+      "id": 57,
+      "ja": "ダミー　ＣＯＰ８",
+      "en": "Dummy COP8"
+    },
+    {
+      "id": 58,
+      "ja": "ダミー　ＣＯＰ９",
+      "en": "Dummy COP9"
+    },
+    {
+      "id": 59,
+      "ja": "ダミー　ＣＯＰ１０",
+      "en": "Dummy COP10"
+    }
+  ]
+}

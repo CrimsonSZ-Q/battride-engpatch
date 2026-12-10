@@ -1,0 +1,66 @@
+{
+  "version": 538051347,
+  "unknown": 0,
+  "entries": [
+    {
+      "id": 0,
+      "ja": "モノリス",
+      "en": "monolith"
+    },
+    {
+      "id": 1,
+      "ja": "輸送ヘリ",
+      "en": "transport helicopter"
+    },
+    {
+      "id": 2,
+      "ja": "機銃ヘリ",
+      "en": "machine gun helicopter"
+    },
+    {
+      "id": 3,
+      "ja": "ミサイルヘリ",
+      "en": "missile helicopter"
+    },
+    {
+      "id": 4,
+      "ja": "バリアジェネレーター",
+      "en": "barrier generator"
+    },
+    {
+      "id": 5,
+      "ja": "メモリータンク",
+      "en": "memory tank"
+    },
+    {
+      "id": 6,
+      "ja": "バリケード",
+      "en": "barricade"
+    },
+    {
+      "id": 7,
+      "ja": "メモリータンク（防衛）",
+      "en": "Memory tank (defense)"
+    },
+    {
+      "id": 8,
+      "ja": "ムネモシュネ",
+      "en": "Mnemosyne"
+    },
+    {
+      "id": 9,
+      "ja": "メモリーポッド",
+      "en": "memory pod"
+    },
+    {
+      "id": 10,
+      "ja": "メモリーポッド（防衛）",
+      "en": "Memory pod (defense)"
+    },
+    {
+      "id": 11,
+      "ja": "終端",
+      "en": "termination"
+    }
+  ]
+}

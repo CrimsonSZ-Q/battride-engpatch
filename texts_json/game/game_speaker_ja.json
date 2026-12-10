@@ -1,0 +1,376 @@
+{
+  "version": 538051347,
+  "unknown": 0,
+  "entries": [
+    {
+      "id": 0,
+      "ja": "クウガ",
+      "en": "Kuuga"
+    },
+    {
+      "id": 1,
+      "ja": "アギト",
+      "en": "Agito"
+    },
+    {
+      "id": 2,
+      "ja": "龍騎",
+      "en": "Ryuki"
+    },
+    {
+      "id": 3,
+      "ja": "ファイズ",
+      "en": "Faiz"
+    },
+    {
+      "id": 4,
+      "ja": "ブレイド",
+      "en": "Blade"
+    },
+    {
+      "id": 5,
+      "ja": "響鬼",
+      "en": "Hibiki"
+    },
+    {
+      "id": 6,
+      "ja": "カブト",
+      "en": "Kabuto"
+    },
+    {
+      "id": 7,
+      "ja": "電王",
+      "en": "Den-O"
+    },
+    {
+      "id": 8,
+      "ja": "キバ",
+      "en": "Kiva"
+    },
+    {
+      "id": 9,
+      "ja": "ディケイド",
+      "en": "Decade"
+    },
+    {
+      "id": 10,
+      "ja": "ディエンド",
+      "en": "Diend"
+    },
+    {
+      "id": 11,
+      "ja": "Ｗ",
+      "en": "W"
+    },
+    {
+      "id": 12,
+      "ja": "オーズ",
+      "en": "OOO"
+    },
+    {
+      "id": 13,
+      "ja": "フォーゼ",
+      "en": "Fourze"
+    },
+    {
+      "id": 14,
+      "ja": "シャドームーン",
+      "en": "Shadow Moon"
+    },
+    {
+      "id": 15,
+      "ja": "ショッカー戦闘員",
+      "en": "Shocker Fighter"
+    },
+    {
+      "id": 16,
+      "ja": "ライオトルーパー",
+      "en": "Riotrooper"
+    },
+    {
+      "id": 17,
+      "ja": "ワーム",
+      "en": "Worm"
+    },
+    {
+      "id": 18,
+      "ja": "ライダー達",
+      "en": "Riders"
+    },
+    {
+      "id": 19,
+      "ja": "Ｇ３－Ｘ",
+      "en": "G3-X"
+    },
+    {
+      "id": 20,
+      "ja": "水のエル",
+      "en": "Water El"
+    },
+    {
+      "id": 21,
+      "ja": "ガタック",
+      "en": "Gatack"
+    },
+    {
+      "id": 22,
+      "ja": "アクセル",
+      "en": "Accel"
+    },
+    {
+      "id": 23,
+      "ja": "ウェザー・ドーパント",
+      "en": "Weather Dopant"
+    },
+    {
+      "id": 24,
+      "ja": "ウィザード",
+      "en": "Wizard"
+    },
+    {
+      "id": 25,
+      "ja": "ナイト",
+      "en": "Knight"
+    },
+    {
+      "id": 26,
+      "ja": "カイザ",
+      "en": "Kaixa"
+    },
+    {
+      "id": 27,
+      "ja": "ギャレン",
+      "en": "Garren"
+    },
+    {
+      "id": 28,
+      "ja": "威吹鬼",
+      "en": "Ibuki"
+    },
+    {
+      "id": 29,
+      "ja": "ゼロノス",
+      "en": "Zeronos"
+    },
+    {
+      "id": 30,
+      "ja": "イクサ",
+      "en": "Ixa"
+    },
+    {
+      "id": 31,
+      "ja": "バース",
+      "en": "Birth"
+    },
+    {
+      "id": 32,
+      "ja": "メテオ",
+      "en": "Meteor"
+    },
+    {
+      "id": 33,
+      "ja": "ビースト",
+      "en": "Beast"
+    },
+    {
+      "id": 34,
+      "ja": "ＮＥＷ電王",
+      "en": "NEW Den-O"
+    },
+    {
+      "id": 35,
+      "ja": "ダークキバ",
+      "en": "Dark Kiva"
+    },
+    {
+      "id": 36,
+      "ja": "エターナル",
+      "en": "Eternal"
+    },
+    {
+      "id": 37,
+      "ja": "スカル",
+      "en": "Skull"
+    },
+    {
+      "id": 38,
+      "ja": "ン・ダグバ・ゼバ",
+      "en": "N Dagba Zeba"
+    },
+    {
+      "id": 39,
+      "ja": "オーディン",
+      "en": "Odin"
+    },
+    {
+      "id": 40,
+      "ja": "ホースオルフェノク",
+      "en": "Horse Orphnoch"
+    },
+    {
+      "id": 41,
+      "ja": "アルビノジョーカー",
+      "en": "Albino Joker"
+    },
+    {
+      "id": 42,
+      "ja": "ジョーカー",
+      "en": "Joker"
+    },
+    {
+      "id": 43,
+      "ja": "乱れ童子",
+      "en": "Random Douji"
+    },
+    {
+      "id": 44,
+      "ja": "カッシスワーム　ディミディウス",
+      "en": "Cassis Worm Dimidius"
+    },
+    {
+      "id": 45,
+      "ja": "カッシスワーム　グラディウス",
+      "en": "Cassis worm gladius"
+    },
+    {
+      "id": 46,
+      "ja": "アルビノレオ　イマジン",
+      "en": "Albino Leo Imagine"
+    },
+    {
+      "id": 47,
+      "ja": "バットファンガイア",
+      "en": "Batfangaia"
+    },
+    {
+      "id": 48,
+      "ja": "スーパーアポロガイスト",
+      "en": "Super Apollo Geist"
+    },
+    {
+      "id": 49,
+      "ja": "恐竜グリード",
+      "en": "Dinosaur Greed"
+    },
+    {
+      "id": 50,
+      "ja": "サジタリウス・ゾディアーツ",
+      "en": "Sagittarius Zodiarts"
+    },
+    {
+      "id": 51,
+      "ja": "フェニックス",
+      "en": "Phoenix"
+    },
+    {
+      "id": 52,
+      "ja": "モモタロス",
+      "en": "Momotaros"
+    },
+    {
+      "id": 53,
+      "ja": "ウラタロス",
+      "en": "Urataros"
+    },
+    {
+      "id": 54,
+      "ja": "キンタロス",
+      "en": "Quintaros"
+    },
+    {
+      "id": 55,
+      "ja": "リュウタロス",
+      "en": "Ryutaros"
+    },
+    {
+      "id": 56,
+      "ja": "良太郎",
+      "en": "Ryotaro"
+    },
+    {
+      "id": 57,
+      "ja": "翔太郎",
+      "en": "Shotaro"
+    },
+    {
+      "id": 58,
+      "ja": "フィリップ",
+      "en": "Philippe"
+    },
+    {
+      "id": 59,
+      "ja": "アンク",
+      "en": "Ankh"
+    },
+    {
+      "id": 60,
+      "ja": "カナリア",
+      "en": "Canary"
+    },
+    {
+      "id": 61,
+      "ja": "カラス",
+      "en": "Crow"
+    },
+    {
+      "id": 62,
+      "ja": "Ｗ",
+      "en": "W"
+    },
+    {
+      "id": 63,
+      "ja": "翔太郎",
+      "en": "Shotaro"
+    },
+    {
+      "id": 64,
+      "ja": "フィリップ",
+      "en": "Philippe"
+    },
+    {
+      "id": 65,
+      "ja": "ナース",
+      "en": "Nurse"
+    },
+    {
+      "id": 66,
+      "ja": "翼",
+      "en": "Wings"
+    },
+    {
+      "id": 67,
+      "ja": "キバットバットⅢ世",
+      "en": "Kivatbat III"
+    },
+    {
+      "id": 68,
+      "ja": "キバットバットⅡ世",
+      "en": "Kivatbat II"
+    },
+    {
+      "id": 69,
+      "ja": "キバーラ",
+      "en": "Kivara"
+    },
+    {
+      "id": 70,
+      "ja": "テディ",
+      "en": "Teddy"
+    },
+    {
+      "id": 71,
+      "ja": "デネブ",
+      "en": "Deneb"
+    },
+    {
+      "id": 72,
+      "ja": "？？？",
+      "en": "? ? ?"
+    },
+    {
+      "id": 73,
+      "ja": "ディケイド激情態",
+      "en": "Decade Passion"
+    }
+  ]
+}

@@ -1,0 +1,76 @@
+{
+  "version": 538051347,
+  "unknown": 0,
+  "entries": [
+    {
+      "id": 0,
+      "ja": "ギャラリー",
+      "en": "Gallery"
+    },
+    {
+      "id": 1,
+      "ja": "フィギュアビュワー",
+      "en": "Figure Viewer"
+    },
+    {
+      "id": 2,
+      "ja": "ショップ",
+      "en": "Shop"
+    },
+    {
+      "id": 3,
+      "ja": "サウンド鑑賞",
+      "en": "Sound Player"
+    },
+    {
+      "id": 4,
+      "ja": "データアプリ",
+      "en": "Data App"
+    },
+    {
+      "id": 5,
+      "ja": "ライダーロード",
+      "en": "Rider Road"
+    },
+    {
+      "id": 6,
+      "ja": "激闘！ライダーロード",
+      "en": "Fierce Fight! Rider Road"
+    },
+    {
+      "id": 7,
+      "ja": "共闘！タッグロード",
+      "en": "Co-op! Tag Road"
+    },
+    {
+      "id": 8,
+      "ja": "再挑戦",
+      "en": "Retry"
+    },
+    {
+      "id": 9,
+      "ja": "セッティングへ戻る",
+      "en": "Back to Settings"
+    },
+    {
+      "id": 10,
+      "ja": "メインメニューへ戻る",
+      "en": "Back to Main Menu"
+    },
+    {
+      "id": 11,
+      "ja": "NORMAL",
+      "en": "NORMAL"
+    },
+    {
+      "id": 12,
+      "ja": "HARD",
+      "en": "HARD"
+    },
+    {
+      "id": 13,
+      "ja": "VERY HARD",
+      "en": "VERY HARD"
+    }
+  ]
+}

@@ -1,0 +1,51 @@
+{
+  "version": 538051347,
+  "unknown": 0,
+  "entries": [
+    {
+      "id": 0,
+      "ja": "<COLOR=0xE60014FF>ウェザー・ドーパント</COLOR>を倒せ！",
+      "en": "Defeat <COLOR=0xE60014FF> Weather Dopant </COLOR>!"
+    },
+    {
+      "id": 1,
+      "ja": "マップを確認して先へ進め！",
+      "en": "Check the map and proceed!"
+    },
+    {
+      "id": 2,
+      "ja": "<COLOR=0xE60014FF>ウェザー・ドーパント</COLOR>を倒せ！",
+      "en": "Defeat <COLOR=0xE60014FF> Weather Dopant </COLOR>!"
+    },
+    {
+      "id": 3,
+      "ja": "敵をすべて倒して先へ進め！",
+      "en": "Defeat all enemies and advance!"
+    },
+    {
+      "id": 4,
+      "ja": "各所に移動する<COLOR=0xE60014FF>ウェザー・ドーパント</COLOR>を\n追いかけて倒せ！",
+      "en": "<COLOR=0xE60014FF> weather dopant </COLOR> that moves to\nvarious places Chase and defeat it!"
+    },
+    {
+      "id": 5,
+      "ja": "マップを確認し、<COLOR=0xE60014FF>ウェザー・ドーパント</COLOR>に追いつけ！",
+      "en": "Check the map and catch up with <COLOR=0xE60014FF>\nWeather Dopant </COLOR>!"
+    },
+    {
+      "id": 6,
+      "ja": "<COLOR=0xE60014FF>ウェザー・ドーパント</COLOR>を倒せ！",
+      "en": "Defeat <COLOR=0xE60014FF> Weather Dopant </COLOR>!"
+    },
+    {
+      "id": 7,
+      "ja": "敵をすべて倒して先へ進め！",
+      "en": "Defeat all enemies and advance!"
+    },
+    {
+      "id": 8,
+      "ja": "<COLOR=0xE60014FF>ウェザー・ドーパント</COLOR>に追いついて倒せ！",
+      "en": "Catch up and defeat <COLOR=0xE60014FF> Weather Dopant\n</COLOR>!"
+    }
+  ]
+}

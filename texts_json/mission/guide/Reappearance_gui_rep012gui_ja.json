@@ -1,0 +1,51 @@
+{
+  "version": 538051347,
+  "unknown": 0,
+  "entries": [
+    {
+      "id": 0,
+      "ja": "<COLOR=0x78A0FAFF>バリケード</COLOR>が破壊されると、屑ヤミーが\n避難した人々のところへ行ってしまう。\n\n<COLOR=0x78A0FAFF>バリケード</COLOR>を破壊されないように、守りながら戦え！",
+      "en": "When <COLOR=0x78A0FAFF> barricade </COLOR> is destroyed, Kuzu\nYummy Go to the evacuated people.\n\n<COLOR=0x78A0FAFF> Barricade Fight while protecting </COLOR>\nfrom being destroyed!"
+    },
+    {
+      "id": 1,
+      "ja": "周囲の敵をすべて倒して<COLOR=0x78A0FAFF>バリケード</COLOR>を守れ！",
+      "en": "Defeat all surrounding enemies and\nprotect <COLOR=0x78A0FAFF> barricade </COLOR>!"
+    },
+    {
+      "id": 2,
+      "ja": "マップを確認して<COLOR=0x78A0FAFF>バース</COLOR>のもとへ急げ！",
+      "en": "Check the map and hurry to <COLOR=0x78A0FAFF> berth </COLOR>!"
+    },
+    {
+      "id": 3,
+      "ja": "周囲の敵をすべて倒せ！",
+      "en": "Defeat all surrounding enemies!"
+    },
+    {
+      "id": 4,
+      "ja": "街の数ヶ所で<COLOR=0x78A0FAFF>バリケード</COLOR>に屑ヤミーが押し寄せている。\n\n各所の<COLOR=0x78A0FAFF>バリケード</COLOR>へと向かい、破壊されないように守れ！",
+      "en": "The <COLOR=0x78A0FAFF> barricade </COLOR> is being crowded\nwith trash in several places in the\ncity.\n\nHead to the <COLOR=0x78A0FAFF> barricades </COLOR> in various\nplaces and protect them from being\ndestroyed!"
+    },
+    {
+      "id": 5,
+      "ja": "敵を全て倒して<COLOR=0x78A0FAFF>バリケード</COLOR>を守れ！",
+      "en": "Defeat all enemies and protect <COLOR=0x78A0FAFF>\nbarricade </COLOR>!"
+    },
+    {
+      "id": 6,
+      "ja": "次の<COLOR=0x78A0FAFF>バリケード</COLOR>へ急げ！",
+      "en": "Hurry to the next <COLOR=0x78A0FAFF> barricade </COLOR>!"
+    },
+    {
+      "id": 7,
+      "ja": "マップを確認しながら<COLOR=0xE60014FF>恐竜グリード</COLOR>のもとへ急げ！",
+      "en": "Check the map and hurry to <COLOR=0xE60014FF> Dinosaur\nGreed </COLOR>!"
+    },
+    {
+      "id": 8,
+      "ja": "<COLOR=0xE60014FF>恐竜グリード</COLOR>を倒せ！",
+      "en": "<COLOR=0xE60014FF> Dinosaur Greed Defeat </COLOR>!"
+    }
+  ]
+}

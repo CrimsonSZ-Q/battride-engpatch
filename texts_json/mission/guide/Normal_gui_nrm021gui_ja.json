@@ -1,0 +1,66 @@
+{
+  "version": 538051347,
+  "unknown": 0,
+  "entries": [
+    {
+      "id": 0,
+      "ja": "マップを確認して先へ進め！",
+      "en": "Check the map and proceed!"
+    },
+    {
+      "id": 1,
+      "ja": "敵をすべて倒して先へ進め！",
+      "en": "Defeat all enemies and advance!"
+    },
+    {
+      "id": 2,
+      "ja": "マップを確認して先へ進め！",
+      "en": "Check the map and proceed!"
+    },
+    {
+      "id": 3,
+      "ja": "敵をすべて倒せ！",
+      "en": "Defeat all enemies!"
+    },
+    {
+      "id": 4,
+      "ja": "<COLOR=0xE60014FF>ダークキバ</COLOR>を倒せ！",
+      "en": "Defeat <COLOR=0xE60014FF> Dark Kiva </COLOR>!"
+    },
+    {
+      "id": 5,
+      "ja": "マップを確認して先へ進め！",
+      "en": "Check the map and proceed!"
+    },
+    {
+      "id": 6,
+      "ja": "敵をすべて倒せ！",
+      "en": "Defeat all enemies!"
+    },
+    {
+      "id": 7,
+      "ja": "<COLOR=0xE60014FF>イクサ</COLOR>を倒せ！",
+      "en": "Defeat <COLOR=0xE60014FF> Ixa </COLOR>!"
+    },
+    {
+      "id": 8,
+      "ja": "マップを確認して先へ進め！",
+      "en": "Check the map and proceed!"
+    },
+    {
+      "id": 9,
+      "ja": "<COLOR=0xE60014FF>キバ</COLOR>を倒し、目覚めさせろ！",
+      "en": "Defeat <COLOR=0xE60014FF> Kiva </COLOR> and wake it up!"
+    },
+    {
+      "id": 10,
+      "ja": "<COLOR=0x6EDC00FF>アクセスポイント</COLOR>へ急げ！",
+      "en": "Hurry to <COLOR=0x6EDC00FF> access point </COLOR>!"
+    },
+    {
+      "id": 11,
+      "ja": "<COLOR=0xE60014FF>キバ</COLOR>の記憶の世界は敵によって閉じられようとしている。\n\n記憶の扉が閉じきる前に、<COLOR=0x6EDC00FF>アクセスポイント</COLOR>から脱出しろ！",
+      "en": "<COLOR=0xE60014FF> Kiva </COLOR>'s world of memories is about\nto be closed by the enemy.\n\nEscape from <COLOR=0x6EDC00FF> access point </COLOR> before\nthe door of memory closes!"
+    }
+  ]
+}

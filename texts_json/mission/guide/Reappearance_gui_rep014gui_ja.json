@@ -1,0 +1,56 @@
+{
+  "version": 538051347,
+  "unknown": 0,
+  "entries": [
+    {
+      "id": 0,
+      "ja": "マップを確認しながら<COLOR=0xE60014FF>フェニックス</COLOR>を探せ！",
+      "en": "Look for <COLOR=0xE60014FF> Phoenix </COLOR> while checking\nthe map!"
+    },
+    {
+      "id": 1,
+      "ja": "周囲の敵をすべて倒せ！",
+      "en": "Defeat all surrounding enemies!"
+    },
+    {
+      "id": 2,
+      "ja": "<COLOR=0xE60014FF>フェニックス</COLOR>を倒せ！",
+      "en": "Defeat <COLOR=0xE60014FF> Phoenix </COLOR>!"
+    },
+    {
+      "id": 3,
+      "ja": "時間内に<COLOR=0x78A0FAFF>メモリーポッド（防衛）</COLOR>のもとへ急げ！",
+      "en": "Hurry to <COLOR=0x78A0FAFF> Memory Pod (Defense) </COLOR>\nwithin the time!"
+    },
+    {
+      "id": 4,
+      "ja": "<COLOR=0x78A0FAFF>メモリーポッド（防衛）</COLOR>の中にはとても大切なものが入っている。\n\n周囲の敵をすべて倒し、<COLOR=0x78A0FAFF>メモリーポッド（防衛）</COLOR>を守れ！",
+      "en": "<COLOR=0x78A0FAFF> Memory Pod (Defense) There is\nsomething very important inside the\n</COLOR>.\n\nDefeat all surrounding enemies and\nprotect <COLOR=0x78A0FAFF> memory pod (defense) </COLOR>!"
+    },
+    {
+      "id": 5,
+      "ja": "<COLOR=0x78A0FAFF>メモリーポッド（防衛）</COLOR>を守りながら、敵をすべて倒せ！",
+      "en": "<COLOR=0x78A0FAFF> Memory Pod (Defense) Defeat all\nenemies while protecting </COLOR>!"
+    },
+    {
+      "id": 6,
+      "ja": "敵が、<COLOR=0xE60014FF>メモリーポッド</COLOR>を数ヶ所に設置した。\n\n街中に敵が溢れる前に、<COLOR=0xE60014FF>メモリーポッド</COLOR>をすべて破壊しろ！",
+      "en": "The enemy has installed <COLOR=0xE60014FF> memory pods\n</COLOR> in several locations.\n\nDestroy all <COLOR=0xE60014FF> memory pods and </COLOR> before\nthe city is filled with enemies!"
+    },
+    {
+      "id": 7,
+      "ja": "街中の<COLOR=0xE60014FF>メモリーポッド</COLOR>をすべて破壊しろ！",
+      "en": "Destroy all the <COLOR=0xE60014FF> memory pods </COLOR> in the\ncity!"
+    },
+    {
+      "id": 8,
+      "ja": "姿を現した<COLOR=0xE60014FF>フェニックス</COLOR>のもとへ向かえ！",
+      "en": "Head towards the <COLOR=0xE60014FF> Phoenix </COLOR> that has\nappeared!"
+    },
+    {
+      "id": 9,
+      "ja": "<COLOR=0xE60014FF>フェニックス</COLOR>を倒せ！",
+      "en": "Defeat <COLOR=0xE60014FF> Phoenix </COLOR>!"
+    }
+  ]
+}

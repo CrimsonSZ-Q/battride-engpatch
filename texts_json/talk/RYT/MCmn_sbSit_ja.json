@@ -1,0 +1,216 @@
+{
+  "version": 538051347,
+  "unknown": 0,
+  "entries": [
+    {
+      "id": 0,
+      "ja": "わーい！敵<COLOR=0x6EDC00FF>%d</COLOR>体撃破だよ。\nすごい、すごーい！",
+      "en": "yay! Defeat the enemy <COLOR=0x6EDC00FF>%d</COLOR>.\nAmazing, amazing!"
+    },
+    {
+      "id": 1,
+      "ja": "<COLOR=0x6EDC00FF>%d</COLOR>体も敵倒しちゃった！\nもっとやっちゃえー！",
+      "en": "<COLOR=0x6EDC00FF>%d</COLOR> I also defeated the enemy!\nLet's do more!"
+    },
+    {
+      "id": 2,
+      "ja": "いえーい！敵<COLOR=0x6EDC00FF>%d</COLOR>体撃破だよ。\nやるー！",
+      "en": "Yay! Defeat the enemy <COLOR=0x6EDC00FF>%d</COLOR>.\nLet's do it!"
+    },
+    {
+      "id": 3,
+      "ja": "<COLOR=0x6EDC00FF>%d</COLOR>体も倒したよ！\nおねえちゃんも褒めてくれるよね。",
+      "en": "I also defeated <COLOR=0x6EDC00FF>%d</COLOR>!\nYour sister will also praise you."
+    },
+    {
+      "id": 4,
+      "ja": "うわーい！<COLOR=0x6EDC00FF>%d</COLOR>体も敵を倒しちゃった！\nもっともっと倒しちゃえー！",
+      "en": "Wow! <COLOR=0x6EDC00FF>%d</COLOR> defeated the enemy!\nLet's defeat it more and more!"
+    },
+    {
+      "id": 5,
+      "ja": "敵<COLOR=0x6EDC00FF>%d</COLOR>体撃破だって！\n楽勝だよね？答えは聞いてない！",
+      "en": "Destroyed the enemy <COLOR=0x6EDC00FF>%d</COLOR>! Easy win,\nright? I haven't heard the answer!"
+    },
+    {
+      "id": 6,
+      "ja": "<COLOR=0x6EDC00FF>%d</COLOR>コンボだよ！\nコンボ繋げるの楽しいー！",
+      "en": "<COLOR=0x6EDC00FF>%d</COLOR> combo!\nIt's fun to connect combos!"
+    },
+    {
+      "id": 7,
+      "ja": "<COLOR=0x6EDC00FF>%d</COLOR>コンボ達成ー！\nこれくらい余裕だもんねー！",
+      "en": "<COLOR=0x6EDC00FF>%d</COLOR> combo achieved!\nThere's so much leeway!"
+    },
+    {
+      "id": 8,
+      "ja": "<COLOR=0x6EDC00FF>%d</COLOR>コンボ達成だよ！\n僕も混ぜて、混ぜて―！",
+      "en": "<COLOR=0x6EDC00FF>%d</COLOR> combo achieved!\nI also mix it, mix it!"
+    },
+    {
+      "id": 9,
+      "ja": "<COLOR=0x6EDC00FF>%d</COLOR>コンボ達成だよ！\nまだまだ、遊び足りないよね？答えは聞いてない！",
+      "en": "<COLOR=0x6EDC00FF>%d</COLOR> combo achieved! You still don't\nhave enough fun, right? I haven't\nheard the answer!"
+    },
+    {
+      "id": 10,
+      "ja": "すっごーい！<COLOR=0x6EDC00FF>%d</COLOR>コンボ達成ー！\nうわーい！",
+      "en": "Awesome! <COLOR=0x6EDC00FF>%d</COLOR> combo achieved!\nWow!"
+    },
+    {
+      "id": 11,
+      "ja": "<COLOR=0x6EDC00FF>%d</COLOR>コンボ達成だよ！\nこれって当然、僕のおかげだよね。ねっ！",
+      "en": "<COLOR=0x6EDC00FF>%d</COLOR> combo achieved! Of course, this\nis all thanks to me. Hey!"
+    },
+    {
+      "id": 12,
+      "ja": "ほらほら、がんばれがんばれー！",
+      "en": "Hey, hey, go for it! Go for it!"
+    },
+    {
+      "id": 13,
+      "ja": "まだまだ遊び足りないよー！",
+      "en": "I still haven't played enough!"
+    },
+    {
+      "id": 14,
+      "ja": "ダミー（呼び出されません）",
+      "en": "dummy (not called)"
+    },
+    {
+      "id": 15,
+      "ja": "うわ！<COLOR=0x78A0FAFF>%s</COLOR>がピンチだよ！\nはやく助けにいってあげよー！",
+      "en": "Wow! <COLOR=0x78A0FAFF>%s</COLOR> is in a pinch!\nHurry up and help me!"
+    },
+    {
+      "id": 16,
+      "ja": "<COLOR=0x78A0FAFF>%s</COLOR>が大変だよ！\n急いで！助けにいこうよ！",
+      "en": "<COLOR=0x78A0FAFF>%s</COLOR> is in trouble!\nHurry! Let's go help!"
+    },
+    {
+      "id": 17,
+      "ja": "いえーい！ミッションクリアだね！",
+      "en": "Yay! Mission accomplished!"
+    },
+    {
+      "id": 18,
+      "ja": "ミッションクリアしたよー！\nおねえちゃんもきっと喜んでくれるよね！",
+      "en": "I completed the mission! I'm sure\nyour sister will be happy too!"
+    },
+    {
+      "id": 19,
+      "ja": "ダミー（呼び出されません）",
+      "en": "dummy (not called)"
+    },
+    {
+      "id": 20,
+      "ja": "ダミー（呼び出されません）",
+      "en": "dummy (not called)"
+    },
+    {
+      "id": 21,
+      "ja": "ダミー（呼び出されません）",
+      "en": "dummy (not called)"
+    },
+    {
+      "id": 22,
+      "ja": "ダミー（呼び出されません）",
+      "en": "dummy (not called)"
+    },
+    {
+      "id": 23,
+      "ja": "ダミー（呼び出されません）",
+      "en": "dummy (not called)"
+    },
+    {
+      "id": 24,
+      "ja": "ダミー（呼び出されません）",
+      "en": "dummy (not called)"
+    },
+    {
+      "id": 25,
+      "ja": "危ない！<COLOR=0x78A0FAFF>%s</COLOR>が攻撃されてるよ！",
+      "en": "Dangerous! <COLOR=0x78A0FAFF>%s</COLOR> is being attacked!"
+    },
+    {
+      "id": 26,
+      "ja": "<COLOR=0x78A0FAFF>%s</COLOR>が攻撃されてるよ！\nさっさと敵をやっつけないと！",
+      "en": "<COLOR=0x78A0FAFF>%s</COLOR> is being attacked!\nWe have to defeat the enemy quickly!"
+    },
+    {
+      "id": 27,
+      "ja": "<COLOR=0x78A0FAFF>%s</COLOR>が攻撃されちゃってる！\n急いで守ってあげないとー！",
+      "en": "<COLOR=0x78A0FAFF>%s</COLOR> is being attacked!\nI have to hurry and protect it!"
+    },
+    {
+      "id": 28,
+      "ja": "あいつら、<COLOR=0x78A0FAFF>%s</COLOR>に攻撃してるー！\nもおー、つまんない、つまんない！",
+      "en": "They're attacking <COLOR=0x78A0FAFF>%s</COLOR>!\nOh, it's boring, it's boring!"
+    },
+    {
+      "id": 29,
+      "ja": "うわっ！<COLOR=0x78A0FAFF>%s</COLOR>がボロボロだよー！\nあいつら、絶対に許さないから！",
+      "en": "Wow! <COLOR=0x78A0FAFF>%s</COLOR> is falling apart!\nI'll never forgive them!"
+    },
+    {
+      "id": 30,
+      "ja": "<COLOR=0x78A0FAFF>%s</COLOR>がもう持たないよ！\n早く、敵を倒さないとマズイよー！",
+      "en": "<COLOR=0x78A0FAFF>%s</COLOR> doesn't have it anymore! It's bad\nif you don't defeat the enemy\nquickly!"
+    },
+    {
+      "id": 31,
+      "ja": "タイムリミットだよ。\nもー、つまんない！さっさと帰ろ！",
+      "en": "It's a time limit.\nWell, it's boring! Go home now!"
+    },
+    {
+      "id": 32,
+      "ja": "ミッションのリミットはあと<COLOR=0x6EDC00FF>５分</COLOR>だって。\nこんなの簡単だよね。答えは聞いてない！",
+      "en": "The mission limit is <COLOR=0x6EDC00FF>5 minutes </COLOR>.\nThis is easy, isn't it? I haven't\nheard the answer!"
+    },
+    {
+      "id": 33,
+      "ja": "ミッションのリミットはあと<COLOR=0x6EDC00FF>３分</COLOR>だって。\nこんなの簡単だよね。答えは聞いてない！",
+      "en": "The mission limit is <COLOR=0x6EDC00FF> and 3 minutes\n</COLOR>. This is easy, isn't it? I haven't\nheard the answer!"
+    },
+    {
+      "id": 34,
+      "ja": "ミッションのリミットはあと<COLOR=0x6EDC00FF>１分</COLOR>だって。\nこんなの簡単だよね。答えは聞いてない！",
+      "en": "The mission limit is <COLOR=0x6EDC00FF> 1 minute </COLOR>.\nThis is easy, isn't it? I haven't\nheard the answer!"
+    },
+    {
+      "id": 35,
+      "ja": "ミッションのリミットはあと<COLOR=0x6EDC00FF>３０秒</COLOR>だって。\nこんなの簡単だよね。答えは聞いてない！",
+      "en": "The mission limit is <COLOR=0x6EDC00FF> and 30 seconds\n</COLOR>. This is easy, isn't it? I haven't\nheard the answer!"
+    },
+    {
+      "id": 36,
+      "ja": "ダミー（呼び出されません）",
+      "en": "dummy (not called)"
+    },
+    {
+      "id": 37,
+      "ja": "ダミー（呼び出されません）",
+      "en": "dummy (not called)"
+    },
+    {
+      "id": 38,
+      "ja": "ダミー（呼び出されません）",
+      "en": "dummy (not called)"
+    },
+    {
+      "id": 39,
+      "ja": "ダミー（呼び出されません）",
+      "en": "dummy (not called)"
+    },
+    {
+      "id": 40,
+      "ja": "ダミー（呼び出されません）",
+      "en": "dummy (not called)"
+    },
+    {
+      "id": 41,
+      "ja": "ダミー（呼び出されません）",
+      "en": "dummy (not called)"
+    }
+  ]
+}

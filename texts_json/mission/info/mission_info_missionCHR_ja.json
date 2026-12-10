@@ -1,0 +1,1016 @@
+{
+  "version": 538051347,
+  "unknown": 0,
+  "entries": [
+    {
+      "id": 0,
+      "ja": "なし",
+      "en": "None"
+    },
+    {
+      "id": 1,
+      "ja": "アントロード",
+      "en": "antlord"
+    },
+    {
+      "id": 2,
+      "ja": "アントロード（幹部候補）",
+      "en": "Antlord (executive candidate)"
+    },
+    {
+      "id": 3,
+      "ja": "アントロード（強化型）",
+      "en": "Antlord (enhanced type)"
+    },
+    {
+      "id": 4,
+      "ja": "アントロード（幹部候補）",
+      "en": "Antlord (executive candidate)"
+    },
+    {
+      "id": 5,
+      "ja": "アントロード（強化型）",
+      "en": "Antlord (enhanced type)"
+    },
+    {
+      "id": 6,
+      "ja": "レイドラグーン",
+      "en": "raid lagoon"
+    },
+    {
+      "id": 7,
+      "ja": "レイドラグーン（幹部候補）",
+      "en": "Raid Lagoon (executive candidate)"
+    },
+    {
+      "id": 8,
+      "ja": "レイドラグーン（強化型）",
+      "en": "Raid Lagoon (enhanced type)"
+    },
+    {
+      "id": 9,
+      "ja": "レイドラグーン",
+      "en": "raid lagoon"
+    },
+    {
+      "id": 10,
+      "ja": "レイドラグーン（幹部候補）",
+      "en": "Raid Lagoon (executive candidate)"
+    },
+    {
+      "id": 11,
+      "ja": "レイドラグーン（強化型）",
+      "en": "Raid Lagoon (enhanced type)"
+    },
+    {
+      "id": 12,
+      "ja": "ゲルニュート",
+      "en": "Gernewt"
+    },
+    {
+      "id": 13,
+      "ja": "ゲルニュート（幹部候補）",
+      "en": "Gernewt (executive candidate)"
+    },
+    {
+      "id": 14,
+      "ja": "ゲルニュート（強化型）",
+      "en": "Gelnewt (strengthened type)"
+    },
+    {
+      "id": 15,
+      "ja": "ゲルニュート",
+      "en": "Gernewt"
+    },
+    {
+      "id": 16,
+      "ja": "ゲルニュート（幹部候補）",
+      "en": "Gernewt (executive candidate)"
+    },
+    {
+      "id": 17,
+      "ja": "ゲルニュート（強化型）",
+      "en": "Gelnewt (strengthened type)"
+    },
+    {
+      "id": 18,
+      "ja": "ゲルニュート",
+      "en": "Gernewt"
+    },
+    {
+      "id": 19,
+      "ja": "ゲルニュート（幹部候補）",
+      "en": "Gernewt (executive candidate)"
+    },
+    {
+      "id": 20,
+      "ja": "ゲルニュート（強化型）",
+      "en": "Gelnewt (strengthened type)"
+    },
+    {
+      "id": 21,
+      "ja": "ライオトルーパー",
+      "en": "lion trooper"
+    },
+    {
+      "id": 22,
+      "ja": "ライオトルーパー（幹部候補）",
+      "en": "Riotrooper (executive candidate)"
+    },
+    {
+      "id": 23,
+      "ja": "ライオトルーパー（強化型）",
+      "en": "Riotrooper (enhanced type)"
+    },
+    {
+      "id": 24,
+      "ja": "ライオトルーパー",
+      "en": "lion trooper"
+    },
+    {
+      "id": 25,
+      "ja": "ライオトルーパー（幹部候補）",
+      "en": "Riotrooper (executive candidate)"
+    },
+    {
+      "id": 26,
+      "ja": "ライオトルーパー（強化型）",
+      "en": "Riotrooper (enhanced type)"
+    },
+    {
+      "id": 27,
+      "ja": "ライオトルーパー",
+      "en": "lion trooper"
+    },
+    {
+      "id": 28,
+      "ja": "ライオトルーパー（幹部候補）",
+      "en": "Riotrooper (executive candidate)"
+    },
+    {
+      "id": 29,
+      "ja": "ライオトルーパー（強化型）",
+      "en": "Riotrooper (enhanced type)"
+    },
+    {
+      "id": 30,
+      "ja": "ライオトルーパー",
+      "en": "lion trooper"
+    },
+    {
+      "id": 31,
+      "ja": "ライオトルーパー（幹部候補）",
+      "en": "Riotrooper (executive candidate)"
+    },
+    {
+      "id": 32,
+      "ja": "ライオトルーパー（強化型）",
+      "en": "Riotrooper (enhanced type)"
+    },
+    {
+      "id": 33,
+      "ja": "ライオトルーパー",
+      "en": "lion trooper"
+    },
+    {
+      "id": 34,
+      "ja": "ライオトルーパー（幹部候補）",
+      "en": "Riotrooper (executive candidate)"
+    },
+    {
+      "id": 35,
+      "ja": "ライオトルーパー（強化型）",
+      "en": "Riotrooper (enhanced type)"
+    },
+    {
+      "id": 36,
+      "ja": "ライオトルーパー",
+      "en": "lion trooper"
+    },
+    {
+      "id": 37,
+      "ja": "ライオトルーパー（幹部候補）",
+      "en": "Riotrooper (executive candidate)"
+    },
+    {
+      "id": 38,
+      "ja": "ライオトルーパー（強化型）",
+      "en": "Riotrooper (enhanced type)"
+    },
+    {
+      "id": 39,
+      "ja": "アルビローチ",
+      "en": "albi roach"
+    },
+    {
+      "id": 40,
+      "ja": "アルビローチ（幹部候補）",
+      "en": "Albi Roach (executive candidate)"
+    },
+    {
+      "id": 41,
+      "ja": "アルビローチ（強化型）",
+      "en": "Albi Roach (strengthened type)"
+    },
+    {
+      "id": 42,
+      "ja": "ダークローチ",
+      "en": "dark roach"
+    },
+    {
+      "id": 43,
+      "ja": "ダークローチ（幹部候補）",
+      "en": "Dark Roach (executive candidate)"
+    },
+    {
+      "id": 44,
+      "ja": "ダークローチ（強化型）",
+      "en": "Dark Roach (strengthened type)"
+    },
+    {
+      "id": 45,
+      "ja": "バケネコ",
+      "en": "Bakeneko"
+    },
+    {
+      "id": 46,
+      "ja": "バケネコ（幹部候補）",
+      "en": "Bakeneko (executive candidate)"
+    },
+    {
+      "id": 47,
+      "ja": "バケネコ（強化型）",
+      "en": "Bakeneko (strengthened type)"
+    },
+    {
+      "id": 48,
+      "ja": "バケネコ",
+      "en": "Bakeneko"
+    },
+    {
+      "id": 49,
+      "ja": "バケネコ（幹部候補）",
+      "en": "Bakeneko (executive candidate)"
+    },
+    {
+      "id": 50,
+      "ja": "バケネコ（強化型）",
+      "en": "Bakeneko (strengthened type)"
+    },
+    {
+      "id": 51,
+      "ja": "バケネコ",
+      "en": "Bakeneko"
+    },
+    {
+      "id": 52,
+      "ja": "バケネコ（幹部候補）",
+      "en": "Bakeneko (executive candidate)"
+    },
+    {
+      "id": 53,
+      "ja": "バケネコ（強化型）",
+      "en": "Bakeneko (strengthened type)"
+    },
+    {
+      "id": 54,
+      "ja": "バケネコ",
+      "en": "Bakeneko"
+    },
+    {
+      "id": 55,
+      "ja": "バケネコ（幹部候補）",
+      "en": "Bakeneko (executive candidate)"
+    },
+    {
+      "id": 56,
+      "ja": "バケネコ（強化型）",
+      "en": "Bakeneko (strengthened type)"
+    },
+    {
+      "id": 57,
+      "ja": "ワーム",
+      "en": "worm"
+    },
+    {
+      "id": 58,
+      "ja": "ワーム",
+      "en": "worm"
+    },
+    {
+      "id": 59,
+      "ja": "ワーム",
+      "en": "worm"
+    },
+    {
+      "id": 60,
+      "ja": "ワーム",
+      "en": "worm"
+    },
+    {
+      "id": 61,
+      "ja": "ワーム",
+      "en": "worm"
+    },
+    {
+      "id": 62,
+      "ja": "レオソルジャー",
+      "en": "leo soldier"
+    },
+    {
+      "id": 63,
+      "ja": "レオソルジャー（幹部候補）",
+      "en": "Leo Soldier (executive candidate)"
+    },
+    {
+      "id": 64,
+      "ja": "レオソルジャー（強化型）",
+      "en": "Leo Soldier (enhanced type)"
+    },
+    {
+      "id": 65,
+      "ja": "レオソルジャー",
+      "en": "leo soldier"
+    },
+    {
+      "id": 66,
+      "ja": "レオソルジャー（幹部候補）",
+      "en": "Leo Soldier (executive candidate)"
+    },
+    {
+      "id": 67,
+      "ja": "レオソルジャー（強化型）",
+      "en": "Leo Soldier (enhanced type)"
+    },
+    {
+      "id": 68,
+      "ja": "レオソルジャー",
+      "en": "leo soldier"
+    },
+    {
+      "id": 69,
+      "ja": "レオソルジャー（幹部候補）",
+      "en": "Leo Soldier (executive candidate)"
+    },
+    {
+      "id": 70,
+      "ja": "レオソルジャー（強化型）",
+      "en": "Leo Soldier (enhanced type)"
+    },
+    {
+      "id": 71,
+      "ja": "ラットファンガイア",
+      "en": "rat fangaia"
+    },
+    {
+      "id": 72,
+      "ja": "ラットファンガイア（幹部候補）",
+      "en": "Rat Fangaia (executive candidate)"
+    },
+    {
+      "id": 73,
+      "ja": "ラットファンガイア（強化型）",
+      "en": "Rat Fan Gaia (strengthened type)"
+    },
+    {
+      "id": 74,
+      "ja": "ラットファンガイア",
+      "en": "rat fangaia"
+    },
+    {
+      "id": 75,
+      "ja": "ラットファンガイア（幹部候補）",
+      "en": "Rat Fangaia (executive candidate)"
+    },
+    {
+      "id": 76,
+      "ja": "ラットファンガイア（強化型）",
+      "en": "Rat Fan Gaia (strengthened type)"
+    },
+    {
+      "id": 77,
+      "ja": "大ショッカー戦闘員",
+      "en": "big shocker fighter"
+    },
+    {
+      "id": 78,
+      "ja": "大ショッカー戦闘員（幹部候補）",
+      "en": "Dai Shocker combatant (executive\ncandidate)"
+    },
+    {
+      "id": 79,
+      "ja": "大ショッカー戦闘員（強化型）",
+      "en": "Great shocker combatant (enhanced\ntype)"
+    },
+    {
+      "id": 80,
+      "ja": "大ショッカー戦闘員",
+      "en": "big shocker fighter"
+    },
+    {
+      "id": 81,
+      "ja": "大ショッカー戦闘員（幹部候補）",
+      "en": "Dai Shocker combatant (executive\ncandidate)"
+    },
+    {
+      "id": 82,
+      "ja": "大ショッカー戦闘員（強化型）",
+      "en": "Great shocker combatant (enhanced\ntype)"
+    },
+    {
+      "id": 83,
+      "ja": "大ショッカー戦闘員",
+      "en": "big shocker fighter"
+    },
+    {
+      "id": 84,
+      "ja": "大ショッカー戦闘員（幹部候補）",
+      "en": "Dai Shocker combatant (executive\ncandidate)"
+    },
+    {
+      "id": 85,
+      "ja": "大ショッカー戦闘員（強化型）",
+      "en": "Great shocker combatant (enhanced\ntype)"
+    },
+    {
+      "id": 86,
+      "ja": "大ショッカー戦闘員",
+      "en": "big shocker fighter"
+    },
+    {
+      "id": 87,
+      "ja": "大ショッカー戦闘員（幹部候補）",
+      "en": "Dai Shocker combatant (executive\ncandidate)"
+    },
+    {
+      "id": 88,
+      "ja": "大ショッカー戦闘員（強化型）",
+      "en": "Great shocker combatant (enhanced\ntype)"
+    },
+    {
+      "id": 89,
+      "ja": "大ショッカー戦闘員",
+      "en": "big shocker fighter"
+    },
+    {
+      "id": 90,
+      "ja": "大ショッカー戦闘員（幹部候補）",
+      "en": "Dai Shocker combatant (executive\ncandidate)"
+    },
+    {
+      "id": 91,
+      "ja": "大ショッカー戦闘員（強化型）",
+      "en": "Great shocker combatant (enhanced\ntype)"
+    },
+    {
+      "id": 92,
+      "ja": "マスカレイドドーパント",
+      "en": "masquerade dopant"
+    },
+    {
+      "id": 93,
+      "ja": "白マスカレイドドーパント（幹部候補）",
+      "en": "White masquerade dopant (executive\ncandidate)"
+    },
+    {
+      "id": 94,
+      "ja": "白マスカレイドドーパント（強化型）",
+      "en": "White masquerade dopant (enhanced\ntype)"
+    },
+    {
+      "id": 95,
+      "ja": "マスカレイドドーパント",
+      "en": "masquerade dopant"
+    },
+    {
+      "id": 96,
+      "ja": "白マスカレイドドーパント（幹部候補）",
+      "en": "White masquerade dopant (executive\ncandidate)"
+    },
+    {
+      "id": 97,
+      "ja": "白マスカレイドドーパント（強化型）",
+      "en": "White masquerade dopant (enhanced\ntype)"
+    },
+    {
+      "id": 98,
+      "ja": "白マスカレイドドーパント（幹部候補）",
+      "en": "White masquerade dopant (executive\ncandidate)"
+    },
+    {
+      "id": 99,
+      "ja": "白マスカレイドドーパント（強化型）",
+      "en": "White masquerade dopant (enhanced\ntype)"
+    },
+    {
+      "id": 100,
+      "ja": "白マスカレイドドーパント（幹部候補）",
+      "en": "White masquerade dopant (executive\ncandidate)"
+    },
+    {
+      "id": 101,
+      "ja": "白マスカレイドドーパント（強化型）",
+      "en": "White masquerade dopant (enhanced\ntype)"
+    },
+    {
+      "id": 102,
+      "ja": "屑ヤミー",
+      "en": "Kuzu Yummy"
+    },
+    {
+      "id": 103,
+      "ja": "屑ヤミー（幹部候補）",
+      "en": "Kuzuyami (executive candidate)"
+    },
+    {
+      "id": 104,
+      "ja": "屑ヤミー（強化型）",
+      "en": "Kuzuyami (strengthened type)"
+    },
+    {
+      "id": 105,
+      "ja": "ダスタード",
+      "en": "dastard"
+    },
+    {
+      "id": 106,
+      "ja": "ダスタード（幹部候補）",
+      "en": "Dastard (executive candidate)"
+    },
+    {
+      "id": 107,
+      "ja": "ダスタード（強化型）",
+      "en": "Dastard (strengthened type)"
+    },
+    {
+      "id": 108,
+      "ja": "ダスタード",
+      "en": "dastard"
+    },
+    {
+      "id": 109,
+      "ja": "ダスタード（幹部候補）",
+      "en": "Dastard (executive candidate)"
+    },
+    {
+      "id": 110,
+      "ja": "ダスタード（強化型）",
+      "en": "Dastard (strengthened type)"
+    },
+    {
+      "id": 111,
+      "ja": "グール",
+      "en": "ghoul"
+    },
+    {
+      "id": 112,
+      "ja": "グール（幹部候補）",
+      "en": "Ghoul (executive candidate)"
+    },
+    {
+      "id": 113,
+      "ja": "グール（強化型）",
+      "en": "Ghoul (enhanced type)"
+    },
+    {
+      "id": 114,
+      "ja": "ン・ダグバ・ゼバ",
+      "en": "N Dagba Zeba"
+    },
+    {
+      "id": 115,
+      "ja": "水のエル",
+      "en": "water el"
+    },
+    {
+      "id": 116,
+      "ja": "オーディン",
+      "en": "odin"
+    },
+    {
+      "id": 117,
+      "ja": "ホースオルフェノク",
+      "en": "horse orphnoch"
+    },
+    {
+      "id": 118,
+      "ja": "ジョーカー",
+      "en": "joker"
+    },
+    {
+      "id": 119,
+      "ja": "アルビノジョーカー",
+      "en": "albino joker"
+    },
+    {
+      "id": 120,
+      "ja": "乱れ童子",
+      "en": "Random Douji"
+    },
+    {
+      "id": 121,
+      "ja": "カッシスワーム・ディミディウス",
+      "en": "Cassis worm dimidius"
+    },
+    {
+      "id": 122,
+      "ja": "カッシスワーム・グラディウス",
+      "en": "Cassis worm gladius"
+    },
+    {
+      "id": 123,
+      "ja": "アルビノレオイマジン",
+      "en": "albino leo imagine"
+    },
+    {
+      "id": 124,
+      "ja": "バットファンガイア",
+      "en": "batfangaia"
+    },
+    {
+      "id": 125,
+      "ja": "シャドームーン",
+      "en": "shadow moon"
+    },
+    {
+      "id": 126,
+      "ja": "スーパーアポロガイスト",
+      "en": "Super Apollo Geist"
+    },
+    {
+      "id": 127,
+      "ja": "ウェザー・ドーパント",
+      "en": "weather dopant"
+    },
+    {
+      "id": 128,
+      "ja": "恐竜グリード",
+      "en": "dinosaur greed"
+    },
+    {
+      "id": 129,
+      "ja": "サジタリウス・ゾディアーツ",
+      "en": "Sagittarius Zodiarts"
+    },
+    {
+      "id": 130,
+      "ja": "フェニックス",
+      "en": "phoenix"
+    },
+    {
+      "id": 131,
+      "ja": "クウガ",
+      "en": "Kuuga"
+    },
+    {
+      "id": 132,
+      "ja": "アギト",
+      "en": "Agito"
+    },
+    {
+      "id": 133,
+      "ja": "龍騎",
+      "en": "Ryuki"
+    },
+    {
+      "id": 134,
+      "ja": "ファイズ",
+      "en": "faiz"
+    },
+    {
+      "id": 135,
+      "ja": "ブレイド",
+      "en": "braid"
+    },
+    {
+      "id": 136,
+      "ja": "響鬼",
+      "en": "Hibiki"
+    },
+    {
+      "id": 137,
+      "ja": "カブト",
+      "en": "Kabuto"
+    },
+    {
+      "id": 138,
+      "ja": "電王",
+      "en": "Den-O"
+    },
+    {
+      "id": 139,
+      "ja": "キバ",
+      "en": "Kiva"
+    },
+    {
+      "id": 140,
+      "ja": "ディケイド",
+      "en": "decade"
+    },
+    {
+      "id": 141,
+      "ja": "Ｗ",
+      "en": "W"
+    },
+    {
+      "id": 142,
+      "ja": "オーズ",
+      "en": "Oz"
+    },
+    {
+      "id": 143,
+      "ja": "フォーゼ",
+      "en": "Fourze"
+    },
+    {
+      "id": 144,
+      "ja": "ウィザード",
+      "en": "wizard"
+    },
+    {
+      "id": 145,
+      "ja": "Ｇ３－Ｘ",
+      "en": "G3-X"
+    },
+    {
+      "id": 146,
+      "ja": "ナイト",
+      "en": "night"
+    },
+    {
+      "id": 147,
+      "ja": "カイザ",
+      "en": "Kaiza"
+    },
+    {
+      "id": 148,
+      "ja": "ギャレン",
+      "en": "Galen"
+    },
+    {
+      "id": 149,
+      "ja": "威吹鬼",
+      "en": "Majesty demon"
+    },
+    {
+      "id": 150,
+      "ja": "ガタック",
+      "en": "Gatak"
+    },
+    {
+      "id": 151,
+      "ja": "ゼロノス",
+      "en": "Zeronos"
+    },
+    {
+      "id": 152,
+      "ja": "イクサ",
+      "en": "Ixa"
+    },
+    {
+      "id": 153,
+      "ja": "ディエンド",
+      "en": "diendo"
+    },
+    {
+      "id": 154,
+      "ja": "アクセル",
+      "en": "accelerator"
+    },
+    {
+      "id": 155,
+      "ja": "バース",
+      "en": "Bath"
+    },
+    {
+      "id": 156,
+      "ja": "メテオ",
+      "en": "Meteor"
+    },
+    {
+      "id": 157,
+      "ja": "エターナル",
+      "en": "eternal"
+    },
+    {
+      "id": 158,
+      "ja": "ＮＥＷ電王",
+      "en": "NEW Den-O"
+    },
+    {
+      "id": 159,
+      "ja": "ダークキバ",
+      "en": "dark kiba"
+    },
+    {
+      "id": 160,
+      "ja": "スカル",
+      "en": "skull"
+    },
+    {
+      "id": 161,
+      "ja": "ビースト",
+      "en": "beast"
+    },
+    {
+      "id": 162,
+      "ja": "Ｗ",
+      "en": "W"
+    },
+    {
+      "id": 163,
+      "ja": "ン・ダクバゼバ（弱）",
+      "en": "N Dakubazeba (weak)"
+    },
+    {
+      "id": 164,
+      "ja": "ン・ダクバゼバ（普）",
+      "en": "N Dakubazeba (Prussian)"
+    },
+    {
+      "id": 165,
+      "ja": "ン・ダクバゼバ（強）",
+      "en": "N Dakubazeba (Strong)"
+    },
+    {
+      "id": 166,
+      "ja": "エターナル（強）",
+      "en": "Eternal (strong)"
+    },
+    {
+      "id": 167,
+      "ja": "モノリス",
+      "en": "monolith"
+    },
+    {
+      "id": 168,
+      "ja": "ジョーカー（タフ）",
+      "en": "Joker (tough)"
+    },
+    {
+      "id": 169,
+      "ja": "クウガ",
+      "en": "Kuuga"
+    },
+    {
+      "id": 170,
+      "ja": "アギト",
+      "en": "Agito"
+    },
+    {
+      "id": 171,
+      "ja": "龍騎",
+      "en": "Ryuki"
+    },
+    {
+      "id": 172,
+      "ja": "ファイズ",
+      "en": "faiz"
+    },
+    {
+      "id": 173,
+      "ja": "ブレイド",
+      "en": "braid"
+    },
+    {
+      "id": 174,
+      "ja": "響鬼",
+      "en": "Hibiki"
+    },
+    {
+      "id": 175,
+      "ja": "カブト",
+      "en": "Kabuto"
+    },
+    {
+      "id": 176,
+      "ja": "電王",
+      "en": "Den-O"
+    },
+    {
+      "id": 177,
+      "ja": "キバ",
+      "en": "Kiva"
+    },
+    {
+      "id": 178,
+      "ja": "カイザ（タフ）",
+      "en": "Kaiza (tough)"
+    },
+    {
+      "id": 179,
+      "ja": "ナイト（タフ）",
+      "en": "Knight (tough)"
+    },
+    {
+      "id": 180,
+      "ja": "レイドラグーン（幹部候補）",
+      "en": "Raid Lagoon (executive candidate)"
+    },
+    {
+      "id": 181,
+      "ja": "レイドラグーン",
+      "en": "raid lagoon"
+    },
+    {
+      "id": 182,
+      "ja": "レイドラグーン",
+      "en": "raid lagoon"
+    },
+    {
+      "id": 183,
+      "ja": "レイドラグーン（幹部候補）",
+      "en": "Raid Lagoon (executive candidate)"
+    },
+    {
+      "id": 184,
+      "ja": "レイドラグーン",
+      "en": "raid lagoon"
+    },
+    {
+      "id": 185,
+      "ja": "レイドラグーン",
+      "en": "raid lagoon"
+    },
+    {
+      "id": 186,
+      "ja": "ゲルニュート（幹部候補）",
+      "en": "Gernewt (executive candidate)"
+    },
+    {
+      "id": 187,
+      "ja": "ゲルニュート",
+      "en": "Gernewt"
+    },
+    {
+      "id": 188,
+      "ja": "ゲルニュート",
+      "en": "Gernewt"
+    },
+    {
+      "id": 189,
+      "ja": "ゲルニュート",
+      "en": "Gernewt"
+    },
+    {
+      "id": 190,
+      "ja": "ゲルニュート（幹部候補）",
+      "en": "Gernewt (executive candidate)"
+    },
+    {
+      "id": 191,
+      "ja": "ゲルニュート",
+      "en": "Gernewt"
+    },
+    {
+      "id": 192,
+      "ja": "ゲルニュート",
+      "en": "Gernewt"
+    },
+    {
+      "id": 193,
+      "ja": "ゲルニュート",
+      "en": "Gernewt"
+    },
+    {
+      "id": 194,
+      "ja": "ゲルニュート（幹部候補）",
+      "en": "Gernewt (executive candidate)"
+    },
+    {
+      "id": 195,
+      "ja": "ゲルニュート",
+      "en": "Gernewt"
+    },
+    {
+      "id": 196,
+      "ja": "ゲルニュート",
+      "en": "Gernewt"
+    },
+    {
+      "id": 197,
+      "ja": "ゲルニュート",
+      "en": "Gernewt"
+    },
+    {
+      "id": 198,
+      "ja": "レイドラグーン",
+      "en": "raid lagoon"
+    },
+    {
+      "id": 199,
+      "ja": "レイドラグーン",
+      "en": "raid lagoon"
+    },
+    {
+      "id": 200,
+      "ja": "オーディン",
+      "en": "odin"
+    },
+    {
+      "id": 201,
+      "ja": "ディケイド激情態",
+      "en": "decade passion"
+    }
+  ]
+}

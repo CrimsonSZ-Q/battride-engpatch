@@ -1,0 +1,56 @@
+{
+  "version": 538051347,
+  "unknown": 0,
+  "entries": [
+    {
+      "id": 0,
+      "ja": "プロローグ",
+      "en": "prologue"
+    },
+    {
+      "id": 1,
+      "ja": "英雄の目覚め（１）",
+      "en": "Awakening of the Hero (1)"
+    },
+    {
+      "id": 2,
+      "ja": "英雄の目覚め（２）",
+      "en": "Awakening of the Hero (2)"
+    },
+    {
+      "id": 3,
+      "ja": "英雄の目覚め（３）",
+      "en": "Awakening of the Hero (3)"
+    },
+    {
+      "id": 4,
+      "ja": "クロニクル　１章",
+      "en": "Chronicle Chapter 1"
+    },
+    {
+      "id": 5,
+      "ja": "クロニクル　２章",
+      "en": "Chronicle Chapter 2"
+    },
+    {
+      "id": 6,
+      "ja": "クロニクル　３章",
+      "en": "Chronicle Chapter 3"
+    },
+    {
+      "id": 7,
+      "ja": "クロニクル　４章",
+      "en": "Chronicle Chapter 4"
+    },
+    {
+      "id": 8,
+      "ja": "クロニクル　５章",
+      "en": "Chronicle Chapter 5"
+    },
+    {
+      "id": 9,
+      "ja": "クロニクル　最終章",
+      "en": "Chronicle final chapter"
+    }
+  ]
+}

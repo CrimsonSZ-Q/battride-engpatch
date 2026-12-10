@@ -1,0 +1,111 @@
+{
+  "version": 538051347,
+  "unknown": 0,
+  "entries": [
+    {
+      "id": 0,
+      "ja": "ここは敵の拠点のひとつ…、きっと拠点を守る\n司令塔がいるわ。奥まで行ってみましょう！",
+      "en": "This is one of the enemy's\nbases...I'm sure we'll protect the\nbase. There's a command tower. Let's\ngo deep!"
+    },
+    {
+      "id": 1,
+      "ja": "04　作戦開始（汎用）",
+      "en": "04 Operation start (general purpose)"
+    },
+    {
+      "id": 2,
+      "ja": "敵を全て倒し、塞がれている道を開きましょう！",
+      "en": "Defeat all enemies and open the\nblocked path!"
+    },
+    {
+      "id": 3,
+      "ja": "その調子よ！次は<COLOR=0x6EDC00FF>メモリーポッド</COLOR>を\n破壊しましょう！全部で３つあるわ！",
+      "en": "That's how it is! Next is <COLOR=0x6EDC00FF> memory\npod </COLOR> Let's destroy it! There are\nthree in total!"
+    },
+    {
+      "id": 4,
+      "ja": "次の<COLOR=0x6EDC00FF>メモリーポッド</COLOR>を目指しましょう！\n残り２つよ！",
+      "en": "Let's aim for the next <COLOR=0x6EDC00FF> memory pod </COLOR>!\nOnly two left!"
+    },
+    {
+      "id": 5,
+      "ja": "次がラストの<COLOR=0x6EDC00FF>メモリーポッド</COLOR>よ！\nさあ、急ぎましょう！",
+      "en": "Next is the last <COLOR=0x6EDC00FF> memory pod </COLOR>!\nNow, let's hurry!"
+    },
+    {
+      "id": 6,
+      "ja": "竜巻！？こんな事ができるのはきっと…、\nとにかく今は先に進みましょう！",
+      "en": "Tornado! ? I'm sure you can do\nsomething like this... Anyway, let's\nmove on for now!"
+    },
+    {
+      "id": 7,
+      "ja": "16　事態好転（汎用）",
+      "en": "16　Situation improvement (general\npurpose)"
+    },
+    {
+      "id": 8,
+      "ja": "所々シャッターが降りているわね。おそらく、\n指示を出している者がいるのよ。探しましょう！",
+      "en": "The shutters are down in some\nplaces. Probably, There's someone\ngiving instructions. Let's find it!"
+    },
+    {
+      "id": 9,
+      "ja": "戦え！私と戦え！",
+      "en": "Fight! Fight me!"
+    },
+    {
+      "id": 10,
+      "ja": "いたわ！<COLOR=0xE60014FF>オーディン</COLOR>よ！\nきっと彼を倒せばシャッターが開くわ。",
+      "en": "There it was! <COLOR=0xE60014FF> Odin </COLOR>! I'm sure if I\ndefeat him, the shutter will open."
+    },
+    {
+      "id": 11,
+      "ja": "24　対決汎用（汎用）",
+      "en": "24 Confrontation general purpose\n(general purpose)"
+    },
+    {
+      "id": 12,
+      "ja": "<COLOR=0xE60014FF>オーディン</COLOR>はどこかへ消えてしまったわね…。\nけれどシャッターは開いたわ。さぁ進みましょう！",
+      "en": "<COLOR=0xE60014FF> Odin </COLOR> has disappeared somewhere...\nBut the shutter opened. Let's move\non!"
+    },
+    {
+      "id": 13,
+      "ja": "やはりあの竜巻はあなただったのね…、\n<COLOR=0xE60014FF>ウェザー・ドーパント</COLOR>。",
+      "en": "After all, that tornado was you...\n<COLOR=0xE60014FF> Weather Dopant </COLOR>."
+    },
+    {
+      "id": 14,
+      "ja": "いつもいつも邪魔ばかり！",
+      "en": "Always a nuisance!"
+    },
+    {
+      "id": 15,
+      "ja": "何度も邪魔して悪いわね…、\nさぁ、<COLOR=0xFF0000FF>ウェザー・ドーパント</COLOR>を倒しましょう！",
+      "en": "I'm sorry for interrupting you so\nmany times... Now, let's defeat <COLOR=0xFF0000FF>\nWeather Dopant </COLOR>!"
+    },
+    {
+      "id": 16,
+      "ja": "03　作戦終盤（汎用）",
+      "en": "03 Final stage of the operation\n(general purpose)"
+    },
+    {
+      "id": 17,
+      "ja": "ここにはもう用が無いわ！\n<COLOR=0x6EDC00FF>アクセスポイント</COLOR>へ向かいましょう！",
+      "en": "I have no use for you here anymore!\nLet's head to <COLOR=0x6EDC00FF> access point </COLOR>!"
+    },
+    {
+      "id": 18,
+      "ja": "きっと、敵の罠が仕掛けられているでしょうね…。\n<COLOR=0x6EDC00FF>アクセスポイント</COLOR>までのルートは慎重に選びましょう！",
+      "en": "I'm sure the enemy has set a trap\nfor me... Choose the route to <COLOR=0x6EDC00FF>\naccess point </COLOR> carefully!"
+    },
+    {
+      "id": 19,
+      "ja": "そんな…、間に合わなかったわ…。",
+      "en": "Well...I didn't make it in time..."
+    },
+    {
+      "id": 20,
+      "ja": "27　自分死亡（汎用）",
+      "en": "27 Self-death (general purpose)"
+    }
+  ]
+}

@@ -1,0 +1,146 @@
+{
+  "version": 538051347,
+  "unknown": 0,
+  "entries": [
+    {
+      "id": 0,
+      "ja": "ここを抜ければ<COLOR=0xE60014FF>ムネモシュネ</COLOR>のある\n神殿にたどり着くわ。",
+      "en": "If you pass through here, you will\nfind <COLOR=0xE60014FF> and Mnemosyne </COLOR>. I'll reach the\ntemple."
+    },
+    {
+      "id": 1,
+      "ja": "<COLOR=0xE60014FF>辛島</COLOR>…いえ、<COLOR=0xE60014FF>カラス</COLOR>も私たちがここに来ることは\n分かっているはず…。厳しい戦いになるわ。",
+      "en": "<COLOR=0xE60014FF> Karashima </COLOR>... no, <COLOR=0xE60014FF> Crow </COLOR> also has\nno intention of coming here. I\nshould know... It's going to be a\ntough battle."
+    },
+    {
+      "id": 2,
+      "ja": "<COLOR=0x78A0FAFF>翼</COLOR>が信じた、あなたたち『仮面ライダー』を\n私も信じてる…。ここを切り抜けて進みましょう。",
+      "en": "<COLOR=0x78A0FAFF> Tsubasa </COLOR> believed in you “Kamen\nRiders” I believe too... Let's get\nthrough this and move on."
+    },
+    {
+      "id": 3,
+      "ja": "まずは目の前の敵たちを倒しましょう。",
+      "en": "First, let's defeat the enemies in\nfront of us."
+    },
+    {
+      "id": 4,
+      "ja": "04　作戦開始（汎用）",
+      "en": "04 Operation start (general purpose)"
+    },
+    {
+      "id": 5,
+      "ja": "敵が現れたわね。おそらく増援もすぐに来るわ。\n手早く倒しましょう。",
+      "en": "An enemy has appeared.\nReinforcements will probably arrive\nsoon. Let's defeat it quickly."
+    },
+    {
+      "id": 6,
+      "ja": "24 対決汎用 （汎用）",
+      "en": "24 Confrontation general purpose\n(general purpose)"
+    },
+    {
+      "id": 7,
+      "ja": "24 対決汎用 （汎用）",
+      "en": "24 Confrontation general purpose\n(general purpose)"
+    },
+    {
+      "id": 8,
+      "ja": "くっ、やはり増援ね…。\n攻撃を集中して確実に倒していきましょう。",
+      "en": "Hmm, reinforcements after all...\nConcentrate your attacks and make\nsure to defeat them."
+    },
+    {
+      "id": 9,
+      "ja": "24 対決汎用 （汎用）",
+      "en": "24 Confrontation general purpose\n(general purpose)"
+    },
+    {
+      "id": 10,
+      "ja": "05　敵軍増援（汎用）",
+      "en": "05 Enemy reinforcements (general\npurpose)"
+    },
+    {
+      "id": 11,
+      "ja": "こんなに立て続けに…。\n１人ずつ確実に倒していくしかないわね。",
+      "en": "So many times in a row... We have no\nchoice but to make sure to defeat\nthem one by one."
+    },
+    {
+      "id": 12,
+      "ja": "24 対決汎用 （汎用）",
+      "en": "24 Confrontation general purpose\n(general purpose)"
+    },
+    {
+      "id": 13,
+      "ja": "00 戦況変化 （汎用）",
+      "en": "00 Change in battle situation\n(general purpose)"
+    },
+    {
+      "id": 14,
+      "ja": "道が開けたわね。\n先へ進みましょう。",
+      "en": "The path has opened.\nLet's move on."
+    },
+    {
+      "id": 15,
+      "ja": "まだこんなに敵が…。\n倒すしか突破する方法はなさそうね。",
+      "en": "There are still so many enemies...\nIt seems like the only way to break\nthrough is to defeat it."
+    },
+    {
+      "id": 16,
+      "ja": "24 対決汎用 （汎用）",
+      "en": "24 Confrontation general purpose\n(general purpose)"
+    },
+    {
+      "id": 17,
+      "ja": "05　敵軍増援（汎用）",
+      "en": "05 Enemy reinforcements (general\npurpose)"
+    },
+    {
+      "id": 18,
+      "ja": "道が開けたわね。敵が待ち構えているかも\nしれないけど、先へ進むしかないわね。",
+      "en": "The path has opened. The enemy may\nbe waiting I don't know, but I have\nno choice but to move on."
+    },
+    {
+      "id": 19,
+      "ja": "<COLOR=0xE60014FF>エターナル</COLOR>に<COLOR=0xE60014FF>ＮＥＷ電王</COLOR>…。\nライダー２人が相手とは厳しいわね…。",
+      "en": "<COLOR=0xE60014FF> Eternal </COLOR>, <COLOR=0xE60014FF>NEW Den-O </COLOR>... It's tough\ngoing up against two riders..."
+    },
+    {
+      "id": 20,
+      "ja": "24 対決汎用 （汎用）",
+      "en": "24 Confrontation general purpose\n(general purpose)"
+    },
+    {
+      "id": 21,
+      "ja": "24 対決汎用 （汎用）",
+      "en": "24 Confrontation general purpose\n(general purpose)"
+    },
+    {
+      "id": 22,
+      "ja": "24 対決汎用 （汎用）",
+      "en": "24 Confrontation general purpose\n(general purpose)"
+    },
+    {
+      "id": 23,
+      "ja": "くっ…、ヘリまで出してくるなんて…。\n柱をうまく使いながら戦って！",
+      "en": "Damn...they even sent out a\nhelicopter... Fight while making\ngood use of the pillars!"
+    },
+    {
+      "id": 24,
+      "ja": "17 事態悪化（汎用）",
+      "en": "17 Situation worsens (general\npurpose)"
+    },
+    {
+      "id": 25,
+      "ja": "今度は<COLOR=0xE60014FF>スカル</COLOR>ね。これまでの戦いで\n消耗してるとは思うけど、なんとか切り抜けて。",
+      "en": "This time it's <COLOR=0xE60014FF> skull </COLOR>. In the past\nbattles I think I'm exhausted, but\nI'll get through it."
+    },
+    {
+      "id": 26,
+      "ja": "24 対決汎用 （汎用）",
+      "en": "24 Confrontation general purpose\n(general purpose)"
+    },
+    {
+      "id": 27,
+      "ja": "24 対決汎用 （汎用）",
+      "en": "24 Confrontation general purpose\n(general purpose)"
+    }
+  ]
+}

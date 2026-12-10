@@ -1,0 +1,56 @@
+{
+  "version": 538051347,
+  "unknown": 0,
+  "entries": [
+    {
+      "id": 0,
+      "ja": "敵をすべて倒して先へ進め！",
+      "en": "Defeat all enemies and advance!"
+    },
+    {
+      "id": 1,
+      "ja": "マップを確認して先へ進め！",
+      "en": "Check the map and proceed!"
+    },
+    {
+      "id": 2,
+      "ja": "<COLOR=0x00B0F0FF>スカル</COLOR>は何かの依頼を請け負っているようだ。\n依頼を完遂するまでは、他の仕事は請けないだろう。\n\n<COLOR=0x00B0F0FF>スカル</COLOR>を助けて、依頼を完遂させろ！",
+      "en": "<COLOR=0x00B0F0FF> Skull </COLOR> seems to be taking on some\nkind of request. I won't take on any\nother work until I complete the\nrequest.\n\nHelp <COLOR=0x00B0F0FF> Skull </COLOR> and complete the\nrequest!"
+    },
+    {
+      "id": 3,
+      "ja": "<COLOR=0x00B0F0FF>スカル</COLOR>と協力して、敵をすべて倒せ！",
+      "en": "<COLOR=0x00B0F0FF> Skull Cooperate with </COLOR> to defeat all\nenemies!"
+    },
+    {
+      "id": 4,
+      "ja": "<COLOR=0xE60014FF>メモリーポッド</COLOR>をすべて破壊しろ！",
+      "en": "Destroy all <COLOR=0xE60014FF> memory pods </COLOR>!"
+    },
+    {
+      "id": 5,
+      "ja": "マップを確認して先へ進め！",
+      "en": "Check the map and proceed!"
+    },
+    {
+      "id": 6,
+      "ja": "<COLOR=0x78A0FAFF>スカル</COLOR>と協力して、<COLOR=0xE60014FF>メモリーポッド</COLOR>を破壊しろ！",
+      "en": "Cooperate with <COLOR=0x78A0FAFF> skull </COLOR> to destroy <COLOR=0xE60014FF>\nmemory pod </COLOR>!"
+    },
+    {
+      "id": 7,
+      "ja": "<COLOR=0xE60014FF>メモリーポッド</COLOR>をすべて破壊しろ！",
+      "en": "Destroy all <COLOR=0xE60014FF> memory pods </COLOR>!"
+    },
+    {
+      "id": 8,
+      "ja": "マップを確認して先へ進め！",
+      "en": "Check the map and proceed!"
+    },
+    {
+      "id": 9,
+      "ja": "<COLOR=0xE60014FF>オーディン</COLOR>を倒せ！",
+      "en": "Defeat <COLOR=0xE60014FF> Odin </COLOR>!"
+    }
+  ]
+}

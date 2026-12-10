@@ -1,0 +1,36 @@
+{
+  "version": 538051347,
+  "unknown": 0,
+  "entries": [
+    {
+      "id": 0,
+      "ja": "<COLOR=0xE60014FF>メモリータンク</COLOR>をすべて破壊しろ！",
+      "en": "Destroy all <COLOR=0xE60014FF> memory tanks </COLOR>!"
+    },
+    {
+      "id": 1,
+      "ja": "マップを確認して先へ進め！",
+      "en": "Check the map and proceed!"
+    },
+    {
+      "id": 2,
+      "ja": "<COLOR=0xE60014FF>サジタリウス・ゾディアーツ</COLOR>を倒せ！",
+      "en": "Defeat <COLOR=0xE60014FF> Sagittarius Zodiarts </COLOR>!"
+    },
+    {
+      "id": 3,
+      "ja": "マップを確認して先へ進め！",
+      "en": "Check the map and proceed!"
+    },
+    {
+      "id": 4,
+      "ja": "<COLOR=0x78A0FAFF>イクサ</COLOR>と共にボスをすべて倒せ！",
+      "en": "Defeat all the bosses with <COLOR=0x78A0FAFF> Ikusa </COLOR>!"
+    },
+    {
+      "id": 5,
+      "ja": "先に進んで、<COLOR=0xE60014FF>メモリータンク</COLOR>を破壊しろ！",
+      "en": "Go ahead and destroy the <COLOR=0xE60014FF> memory\ntank </COLOR>!"
+    }
+  ]
+}

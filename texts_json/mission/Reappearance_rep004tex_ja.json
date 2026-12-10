@@ -1,0 +1,131 @@
+{
+  "version": 538051347,
+  "unknown": 0,
+  "entries": [
+    {
+      "id": 0,
+      "ja": "本当の敵は、オルフェノクじゃない！人間だ！\nなぜそれがわからないんだ！",
+      "en": "The real enemy is not Orphnoch! It's\nhuman! Why don't you understand\nthat!"
+    },
+    {
+      "id": 1,
+      "ja": "違う！俺は人間として、人間を守る！",
+      "en": "No! As a human, I protect humans!"
+    },
+    {
+      "id": 2,
+      "ja": "…先に進んで、\n<COLOR=0xE60014FF>ホースオルフェノク</COLOR>と戦いましょう。",
+      "en": "…Go ahead, <COLOR=0xE60014FF> Horse Orphnoch Let's\nfight against </COLOR>."
+    },
+    {
+      "id": 3,
+      "ja": "04　作戦開始（汎用）",
+      "en": "04 Operation start (general purpose)"
+    },
+    {
+      "id": 4,
+      "ja": "先に進んで、\n<COLOR=0xE60014FF>ホースオルフェノク</COLOR>を倒しましょう。",
+      "en": "Go ahead and\nDefeat <COLOR=0xE60014FF> Horse Orphnoch </COLOR>."
+    },
+    {
+      "id": 5,
+      "ja": "俺は人間を捨てたりしない。何があってもな。",
+      "en": "I won't abandon humans. No matter\nwhat."
+    },
+    {
+      "id": 6,
+      "ja": "いい加減、目を覚ませ！",
+      "en": "Come on, wake up!"
+    },
+    {
+      "id": 7,
+      "ja": "生き残るのはオルフェノクだ！",
+      "en": "Orphnoch will survive!"
+    },
+    {
+      "id": 8,
+      "ja": "そんな…。各地に<COLOR=0xE60014FF>メモリーポッド</COLOR>が現れて\n敵を生み出しているわ…。",
+      "en": "That's it... <COLOR=0xE60014FF> memory pod </COLOR> is\nappearing in various places. You're\ncreating enemies..."
+    },
+    {
+      "id": 9,
+      "ja": "全部で６つあるようね…。\n全て破壊して敵を止めましょう！",
+      "en": "Looks like there are 6 in total...\nDestroy everything and stop the\nenemy!"
+    },
+    {
+      "id": 10,
+      "ja": "あれが<COLOR=0xE60014FF>メモリーポッド</COLOR>ね…。破壊しましょう！",
+      "en": "That's the <COLOR=0xE60014FF> memory pod </COLOR>... Let's\ndestroy it!"
+    },
+    {
+      "id": 11,
+      "ja": "<COLOR=0xE60014FF>メモリーポッド</COLOR>を破壊したわ。\n次へ行きましょう！",
+      "en": "I destroyed the <COLOR=0xE60014FF> memory pod </COLOR>.\nLet's move on!"
+    },
+    {
+      "id": 12,
+      "ja": "新たな敵が現れたわ。気を引き締めて！",
+      "en": "A new enemy has appeared. Brace\nyourselves!"
+    },
+    {
+      "id": 13,
+      "ja": "<COLOR=0xE60014FF>メモリーポッド</COLOR>を破壊したわ。\n次へ行きましょう！",
+      "en": "I destroyed the <COLOR=0xE60014FF> memory pod </COLOR>.\nLet's move on!"
+    },
+    {
+      "id": 14,
+      "ja": "<COLOR=0xE60014FF>地雷</COLOR>！？\n気をつけながら移動しましょう！",
+      "en": "<COLOR=0xE60014FF> mine </COLOR>! ?\nLet's move with care!"
+    },
+    {
+      "id": 15,
+      "ja": "次がラストよ。",
+      "en": "The next one is the last one."
+    },
+    {
+      "id": 16,
+      "ja": "これで全て破壊できたわね…。さすがよ。",
+      "en": "Now I can destroy everything... As\nexpected."
+    },
+    {
+      "id": 17,
+      "ja": "！？\n<COLOR=0xE60014FF>ホースオルフェノク</COLOR>が現れたわ！",
+      "en": "! ?\n<COLOR=0xE60014FF> Horse Orphnoch </COLOR> has appeared!"
+    },
+    {
+      "id": 18,
+      "ja": "向かいましょう…。\n<COLOR=0xE60014FF>ホースオルフェノク</COLOR>のもとへ…。",
+      "en": "Let's head...\n<COLOR=0xE60014FF> Horse Orphnoch Go to </COLOR>..."
+    },
+    {
+      "id": 19,
+      "ja": "決着をつけよう。",
+      "en": "Let's settle it."
+    },
+    {
+      "id": 20,
+      "ja": "…ああ。",
+      "en": "…ah."
+    },
+    {
+      "id": 21,
+      "ja": "決着をつけよう。",
+      "en": "Let's settle it."
+    },
+    {
+      "id": 22,
+      "ja": "03　作戦終盤（汎用）",
+      "en": "03 Final stage of the operation\n(general purpose)"
+    },
+    {
+      "id": 23,
+      "ja": "<COLOR=0xE60014FF>木場</COLOR>、もういいかげんにしろ！\nお前の負けだ！",
+      "en": "<COLOR=0xE60014FF> Kiba </COLOR>, stop worrying!\nIt's your loss!"
+    },
+    {
+      "id": 24,
+      "ja": "うるさい！\n俺にはもう、戦うことしか残されていないんだ！",
+      "en": "Noisy!\nAll I have left to do is fight!"
+    }
+  ]
+}

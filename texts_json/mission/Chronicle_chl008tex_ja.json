@@ -1,0 +1,166 @@
+{
+  "version": 538051347,
+  "unknown": 0,
+  "entries": [
+    {
+      "id": 0,
+      "ja": "各地で<COLOR=0xE60014FF>メモリータンク</COLOR>から\n敵が大量に生み出されているわね。",
+      "en": "From <COLOR=0xE60014FF> memory tank </COLOR> in various places\nA large number of enemies have been\ncreated."
+    },
+    {
+      "id": 1,
+      "ja": "この辺り一帯はあなたにお願いするわ。\n破壊して回りましょう。",
+      "en": "I'll ask you to take care of this\narea. Let's go around destroying it."
+    },
+    {
+      "id": 2,
+      "ja": "04　作戦開始（汎用）",
+      "en": "04 Operation start (general purpose)"
+    },
+    {
+      "id": 3,
+      "ja": "<COLOR=0xE60014FF>メモリータンク</COLOR>よ！破壊しましょう！",
+      "en": "<COLOR=0xE60014FF> memory tank </COLOR>! Let's destroy it!"
+    },
+    {
+      "id": 4,
+      "ja": "こちらからは先へ進めないようね…。\n他の<COLOR=0xE60014FF>メモリータンク</COLOR>から先に破壊しましょう。",
+      "en": "I can't seem to proceed from here...\nDestroy the other <COLOR=0xE60014FF> memory tank </COLOR>\nfirst."
+    },
+    {
+      "id": 5,
+      "ja": "08　催事発生（汎用）",
+      "en": "08 Event occurrence (general\npurpose)"
+    },
+    {
+      "id": 6,
+      "ja": "これは！？どうやら<COLOR=0xE60014FF>メモリータンク</COLOR>に\n罠が仕掛けられていたようね。",
+      "en": "This is it! ? Apparently <COLOR=0xE60014FF> memory\ntank </COLOR> Looks like a trap was set."
+    },
+    {
+      "id": 7,
+      "ja": "敵がどこに潜んでいるか分からないわ。\n周囲に注意を払いながら、次を目指しましょう。",
+      "en": "I don't know where the enemy is\nhiding. Aim for the next thing while\npaying attention to your\nsurroundings."
+    },
+    {
+      "id": 8,
+      "ja": "その調子よ。次の<COLOR=0xE60014FF>メモリータンク</COLOR>を目指しましょう！",
+      "en": "That's how it is. Let's aim for the\nnext <COLOR=0xE60014FF> memory tank </COLOR>!"
+    },
+    {
+      "id": 9,
+      "ja": "05　敵軍増援（汎用）",
+      "en": "05 Enemy reinforcements (general\npurpose)"
+    },
+    {
+      "id": 10,
+      "ja": "この分だと、きっと他の<COLOR=0xE60014FF>メモリータンク</COLOR>にも罠が\n仕掛けてあるわね…。",
+      "en": "At this rate, I'm sure other <COLOR=0xE60014FF> memory\ntanks </COLOR> will also have a trap. It's\nset up..."
+    },
+    {
+      "id": 11,
+      "ja": "…それでも壊して回るしかないわ。\n次の<COLOR=0xE60014FF>メモリータンク</COLOR>を目指しましょう！",
+      "en": "...Still, I have no choice but to\ndestroy it. Let's aim for the next <COLOR=0xE60014FF>\nmemory tank </COLOR>!"
+    },
+    {
+      "id": 12,
+      "ja": "17　事態悪化（汎用）",
+      "en": "17　Situation worsening (general\npurpose)"
+    },
+    {
+      "id": 13,
+      "ja": "あれは…、<COLOR=0xE60014FF>地雷</COLOR>のようね…。\nこの霧で見通しも悪くなっているわ。",
+      "en": "That looks like the <COLOR=0xE60014FF> mine </COLOR>... This\nfog has made visibility difficult."
+    },
+    {
+      "id": 14,
+      "ja": "移動には細心の注意を払って、次へ向かいましょう。",
+      "en": "Be careful when moving and move on\nto the next step."
+    },
+    {
+      "id": 15,
+      "ja": "霧が晴れたわ…。",
+      "en": "The fog has cleared..."
+    },
+    {
+      "id": 16,
+      "ja": "16　事態好転（汎用）",
+      "en": "16　Situation improvement (general\npurpose)"
+    },
+    {
+      "id": 17,
+      "ja": "北西に新たな道が開けたわ。行ってみましょう！",
+      "en": "A new road has opened to the\nnorthwest. Let's go!"
+    },
+    {
+      "id": 18,
+      "ja": "私の邪魔をするなら容赦なく消す。",
+      "en": "If you get in my way, I will erase\nyou without mercy."
+    },
+    {
+      "id": 19,
+      "ja": "<COLOR=0xE60014FF>サジタリウス・ゾディアーツ</COLOR>…、また現れたのね。\n彼を倒して、この先へ進みましょう！",
+      "en": "<COLOR=0xE60014FF> Sagittarius Zodiarts </COLOR>... has\nappeared again. Defeat him and move\non!"
+    },
+    {
+      "id": 20,
+      "ja": "24　対決汎用（汎用）",
+      "en": "24 Confrontation general purpose\n(general purpose)"
+    },
+    {
+      "id": 21,
+      "ja": "この先に<COLOR=0xE60014FF>メモリータンク</COLOR>があるわ。向かいましょう。",
+      "en": "Ahead of you is the <COLOR=0xE60014FF> memory tank </COLOR>.\nLet's head over."
+    },
+    {
+      "id": 22,
+      "ja": "ダアアアアア！\nガアアァ！",
+      "en": "Daaaaaaaa!\nGaaaaa!"
+    },
+    {
+      "id": 23,
+      "ja": "俺の獲物に手を出すな！",
+      "en": "Don't touch my prey!"
+    },
+    {
+      "id": 24,
+      "ja": "07　救援来着（汎用）",
+      "en": "07 Relief arrival (general purpose)"
+    },
+    {
+      "id": 25,
+      "ja": "どうやら終末の素晴らしさが、わかる者がいるようです。",
+      "en": "It seems that there are people who\nunderstand the wonders of the end."
+    },
+    {
+      "id": 26,
+      "ja": "敵は２体いるわ…。\nここは<COLOR=0x78A0FAFF>イクサ</COLOR>と協力して倒しましょう。",
+      "en": "There are two enemies... Let's work\ntogether with <COLOR=0x78A0FAFF> and </COLOR> to defeat them."
+    },
+    {
+      "id": 27,
+      "ja": "<COLOR=0xE60014FF>メモリータンク</COLOR>はこの先よ。\nさあ、向かいましょう。",
+      "en": "<COLOR=0xE60014FF> memory tank </COLOR> is ahead.\nNow, let's head over."
+    },
+    {
+      "id": 28,
+      "ja": "これが最後の<COLOR=0xE60014FF>メモリータンク</COLOR>のようね。\nさあ、破壊しましょう！",
+      "en": "This seems to be the last <COLOR=0xE60014FF> memory\ntank </COLOR>. Let's destroy it!"
+    },
+    {
+      "id": 29,
+      "ja": "負けたのは私ではない！<COLOR=0x78A0FAFF>イクサ</COLOR>だ！！",
+      "en": "I'm not the one who lost! <COLOR=0x78A0FAFF> Ixa </COLOR>! !"
+    },
+    {
+      "id": 30,
+      "ja": "<COLOR=0x78A0FAFF>イクサ</COLOR>は戻ったみたいね。",
+      "en": "<COLOR=0x78A0FAFF> Ixa </COLOR> seems to be back."
+    },
+    {
+      "id": 31,
+      "ja": "相手にならないな…。",
+      "en": "I can't be your opponent..."
+    }
+  ]
+}

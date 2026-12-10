@@ -1,0 +1,76 @@
+{
+  "version": 538051347,
+  "unknown": 0,
+  "entries": [
+    {
+      "id": 0,
+      "ja": "<COLOR=0xE60014FF>サジタリウス・ゾディアーツ</COLOR>が月面で巨大ダークネビュラを\n開く儀式を行っている。\n\n中庭の<COLOR=0x6EDC00FF>ワープホール</COLOR>を使って月面に行き、儀式を阻止しろ！",
+      "en": "<COLOR=0xE60014FF> Sagittarius Zodiarts </COLOR> creates a\ngiant dark nebula on the moon An\nopening ceremony is being held.\n\nUse the <COLOR=0x6EDC00FF> warp hole </COLOR> in the courtyard\nto go to the moon and stop the\nritual!"
+    },
+    {
+      "id": 1,
+      "ja": "マップを確認しながら中庭の<COLOR=0x6EDC00FF>ワープホール</COLOR>を目指せ！",
+      "en": "Check the map and aim for <COLOR=0x6EDC00FF> warp hole\n</COLOR> in the courtyard!"
+    },
+    {
+      "id": 2,
+      "ja": "敵をすべて倒して先へ進め！",
+      "en": "Defeat all enemies and advance!"
+    },
+    {
+      "id": 3,
+      "ja": "マップを確認しながら中庭の<COLOR=0x6EDC00FF>ワープホール</COLOR>を目指せ！",
+      "en": "Check the map and aim for <COLOR=0x6EDC00FF> warp hole\n</COLOR> in the courtyard!"
+    },
+    {
+      "id": 4,
+      "ja": "敵をすべて倒して先へ進め！",
+      "en": "Defeat all enemies and advance!"
+    },
+    {
+      "id": 5,
+      "ja": "マップを確認しながら中庭の<COLOR=0x6EDC00FF>ワープホール</COLOR>を目指せ！",
+      "en": "Check the map and aim for <COLOR=0x6EDC00FF> warp hole\n</COLOR> in the courtyard!"
+    },
+    {
+      "id": 6,
+      "ja": "敵をすべて倒して先へ進め！",
+      "en": "Defeat all enemies and advance!"
+    },
+    {
+      "id": 7,
+      "ja": "中庭の<COLOR=0x6EDC00FF>ワープホール</COLOR>から月面を目指せ！",
+      "en": "Aim for the moon surface from <COLOR=0x6EDC00FF> warp\nhole </COLOR> in the courtyard!"
+    },
+    {
+      "id": 8,
+      "ja": "敵をすべて倒しバリアを破壊しろ！",
+      "en": "Defeat all enemies and destroy the\nbarrier!"
+    },
+    {
+      "id": 9,
+      "ja": "中庭の<COLOR=0x6EDC00FF>ワープホール</COLOR>から月面を目指せ！",
+      "en": "Aim for the moon surface from <COLOR=0x6EDC00FF> warp\nhole </COLOR> in the courtyard!"
+    },
+    {
+      "id": 10,
+      "ja": "<COLOR=0xE60014FF>壁</COLOR>は<COLOR=0xE60014FF>バリアジェネレーター</COLOR>を破壊することで\n消滅させることができる。\n\n時間内に<COLOR=0xE60014FF>壁</COLOR>を突破し、<COLOR=0xE60014FF>サジタリウス</COLOR>のもとへ急げ！",
+      "en": "<COLOR=0xE60014FF> wall </COLOR> by destroying <COLOR=0xE60014FF> barrier\ngenerator </COLOR> It can be made to\ndisappear.\n\nBreak through the <COLOR=0xE60014FF> wall </COLOR> within the\ntime limit and hurry to <COLOR=0xE60014FF> Sagittarius\n</COLOR>!"
+    },
+    {
+      "id": 11,
+      "ja": "<COLOR=0xE60014FF>サジタリウス</COLOR>のもとへ急げ！",
+      "en": "Hurry to <COLOR=0xE60014FF> Sagittarius </COLOR>!"
+    },
+    {
+      "id": 12,
+      "ja": "<COLOR=0xE60014FF>サジタリウス</COLOR>を倒し、儀式を阻止しろ！",
+      "en": "Defeat <COLOR=0xE60014FF> Sagittarius </COLOR> and stop the\nritual!"
+    },
+    {
+      "id": 13,
+      "ja": "<COLOR=0xE60014FF>サジタリウス</COLOR>を倒せ！",
+      "en": "Defeat <COLOR=0xE60014FF> Sagittarius </COLOR>!"
+    }
+  ]
+}

@@ -1,0 +1,351 @@
+{
+  "version": 538051347,
+  "unknown": 0,
+  "entries": [
+    {
+      "id": 0,
+      "ja": "俺の邪魔をするなら、容赦しない！",
+      "en": "If you get in my way, I won't show\nany mercy!"
+    },
+    {
+      "id": 1,
+      "ja": "<COLOR=0xE60014FF>ブレイド</COLOR>は記憶の檻にとらわれ、\nライダーとしての記憶を失っているわ。",
+      "en": "<COLOR=0xE60014FF> Blade </COLOR> is caught in a cage of\nmemories, I've lost my memory as a\nrider."
+    },
+    {
+      "id": 2,
+      "ja": "<COLOR=0xE60014FF>ブレイド</COLOR>の記憶の奥底へ潜り、\n偽の記憶を打ち破って目覚めさせましょう！",
+      "en": "<COLOR=0xE60014FF> Blade Dive into the depths of </COLOR>'s\nmemory, Break through your false\nmemories and wake up!"
+    },
+    {
+      "id": 3,
+      "ja": "04　ミッション開始（汎用）",
+      "en": "04 Mission start (general purpose)"
+    },
+    {
+      "id": 4,
+      "ja": "敵が現れたわ。\n戦って、<COLOR=0xE60014FF>ブレイド</COLOR>の記憶に呼びかけるのよ！",
+      "en": "An enemy has appeared. Fight and\ncall upon the memories of <COLOR=0xE60014FF> Blade </COLOR>!"
+    },
+    {
+      "id": 5,
+      "ja": "気をつけて！\n敵が<COLOR=0xE60014FF>ブレイド</COLOR>の目覚めを妨害してくるわ。",
+      "en": "Be careful! Enemies will interfere\nwith the awakening of <COLOR=0xE60014FF> Blade </COLOR>."
+    },
+    {
+      "id": 6,
+      "ja": "05 敵軍増援 （汎用）",
+      "en": "05 Enemy reinforcements (general\npurpose)"
+    },
+    {
+      "id": 7,
+      "ja": "全部倒してここを切り抜けましょう！",
+      "en": "Let's defeat them all and get\nthrough this!"
+    },
+    {
+      "id": 8,
+      "ja": "戦いたくはないが…。これも運命なのか…。",
+      "en": "I don't want to fight, but... Is\nthis also fate?"
+    },
+    {
+      "id": 9,
+      "ja": "記憶の檻に反応があったわ。\nこの調子でがんばりましょう！",
+      "en": "There was a reaction in the memory\ncage. Let's do our best at this\npace!"
+    },
+    {
+      "id": 10,
+      "ja": "敵が<COLOR=0xE60014FF>メモリーポッド</COLOR>を設置して、\n<COLOR=0xE60014FF>ブレイド</COLOR>に戦いを強要しているわ。",
+      "en": "The enemy installed <COLOR=0xE60014FF> memory pod </COLOR>,\n<COLOR=0xE60014FF> Blade is forcing </COLOR> to fight."
+    },
+    {
+      "id": 11,
+      "ja": "マップを確認しながら、\n<COLOR=0xE60014FF>メモリーポッド</COLOR>をすべて破壊しましょう。",
+      "en": "While checking the map,\nDestroy all <COLOR=0xE60014FF> memory pods </COLOR>."
+    },
+    {
+      "id": 12,
+      "ja": "俺はもう、誰かが傷つくのを見たくないんだ！",
+      "en": "I don't want to see anyone get hurt\nanymore!"
+    },
+    {
+      "id": 13,
+      "ja": "記憶の檻が開きそうよ。\nあとひと押しだわ。",
+      "en": "The cage of memory is about to open.\nJust one more push."
+    },
+    {
+      "id": 14,
+      "ja": "敵が現れたわ。\n戦って、<COLOR=0xE60014FF>ブレイド</COLOR>の記憶に呼びかけるのよ！",
+      "en": "An enemy has appeared. Fight and\ncall upon the memories of <COLOR=0xE60014FF> Blade </COLOR>!"
+    },
+    {
+      "id": 15,
+      "ja": "24 対決汎用（汎用）",
+      "en": "24 Confrontation general purpose\n(general purpose)"
+    },
+    {
+      "id": 16,
+      "ja": "08　催事開始（汎用）",
+      "en": "08 Start of event (general purpose)"
+    },
+    {
+      "id": 17,
+      "ja": "<COLOR=0xE60014FF>ブレイド</COLOR>の記憶から<COLOR=0xE60014FF>ギャレン</COLOR>が生み出されたようね。",
+      "en": "It seems that <COLOR=0xE60014FF> Galen </COLOR> was created\nfrom the memory of <COLOR=0xE60014FF> Blade </COLOR>."
+    },
+    {
+      "id": 18,
+      "ja": "<COLOR=0xE60014FF>ギャレン</COLOR>を倒して、<COLOR=0xE60014FF>ブレイド</COLOR>を目覚めさせないと…。",
+      "en": "I have to defeat <COLOR=0xE60014FF> Galen </COLOR> and awaken <COLOR=0xE60014FF>\nBlade </COLOR>..."
+    },
+    {
+      "id": 19,
+      "ja": "運命にだって負けない！人間を守るために！",
+      "en": "I won't give up even to fate! To\nprotect humans!"
+    },
+    {
+      "id": 20,
+      "ja": "記憶の檻の扉が、完全に開いたみたいね。\nさあ、<COLOR=0xE60014FF>ブレイド</COLOR>のもとへ向かいましょう！",
+      "en": "It seems like the door to the cage\nof memory has opened completely.\nNow, let's head to <COLOR=0xE60014FF> Blade </COLOR>!"
+    },
+    {
+      "id": 21,
+      "ja": "気をつけて！\n敵が<COLOR=0xE60014FF>ブレイド</COLOR>の目覚めを妨害してくるわ。",
+      "en": "Be careful! Enemies will interfere\nwith the awakening of <COLOR=0xE60014FF> Blade </COLOR>."
+    },
+    {
+      "id": 22,
+      "ja": "05 敵軍増援 （汎用）",
+      "en": "05 Enemy reinforcements (general\npurpose)"
+    },
+    {
+      "id": 23,
+      "ja": "全部倒してここを切り抜けましょう！",
+      "en": "Let's defeat them all and get\nthrough this!"
+    },
+    {
+      "id": 24,
+      "ja": "俺は運命と戦う…そして勝ってみせる…！",
+      "en": "I will fight against fate...and I\nwill win...!"
+    },
+    {
+      "id": 25,
+      "ja": "<COLOR=0xE60014FF>ブレイド</COLOR>を倒しましょう！\n偽の記憶を打ち破って目覚めさせるのよ！",
+      "en": "Defeat <COLOR=0xE60014FF> Blade </COLOR>! Break through the\nfalse memories and wake up!"
+    },
+    {
+      "id": 26,
+      "ja": "03　作戦終盤（汎用）",
+      "en": "03 Final stage of the operation\n(general purpose)"
+    },
+    {
+      "id": 27,
+      "ja": "大変！\n記憶の扉が閉まるわ！！",
+      "en": "It’s hard!\nThe door of memory will close! !"
+    },
+    {
+      "id": 28,
+      "ja": "閉じきる前に<COLOR=0x6EDC00FF>アクセスポイント</COLOR>へ向かいましょう！\n…マップを確認してみて。",
+      "en": "Let's head to <COLOR=0x6EDC00FF> access point </COLOR> before\nit closes! ...Check the map."
+    },
+    {
+      "id": 29,
+      "ja": "そんな…、間に合わなかったなんて…。",
+      "en": "It's like... I didn't make it in\ntime..."
+    },
+    {
+      "id": 30,
+      "ja": "27　自分死亡（汎用）",
+      "en": "27 Self-death (general purpose)"
+    },
+    {
+      "id": 31,
+      "ja": "なぜ、俺は戦っている…？\nそうか…、お前を倒すためだ！！",
+      "en": "Why am I fighting...?\nThat's right...to defeat you! !"
+    },
+    {
+      "id": 32,
+      "ja": "そうかな…？たぶん俺には、君が今思ってる程の\n価値はないと思うけど…。",
+      "en": "I guess...? Maybe I don't have as\nmuch as you think right now. I don't\nthink it's worth it though..."
+    },
+    {
+      "id": 33,
+      "ja": "違う…。きっと…、もっと大切なことのためだ。\n俺がそれを思い出させてあげるよ…！！",
+      "en": "No... I'm sure...it's for something\nmore important. I'll remind you of\nthat...! !"
+    },
+    {
+      "id": 34,
+      "ja": "そんなことのために、本当に戦ってたのかよ？\n違うだろ！",
+      "en": "Was that really what you were\nfighting for? That's wrong!"
+    },
+    {
+      "id": 35,
+      "ja": "俺を倒すためか…。\nずいぶんとチッポケなんだな、あんたの戦う理由って。",
+      "en": "Is it to defeat me? Your reason for\nfighting is quite silly, isn't it?"
+    },
+    {
+      "id": 36,
+      "ja": "俺を倒すための戦いか。\nずいぶんと見込まれたもんだな、俺も…。",
+      "en": "Is it a fight to defeat me? I had\nhigh hopes for it, and so did I..."
+    },
+    {
+      "id": 37,
+      "ja": "じゃあ、その期待に応えられるよう\n思いっきり戦わなきゃな。",
+      "en": "So, I hope I can meet those\nexpectations. I have to fight as\nhard as I can."
+    },
+    {
+      "id": 38,
+      "ja": "俺を倒す…？\n悪いがそれは無理な相談だ。",
+      "en": "Defeat me...? I'm sorry, but that's\nan impossible question."
+    },
+    {
+      "id": 39,
+      "ja": "俺は天の道を往き、総てを司る男。\n俺に戦いを挑むことは、天に唾するに等しい。",
+      "en": "I am the man who walks the path of\nheaven and controls everything.\nChallenging me to a fight is\ntantamount to spitting on the\nheavens."
+    },
+    {
+      "id": 40,
+      "ja": "そうか、俺を倒すためか。\nだったら、戦ってやらねえといけねえなあ。",
+      "en": "I see, is it to defeat me? If that's\nthe case, I guess we'll have to\nfight."
+    },
+    {
+      "id": 41,
+      "ja": "（<COLOR=0x78A0FAFF>モモタロス</COLOR>…！\nこの人は本当の敵じゃないんだからね！）",
+      "en": "(<COLOR=0x78A0FAFF> Momotaros </COLOR>…!\nThis person is not the real enemy! )"
+    },
+    {
+      "id": 42,
+      "ja": "ああ、わかってるぜ、<COLOR=0x78A0FAFF>良太郎</COLOR>。こいつの目を\n覚まさせてやりゃいいんだろ？俺にまかせとけ！！",
+      "en": "Ah, I know, <COLOR=0x78A0FAFF> Ryotaro </COLOR>. This guy's\neyes Should I just wake him up?\nLeave it to me! !"
+    },
+    {
+      "id": 43,
+      "ja": "（本当に大丈夫かなあ…）",
+      "en": "(I wonder if it's really okay...)"
+    },
+    {
+      "id": 44,
+      "ja": "あなたの目的は、そんなことではないはずです…。\n僕が今からそれを思い出させてあげますよ。",
+      "en": "That shouldn't be your goal...\nI'll remind you of that from now on."
+    },
+    {
+      "id": 45,
+      "ja": "味方だと思って手加減すると返り討ちに合うぞ。\nキバっていくぜ、<COLOR=0x78A0FAFF>渡</COLOR>！！",
+      "en": "If you think they're on your side\nand don't do much to them, you'll\nget revenge. Let's move on, <COLOR=0x78A0FAFF> Watari\n</COLOR>! !"
+    },
+    {
+      "id": 46,
+      "ja": "ああ…！\nわかってるよ、<COLOR=0x78A0FAFF>キバット</COLOR>！",
+      "en": "Ah...!\nI know, <COLOR=0x78A0FAFF> Kivat </COLOR>!"
+    },
+    {
+      "id": 47,
+      "ja": "お前は、俺を襲ってきた“<COLOR=0xE60014FF>剣崎一真</COLOR>”と\n同一人物なのか？　別人なのか？",
+      "en": "You attacked me with “<COLOR=0xE60014FF> Kazuma\nKenzaki </COLOR>” Is it the same person? Is\nit someone else?"
+    },
+    {
+      "id": 48,
+      "ja": "…まあ、今のお前に聞いても無駄だな。\nまずは目覚めてもらおうか！",
+      "en": "...Well, there's no point in asking\nyou now. Let me wake up first!"
+    },
+    {
+      "id": 49,
+      "ja": "思い込まされるって怖えよな…。\n俺達もみんなを敵と信じて疑わなかったもんな。",
+      "en": "I'm afraid of being made to\nbelieve... We also believed that\neveryone was our enemy and had no\ndoubts."
+    },
+    {
+      "id": 50,
+      "ja": "だが、拳を交えれば正義の心が疼きだす。\nそれが“仮面ライダー”ってモンだ。",
+      "en": "However, when they exchange fists,\ntheir hearts of justice begin to\nache. That's what \"Kamen Rider\" is\nall about."
+    },
+    {
+      "id": 51,
+      "ja": "決めてるところ悪いけど、\n君、本来の目的わすれてない？",
+      "en": "It's my fault for deciding, but Have\nyou forgotten your original purpose?"
+    },
+    {
+      "id": 52,
+      "ja": "…忘れてねえよ！\nやつと拳を交えて、思い出させるんだろ？",
+      "en": "...Don't forget! You're going to\nhave a fist fight with him and\nremind him, right?"
+    },
+    {
+      "id": 53,
+      "ja": "自分が“仮面ライダー”だってことをな！",
+      "en": "That I am a “Kamen Rider”!"
+    },
+    {
+      "id": 54,
+      "ja": "ゾクゾクするね。",
+      "en": "It gives me chills."
+    },
+    {
+      "id": 55,
+      "ja": "<COLOR=0xE60014FF>ブレイド</COLOR>、あんたを救ってみせるぜ！！",
+      "en": "<COLOR=0xE60014FF> Blade </COLOR>, I'll save you! !"
+    },
+    {
+      "id": 56,
+      "ja": "それが戦う理由だというのなら、かかってくるがいい。\n俺が貴様の目を覚まさせてやる。",
+      "en": "If that's your reason for fighting,\nthen fight. I'll wake you up."
+    },
+    {
+      "id": 57,
+      "ja": "俺を倒すために…？\n俺…、そんな大層な人間じゃないんだけどな。",
+      "en": "To defeat me...?\nI'm not that big of a person though."
+    },
+    {
+      "id": 58,
+      "ja": "…なんて照れてる場合じゃないか。",
+      "en": "...Isn't this the time to be\nembarrassed?"
+    },
+    {
+      "id": 59,
+      "ja": "「そうか」じゃないでしょ、「そうか」じゃ…。\n…まあ、しょうがないか。",
+      "en": "It's not \"I see\", it's \"I see\"...\n...Well, I guess it can't be helped."
+    },
+    {
+      "id": 60,
+      "ja": "俺達を敵視するよう、刷り込まれてるんだもんな。",
+      "en": "They've been imprinted to view us as\nenemies."
+    },
+    {
+      "id": 61,
+      "ja": "違う…。思いだせよ！\nあんたにもたくさんダチがいたはずだ！",
+      "en": "No... Remember! You must have had a\nlot of niggas too!"
+    },
+    {
+      "id": 62,
+      "ja": "そして、この俺ともダチになってもらう！\n<COLOR=0x78A0FAFF>仮面ライダーフォーゼ</COLOR>、タイマン張らせてもらうぜ！！",
+      "en": "And I'll have you join me too! <COLOR=0x78A0FAFF>\nKamen Rider Fourze </COLOR>, let's tie it\nup! !"
+    },
+    {
+      "id": 63,
+      "ja": "俺を倒すため…？　違うな。\nもっと大切な事を思い出させてやるよ…！",
+      "en": "To defeat me...? That's not right.\nI'll remind you of something more\nimportant...!"
+    },
+    {
+      "id": 64,
+      "ja": "<COLOR=0x78A0FAFF>仮面ライダーメテオ</COLOR>…、お前の運命は、俺が決める！",
+      "en": "<COLOR=0x78A0FAFF> Kamen Rider Meteor </COLOR>...I decide your\nfate!"
+    },
+    {
+      "id": 65,
+      "ja": "俺を倒しても、あんたの心は満たされやしない。",
+      "en": "Even if you defeat me, your heart\nwill not be satisfied."
+    },
+    {
+      "id": 66,
+      "ja": "思い出させてやるぜ！\nあんたの本当の使命を！！",
+      "en": "I'll remind you!\nYour true mission! !"
+    },
+    {
+      "id": 67,
+      "ja": "俺を倒すためか…、そりゃ光栄だな。けど、お前、\n間違ってるぜ？本当に倒すべき相手をな！！",
+      "en": "Is it because you want to defeat me?\nThat would be an honor. But you, Is\nit wrong? The one you really need to\ndefeat! !"
+    },
+    {
+      "id": 68,
+      "ja": "<COLOR=0xE60014FF>ブレイド</COLOR>を倒しましょう！\n偽の記憶を打ち破って目覚めさせるのよ！",
+      "en": "Defeat <COLOR=0xE60014FF> Blade </COLOR>! Break through the\nfalse memories and wake up!"
+    }
+  ]
+}

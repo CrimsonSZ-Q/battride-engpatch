@@ -1,0 +1,336 @@
+{
+  "version": 538051347,
+  "unknown": 0,
+  "entries": [
+    {
+      "id": 0,
+      "ja": "マイティフォーム",
+      "en": "Mighty Form"
+    },
+    {
+      "id": 1,
+      "ja": "ドラゴンフォーム",
+      "en": "Dragon Form"
+    },
+    {
+      "id": 2,
+      "ja": "ペガサスフォーム",
+      "en": "Pegasus Form"
+    },
+    {
+      "id": 3,
+      "ja": "タイタンフォーム",
+      "en": "Titan Form"
+    },
+    {
+      "id": 4,
+      "ja": "アルティメットフォーム",
+      "en": "Ultimate Form"
+    },
+    {
+      "id": 5,
+      "ja": "グランドフォーム",
+      "en": "Grand Form"
+    },
+    {
+      "id": 6,
+      "ja": "フレイムフォーム",
+      "en": "Flame Form"
+    },
+    {
+      "id": 7,
+      "ja": "ストームフォーム",
+      "en": "Storm Form"
+    },
+    {
+      "id": 8,
+      "ja": "バーニングフォーム",
+      "en": "Burning Form"
+    },
+    {
+      "id": 9,
+      "ja": "シャイニングフォーム",
+      "en": "Shining Form"
+    },
+    {
+      "id": 10,
+      "ja": "通常フォーム",
+      "en": "Normal Form"
+    },
+    {
+      "id": 11,
+      "ja": "サバイブ",
+      "en": "Survive"
+    },
+    {
+      "id": 12,
+      "ja": "通常フォーム",
+      "en": "Normal Form"
+    },
+    {
+      "id": 13,
+      "ja": "アクセルフォーム",
+      "en": "Accelerator Form"
+    },
+    {
+      "id": 14,
+      "ja": "ブラスターフォーム",
+      "en": "Blaster Form"
+    },
+    {
+      "id": 15,
+      "ja": "通常フォーム",
+      "en": "Normal Form"
+    },
+    {
+      "id": 16,
+      "ja": "キングフォーム",
+      "en": "King Form"
+    },
+    {
+      "id": 17,
+      "ja": "響鬼",
+      "en": "Hibiki"
+    },
+    {
+      "id": 18,
+      "ja": "響鬼紅",
+      "en": "Hibiki Beni"
+    },
+    {
+      "id": 19,
+      "ja": "装甲響鬼",
+      "en": "Armored Hibiki"
+    },
+    {
+      "id": 20,
+      "ja": "ライダーフォーム",
+      "en": "Rider Form"
+    },
+    {
+      "id": 21,
+      "ja": "マスクドフォーム",
+      "en": "Masked Form"
+    },
+    {
+      "id": 22,
+      "ja": "ハイパーフォーム",
+      "en": "Hyper Form"
+    },
+    {
+      "id": 23,
+      "ja": "ソードフォーム",
+      "en": "Sword Form"
+    },
+    {
+      "id": 24,
+      "ja": "ロッドフォーム",
+      "en": "Rod Form"
+    },
+    {
+      "id": 25,
+      "ja": "アックスフォーム",
+      "en": "Ax Form"
+    },
+    {
+      "id": 26,
+      "ja": "ガンフォーム",
+      "en": "Gun Form"
+    },
+    {
+      "id": 27,
+      "ja": "ライナーフォーム",
+      "en": "Liner Form"
+    },
+    {
+      "id": 28,
+      "ja": "クライマックスフォーム",
+      "en": "Climax Form"
+    },
+    {
+      "id": 29,
+      "ja": "キバフォーム",
+      "en": "Kiva form"
+    },
+    {
+      "id": 30,
+      "ja": "ガルルフォーム",
+      "en": "Garuru form"
+    },
+    {
+      "id": 31,
+      "ja": "バッシャーフォーム",
+      "en": "Basher Form"
+    },
+    {
+      "id": 32,
+      "ja": "ドッガフォーム",
+      "en": "Dogga Form"
+    },
+    {
+      "id": 33,
+      "ja": "エンペラーフォーム",
+      "en": "Emperor Form"
+    },
+    {
+      "id": 34,
+      "ja": "通常フォーム",
+      "en": "Normal Form"
+    },
+    {
+      "id": 35,
+      "ja": "コンプリートフォーム",
+      "en": "Complete Form"
+    },
+    {
+      "id": 36,
+      "ja": "サイクロンジョーカー",
+      "en": "Cyclone Joker"
+    },
+    {
+      "id": 37,
+      "ja": "ヒートメタル",
+      "en": "Heat Metal"
+    },
+    {
+      "id": 38,
+      "ja": "ルナトリガー",
+      "en": "Luna Trigger"
+    },
+    {
+      "id": 39,
+      "ja": "サイクロンジョーカーエクストリーム",
+      "en": "Cyclone Joker Extreme"
+    },
+    {
+      "id": 40,
+      "ja": "ファングジョーカー",
+      "en": "Fang Joker"
+    },
+    {
+      "id": 41,
+      "ja": "タトバコンボ",
+      "en": "Tatoba Combo"
+    },
+    {
+      "id": 42,
+      "ja": "ガタキリバコンボ",
+      "en": "Gatakiriba Combo"
+    },
+    {
+      "id": 43,
+      "ja": "ラトラーターコンボ",
+      "en": "Rattrater Combo"
+    },
+    {
+      "id": 44,
+      "ja": "サゴーゾコンボ",
+      "en": "Sagozo Combo"
+    },
+    {
+      "id": 45,
+      "ja": "タジャドルコンボ",
+      "en": "Tajadol combo"
+    },
+    {
+      "id": 46,
+      "ja": "シャウタコンボ",
+      "en": "Shouta Combo"
+    },
+    {
+      "id": 47,
+      "ja": "プトティラコンボ",
+      "en": "Puto Tira Combo"
+    },
+    {
+      "id": 48,
+      "ja": "ベースステイツ",
+      "en": "Base States"
+    },
+    {
+      "id": 49,
+      "ja": "エレキステイツ",
+      "en": "Electric States"
+    },
+    {
+      "id": 50,
+      "ja": "ファイヤーステイツ",
+      "en": "Fire States"
+    },
+    {
+      "id": 51,
+      "ja": "マグネットステイツ",
+      "en": "Magnet States"
+    },
+    {
+      "id": 52,
+      "ja": "コズミックステイツ",
+      "en": "Cosmic States"
+    },
+    {
+      "id": 53,
+      "ja": "フレイムスタイル",
+      "en": "Flame Style"
+    },
+    {
+      "id": 54,
+      "ja": "ウォータースタイル",
+      "en": "Water Style"
+    },
+    {
+      "id": 55,
+      "ja": "ハリケーンスタイル",
+      "en": "Hurricane Style"
+    },
+    {
+      "id": 56,
+      "ja": "ランドスタイル",
+      "en": "Land Style"
+    },
+    {
+      "id": 57,
+      "ja": "オールドラゴン",
+      "en": "All Dragon"
+    },
+    {
+      "id": 58,
+      "ja": "アクセル",
+      "en": "Accel"
+    },
+    {
+      "id": 59,
+      "ja": "アクセルブースター",
+      "en": "Accel Booster"
+    },
+    {
+      "id": 60,
+      "ja": "アクセルトライアル",
+      "en": "Accel Trial"
+    },
+    {
+      "id": 61,
+      "ja": "バース",
+      "en": "Birth"
+    },
+    {
+      "id": 62,
+      "ja": "バース・デイ",
+      "en": "CLAWs Sasori"
+    },
+    {
+      "id": 63,
+      "ja": "メテオ",
+      "en": "Meteor"
+    },
+    {
+      "id": 64,
+      "ja": "メテオストーム",
+      "en": "Meteor Storm"
+    },
+    {
+      "id": 65,
+      "ja": "ビースト",
+      "en": "Beast"
+    }
+  ]
+}

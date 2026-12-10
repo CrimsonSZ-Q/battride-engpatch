@@ -1,0 +1,61 @@
+{
+  "version": 538051347,
+  "unknown": 0,
+  "entries": [
+    {
+      "id": 0,
+      "ja": "<COLOR=0xE60014FF>乱れ童子</COLOR>を倒せ！",
+      "en": "Defeat <COLOR=0xE60014FF> Randoji </COLOR>!"
+    },
+    {
+      "id": 1,
+      "ja": "<COLOR=0xE60014FF>乱れ童子</COLOR>追いかけろ！",
+      "en": "<COLOR=0xE60014FF> Random Douji </COLOR> Chase!"
+    },
+    {
+      "id": 2,
+      "ja": "<COLOR=0xE60014FF>乱れ童子</COLOR>を倒せ！",
+      "en": "Defeat <COLOR=0xE60014FF> Randoji </COLOR>!"
+    },
+    {
+      "id": 3,
+      "ja": "<COLOR=0xE60014FF>乱れ童子</COLOR>追いかけろ！",
+      "en": "<COLOR=0xE60014FF> Random Douji </COLOR> Chase!"
+    },
+    {
+      "id": 4,
+      "ja": "<COLOR=0xE60014FF>乱れ童子</COLOR>を倒せ！",
+      "en": "Defeat <COLOR=0xE60014FF> Randoji </COLOR>!"
+    },
+    {
+      "id": 5,
+      "ja": "すべての<COLOR=0xE60014FF>メモリーポッド</COLOR>を破壊しろ！",
+      "en": "Destroy all <COLOR=0xE60014FF> memory pods </COLOR>!"
+    },
+    {
+      "id": 6,
+      "ja": "マップを確認し、急いで河原へ向かえ！",
+      "en": "Check the map and hurry to the\nriverbank!"
+    },
+    {
+      "id": 7,
+      "ja": "<COLOR=0x78A0FAFF>威吹鬼</COLOR>の体力が尽きる前に、\n急いで<COLOR=0x78A0FAFF>威吹鬼</COLOR>のもとへ駆けつけろ！\n\nまずは周囲の敵を全て倒し、道を切り開け！",
+      "en": "<COLOR=0x78A0FAFF> Before </COLOR>'s strength runs out, Hurry\nup and rush to <COLOR=0x78A0FAFF>'s powerful demon </COLOR>!\n\nFirst, defeat all the surrounding\nenemies and clear the way!"
+    },
+    {
+      "id": 8,
+      "ja": "敵をすべて倒し、急いで<COLOR=0x78A0FAFF>威吹鬼</COLOR>のもとへ駆けつけろ！",
+      "en": "Defeat all the enemies and rush to\nthe <COLOR=0x78A0FAFF> powerful demon </COLOR>!"
+    },
+    {
+      "id": 9,
+      "ja": "急いで<COLOR=0x78A0FAFF>威吹鬼</COLOR>のもとへ駆けつけろ！",
+      "en": "Hurry up and rush to the <COLOR=0x78A0FAFF> powerful\ndemon </COLOR>!"
+    },
+    {
+      "id": 10,
+      "ja": "<COLOR=0x78A0FAFF>威吹鬼</COLOR>と共に<COLOR=0xE60014FF>乱れ童子</COLOR>を倒せ！",
+      "en": "Defeat <COLOR=0xE60014FF> and Randoji </COLOR> with <COLOR=0x78A0FAFF> and </COLOR>!"
+    }
+  ]
+}

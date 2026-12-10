@@ -1,0 +1,16 @@
+{
+  "version": 538051347,
+  "unknown": 0,
+  "entries": [
+    {
+      "id": 0,
+      "ja": "<COLOR=0xE60014FF>トランクを持っている大ショッカー戦闘員</COLOR>を倒せ！",
+      "en": "Defeat the big shocker fighter </COLOR> who\nhas the <COLOR=0xE60014FF> trunk!"
+    },
+    {
+      "id": 1,
+      "ja": "<COLOR=0xE60014FF>トランクを持っている大ショッカー戦闘員</COLOR>を倒せ！\n\n※トランクを持っている大ショッカー戦闘員を攻撃すると\n　ショップポイントが獲得できます。",
+      "en": "Defeat the big shocker fighter </COLOR> who\nhas the <COLOR=0xE60014FF> trunk!\n\n*When attacking a large shocker\nfighter holding a trunk You can earn\nshop points."
+    }
+  ]
+}

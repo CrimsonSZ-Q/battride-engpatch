@@ -1,0 +1,306 @@
+{
+  "version": 538051347,
+  "unknown": 0,
+  "entries": [
+    {
+      "id": 0,
+      "ja": "売られたケンカは買うぜ！！",
+      "en": "I'll buy a fight that's sold! !"
+    },
+    {
+      "id": 1,
+      "ja": "フォーゼは記憶の檻にとらわれ、\nライダーとしての記憶を失っているわ。",
+      "en": "Fourze is trapped in a cage of\nmemories, I've lost my memory as a\nrider."
+    },
+    {
+      "id": 2,
+      "ja": "<COLOR=0xE60014FF>フォーゼ</COLOR>の記憶の奥底へ潜り、\n偽の記憶を打ち破って目覚めさせましょう！",
+      "en": "<COLOR=0xE60014FF> Fourze Dive deep into the memories\nof </COLOR>, Break through your false\nmemories and wake up!"
+    },
+    {
+      "id": 3,
+      "ja": "04　ミッション開始（汎用）",
+      "en": "04 Mission start (general purpose)"
+    },
+    {
+      "id": 4,
+      "ja": "敵が現れたわ。\n戦って、<COLOR=0xE60014FF>フォーゼ</COLOR>の記憶に呼びかけるのよ！",
+      "en": "An enemy has appeared. Fight and\ncall upon the memories of <COLOR=0xE60014FF> Fourze </COLOR>!"
+    },
+    {
+      "id": 5,
+      "ja": "気をつけて！\n敵が<COLOR=0xE60014FF>フォーゼ</COLOR>の目覚めを妨害してくるわ。",
+      "en": "Be careful! Enemies will interfere\nwith the awakening of <COLOR=0xE60014FF> Fourze </COLOR>."
+    },
+    {
+      "id": 6,
+      "ja": "05 敵軍増援 （汎用）",
+      "en": "05 Enemy reinforcements (general\npurpose)"
+    },
+    {
+      "id": 7,
+      "ja": "全部倒してここを切り抜けましょう！",
+      "en": "Let's defeat them all and get\nthrough this!"
+    },
+    {
+      "id": 8,
+      "ja": "どうすりゃいいんだ…。",
+      "en": "What should I do..."
+    },
+    {
+      "id": 9,
+      "ja": "記憶の檻に反応があったわ。\nこの調子でがんばりましょう！",
+      "en": "There was a reaction in the memory\ncage. Let's do our best at this\npace!"
+    },
+    {
+      "id": 10,
+      "ja": "08　催事開始（汎用）",
+      "en": "08 Start of event (general purpose)"
+    },
+    {
+      "id": 11,
+      "ja": "敵が<COLOR=0xE60014FF>メモリーポッド</COLOR>を設置して、\n<COLOR=0xE60014FF>フォーゼ</COLOR>に戦いを強要しているわ。",
+      "en": "The enemy installed <COLOR=0xE60014FF> memory pod </COLOR>,\n<COLOR=0xE60014FF> Fourze is forcing </COLOR> to fight."
+    },
+    {
+      "id": 12,
+      "ja": "マップを確認しながら、\n<COLOR=0xE60014FF>メモリーポッド</COLOR>をすべて破壊しましょう。",
+      "en": "While checking the map,\nDestroy all <COLOR=0xE60014FF> memory pods </COLOR>."
+    },
+    {
+      "id": 13,
+      "ja": "上等だぜ！\n俺たちの勢いは止められねー！",
+      "en": "It's top notch!\nOur momentum can't be stopped!"
+    },
+    {
+      "id": 14,
+      "ja": "記憶の檻が開きそうよ。\nあとひと押しだわ。",
+      "en": "The cage of memory is about to open.\nJust one more push."
+    },
+    {
+      "id": 15,
+      "ja": "敵が現れたわ。\n戦って、<COLOR=0xE60014FF>フォーゼ</COLOR>の記憶に呼びかけるのよ！",
+      "en": "An enemy has appeared. Fight and\ncall upon the memories of <COLOR=0xE60014FF> Fourze </COLOR>!"
+    },
+    {
+      "id": 16,
+      "ja": "24 対決汎用（汎用）",
+      "en": "24 Confrontation general purpose\n(general purpose)"
+    },
+    {
+      "id": 17,
+      "ja": "08　催事開始（汎用）",
+      "en": "08 Start of event (general purpose)"
+    },
+    {
+      "id": 18,
+      "ja": "<COLOR=0xE60014FF>フォーゼ</COLOR>の記憶から<COLOR=0xE60014FF>メテオ</COLOR>が生み出されたようね。",
+      "en": "It seems that <COLOR=0xE60014FF> Meteor </COLOR> was created\nfrom the memory of <COLOR=0xE60014FF> Fourze </COLOR>."
+    },
+    {
+      "id": 19,
+      "ja": "<COLOR=0xE60014FF>メテオ</COLOR>を倒して、<COLOR=0xE60014FF>フォーゼ</COLOR>を目覚めさせないと…。",
+      "en": "I have to defeat <COLOR=0xE60014FF> Meteor </COLOR> and wake\nup <COLOR=0xE60014FF> Fourze </COLOR>..."
+    },
+    {
+      "id": 20,
+      "ja": "よくも俺のダチを！",
+      "en": "Well done my friend!"
+    },
+    {
+      "id": 21,
+      "ja": "記憶の檻の扉が、完全に開いたみたいね。\nさあ、<COLOR=0xE60014FF>フォーゼ</COLOR>のもとへ向かいましょう！",
+      "en": "It seems like the door to the cage\nof memory has opened completely.\nNow, let's head to <COLOR=0xE60014FF> Fourze </COLOR>!"
+    },
+    {
+      "id": 22,
+      "ja": "さあ、本気で来い！\n本気でやれば、ダチになれる！！",
+      "en": "Come on, come for real! If you put\nyour mind to it, you can become a\nfriend! !"
+    },
+    {
+      "id": 23,
+      "ja": "<COLOR=0xE60014FF>フォーゼ</COLOR>を倒しましょう！\n偽の記憶を打ち破って目覚めさせるのよ！",
+      "en": "Let's defeat <COLOR=0xE60014FF> Fourze </COLOR>! Break through\nthe false memories and wake up!"
+    },
+    {
+      "id": 24,
+      "ja": "03　作戦終盤（汎用）",
+      "en": "03 Final stage of the operation\n(general purpose)"
+    },
+    {
+      "id": 25,
+      "ja": "大変！\n記憶の扉が閉まるわ！！",
+      "en": "It’s hard!\nThe door of memory will close! !"
+    },
+    {
+      "id": 26,
+      "ja": "閉じきる前に<COLOR=0x6EDC00FF>アクセスポイント</COLOR>へ向かいましょう！\n…マップを確認してみて。",
+      "en": "Let's head to <COLOR=0x6EDC00FF> access point </COLOR> before\nit closes! ...Check the map."
+    },
+    {
+      "id": 27,
+      "ja": "そんな…、間に合わなかったなんて…。",
+      "en": "It's like... I didn't make it in\ntime..."
+    },
+    {
+      "id": 28,
+      "ja": "27　自分死亡（汎用）",
+      "en": "27 Self-death (general purpose)"
+    },
+    {
+      "id": 29,
+      "ja": "あんたが、俺の倒すべき敵だな。\nタイマン張らせてもらうぜ！！",
+      "en": "You are the enemy I must defeat.\nLet me put a tieman on you! !"
+    },
+    {
+      "id": 30,
+      "ja": "タイマンか。なんかいいね、その感じ。\n…じゃあ、俺もタイマン張らせてもらうよ。",
+      "en": "Is it a tieman? It's kind of nice,\nthat feeling. ...Then, I'll let you\njoin me as well."
+    },
+    {
+      "id": 31,
+      "ja": "タイマンか…、なんか懐かしい言葉だな。って、\nそんなノンキなこと言ってる場合じゃないか！",
+      "en": "Taiman... that's a nostalgic word.\nSo, Isn't it time to say such\nnonsense?"
+    },
+    {
+      "id": 32,
+      "ja": "今時、タイマンって…、\nなんか変わったヤツだな…。",
+      "en": "Nowadays, Taiman...\nHe's kind of a strange guy..."
+    },
+    {
+      "id": 33,
+      "ja": "タイマンって…。お前…、よくそんなことを\n恥ずかしげもなく言えるな…。",
+      "en": "Taiman... You... you often do that.\nI can say this without shame..."
+    },
+    {
+      "id": 34,
+      "ja": "ある意味、尊敬するぜ。",
+      "en": "In a way, I respect that."
+    },
+    {
+      "id": 35,
+      "ja": "タイマンか…。いいぜ。\n必ず勝って、全てを思い出させてやる。",
+      "en": "Is it a tieman? Good. I will\ndefinitely win and make you remember\neverything."
+    },
+    {
+      "id": 36,
+      "ja": "タイマンか…。なんか懐かしい言葉だな。\n君とは気が合いそうだよ。",
+      "en": "Is it a tieman? It's a nostalgic\nword. I think I get along well with\nyou."
+    },
+    {
+      "id": 37,
+      "ja": "タイマンか…。多少、時代錯誤だが、\nそういうこだわりのあるヤツは嫌いじゃない。",
+      "en": "Is it a tieman? It's a bit\nanachronistic, but I don't dislike\nguys who are particular about things\nlike that."
+    },
+    {
+      "id": 38,
+      "ja": "ああ、いいぜ。タイマンがお望みなら、\n俺一人でぶっ飛ばしてやらあ！",
+      "en": "Oh, okay. If you want a timer,\nI'll blow it all by myself!"
+    },
+    {
+      "id": 39,
+      "ja": "いいかお前ら、誰も邪魔すんじゃねえぞ！",
+      "en": "Listen, you guys, don't disturb\nanyone!"
+    },
+    {
+      "id": 40,
+      "ja": "タイマンか…。\nいいけど、<COLOR=0x78A0FAFF>キバット</COLOR>も一緒に戦わせてもらうよ。",
+      "en": "Is it a tieman? That's fine, but\nI'll also let <COLOR=0x78A0FAFF> Kivat </COLOR> fight\ntogether."
+    },
+    {
+      "id": 41,
+      "ja": "タイマンか…。一応、確認しておくが、\n他のライダーの姿になるのはルール違反じゃないよな？",
+      "en": "Is it a tieman? I'll check it just\nin case, It's not against the rules\nto take on the appearance of another\nrider, right?"
+    },
+    {
+      "id": 42,
+      "ja": "お前、いつかの暑苦しいリーゼントだろ？\n俺のことも忘れちまったのかよ！",
+      "en": "You're some hot Regent, aren't you?\nHave you forgotten about me too?"
+    },
+    {
+      "id": 43,
+      "ja": "お前とは何となく魂の部分で\n通じ合えた気がしたのによ…！！",
+      "en": "You are somehow a part of my soul I\nfelt like we could understand each\nother...! !"
+    },
+    {
+      "id": 44,
+      "ja": "やっぱり君は…、ハーフボイルドなんだね。",
+      "en": "After all, you are...half-boiled."
+    },
+    {
+      "id": 45,
+      "ja": "わかってるぜ、<COLOR=0x78A0FAFF>フィリップ</COLOR>…。\n記憶を奪われたヤツに何言ったって無駄ってことはよ。",
+      "en": "I know, <COLOR=0x78A0FAFF> Philip </COLOR>…. There's no point\nin saying anything to someone whose\nmemories have been taken away."
+    },
+    {
+      "id": 46,
+      "ja": "…やっぱ、この拳で語り合うしかねえってことか。",
+      "en": "...I guess we have no choice but to\ntalk with each other with our fists."
+    },
+    {
+      "id": 47,
+      "ja": "いこう、<COLOR=0x78A0FAFF>翔太郎</COLOR>！",
+      "en": "Let’s go, <COLOR=0x78A0FAFF> Shotaro </COLOR>!"
+    },
+    {
+      "id": 48,
+      "ja": "ああ。\n<COLOR=0xE60014FF>フォーゼ</COLOR>、お前を救ってみせるぜ！",
+      "en": "Oh.\n<COLOR=0xE60014FF> Fourze </COLOR>, I'll save you!"
+    },
+    {
+      "id": 49,
+      "ja": "“タイマン”…か。\nどことなく“<COLOR=0x78A0FAFF>左</COLOR>”と似たニオイのするヤツだな。",
+      "en": "“Taiman”…? It smells somewhat\nsimilar to \"<COLOR=0x78A0FAFF> left </COLOR>\"."
+    },
+    {
+      "id": 50,
+      "ja": "まあいい、こっちも振り切らせてもらうぞ！",
+      "en": "Well, it's okay, I'll let you shake\nit off too!"
+    },
+    {
+      "id": 51,
+      "ja": "<COLOR=0xE60014FF>弦太朗くん</COLOR>と、こんな風に\n戦わなきゃならないなんてね…。",
+      "en": "<COLOR=0xE60014FF> Gentaro-kun and </COLOR> like this\nI guess I have to fight..."
+    },
+    {
+      "id": 52,
+      "ja": "大丈夫、俺がしっかり受け止めるよ。\nライダーの先輩として！！",
+      "en": "It's okay, I'll take care of it.\nAs a senior rider! !"
+    },
+    {
+      "id": 53,
+      "ja": "“タイマン”ね。なかなかセンスある\n言葉のチョイスだ。見所あるぜ、お前さん。",
+      "en": "“Taiman”. Very sensible It's the\nchoice of words. There's something\nto see, man."
+    },
+    {
+      "id": 54,
+      "ja": "悲しいことを言うなよ、<COLOR=0xE60014FF>弦太朗</COLOR>…。\nこんな運命は俺が変えてやる！！",
+      "en": "Don't say sad things, <COLOR=0xE60014FF> Gentaro </COLOR>...\nI will change this fate! !"
+    },
+    {
+      "id": 55,
+      "ja": "<COLOR=0x78A0FAFF>仮面ライダーメテオ</COLOR>…、お前の運命は、俺が決める！",
+      "en": "<COLOR=0x78A0FAFF> Kamen Rider Meteor </COLOR>...I decide your\nfate!"
+    },
+    {
+      "id": 56,
+      "ja": "タイマンか…。\n相変わらずだな、あんたも。",
+      "en": "Is it a tieman?\nSame as always, you too."
+    },
+    {
+      "id": 57,
+      "ja": "…いいぜ。タイマン、受けて立つよ。\nさぁ、ショータイムだ！",
+      "en": "...Okay. Taiman, I'll accept it.\nNow, it's showtime!"
+    },
+    {
+      "id": 58,
+      "ja": "今時、タイマン？\nイイね、お前気に入ったよ。残さず食ってやる！！",
+      "en": "Timan now?\nHey, I liked you. I'll eat it all! !"
+    },
+    {
+      "id": 59,
+      "ja": "<COLOR=0xE60014FF>フォーゼ</COLOR>を倒しましょう！\n偽の記憶を打ち破って目覚めさせるのよ！",
+      "en": "Let's defeat <COLOR=0xE60014FF> Fourze </COLOR>! Break through\nthe false memories and wake up!"
+    }
+  ]
+}

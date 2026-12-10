@@ -1,0 +1,316 @@
+{
+  "version": 538051347,
+  "unknown": 0,
+  "entries": [
+    {
+      "id": 0,
+      "ja": "さて、手合わせ願いますか。",
+      "en": "Now, would you like to arrange an\narrangement?"
+    },
+    {
+      "id": 1,
+      "ja": "<COLOR=0xE60014FF>響鬼</COLOR>は記憶の檻にとらわれ、\nライダーとしての記憶を失っているわ。",
+      "en": "<COLOR=0xE60014FF> Hibiki </COLOR> is trapped in a cage of\nmemories, I've lost my memory as a\nrider."
+    },
+    {
+      "id": 2,
+      "ja": "<COLOR=0xE60014FF>響鬼</COLOR>の記憶の奥底へ潜り、\n偽の記憶を打ち破って目覚めさせましょう！",
+      "en": "Dive deep into the memories of <COLOR=0xE60014FF>\nHibiki </COLOR>, Break through your false\nmemories and wake up!"
+    },
+    {
+      "id": 3,
+      "ja": "04　ミッション開始（汎用）",
+      "en": "04 Mission start (general purpose)"
+    },
+    {
+      "id": 4,
+      "ja": "敵が現れたわ。\n戦って、<COLOR=0xE60014FF>響鬼</COLOR>の記憶に呼びかけるのよ！",
+      "en": "An enemy has appeared. Fight and\ncall upon the memories of <COLOR=0xE60014FF> Hibiki </COLOR>!"
+    },
+    {
+      "id": 5,
+      "ja": "気をつけて！\n敵が<COLOR=0xE60014FF>響鬼</COLOR>の目覚めを妨害してくるわ。",
+      "en": "Be careful! Enemies will prevent <COLOR=0xE60014FF>\nHibiki </COLOR> from awakening."
+    },
+    {
+      "id": 6,
+      "ja": "05 敵軍増援 （汎用）",
+      "en": "05 Enemy reinforcements (general\npurpose)"
+    },
+    {
+      "id": 7,
+      "ja": "全部倒してここを切り抜けましょう！",
+      "en": "Let's defeat them all and get\nthrough this!"
+    },
+    {
+      "id": 8,
+      "ja": "もっと鍛えないと…。",
+      "en": "I need to train more..."
+    },
+    {
+      "id": 9,
+      "ja": "記憶の檻に反応があったわ。\nこの調子でがんばりましょう！",
+      "en": "There was a reaction in the memory\ncage. Let's do our best at this\npace!"
+    },
+    {
+      "id": 10,
+      "ja": "敵が<COLOR=0xE60014FF>メモリーポッド</COLOR>を設置して、\n<COLOR=0xE60014FF>響鬼</COLOR>に戦いを強要しているわ。",
+      "en": "The enemy installed <COLOR=0xE60014FF> memory pod </COLOR>,\n<COLOR=0xE60014FF> Hibiki is forcing </COLOR> to fight."
+    },
+    {
+      "id": 11,
+      "ja": "マップを確認しながら、\n<COLOR=0xE60014FF>メモリーポッド</COLOR>をすべて破壊しましょう。",
+      "en": "While checking the map,\nDestroy all <COLOR=0xE60014FF> memory pods </COLOR>."
+    },
+    {
+      "id": 12,
+      "ja": "お、気合入ってるね！",
+      "en": "Oh, you're so excited!"
+    },
+    {
+      "id": 13,
+      "ja": "記憶の檻が開きそうよ。\nあとひと押しだわ。",
+      "en": "The cage of memory is about to open.\nJust one more push."
+    },
+    {
+      "id": 14,
+      "ja": "敵が現れたわ。\n戦って、<COLOR=0xE60014FF>響鬼</COLOR>の記憶に呼びかけるのよ！",
+      "en": "An enemy has appeared. Fight and\ncall upon the memories of <COLOR=0xE60014FF> Hibiki </COLOR>!"
+    },
+    {
+      "id": 15,
+      "ja": "24 対決汎用（汎用）",
+      "en": "24 Confrontation general purpose\n(general purpose)"
+    },
+    {
+      "id": 16,
+      "ja": "08　催事開始（汎用）",
+      "en": "08 Start of event (general purpose)"
+    },
+    {
+      "id": 17,
+      "ja": "<COLOR=0xE60014FF>響鬼</COLOR>の記憶から<COLOR=0xE60014FF>威吹鬼</COLOR>が生み出されたようね。",
+      "en": "It seems that <COLOR=0xE60014FF> Ibukiki </COLOR> was created\nfrom the memory of <COLOR=0xE60014FF> Hibuki </COLOR>."
+    },
+    {
+      "id": 18,
+      "ja": "<COLOR=0xE60014FF>威吹鬼</COLOR>を倒して、<COLOR=0xE60014FF>響鬼</COLOR>を目覚めさせないと…。",
+      "en": "I have to defeat <COLOR=0xE60014FF> Ibuki </COLOR> and wake up\n<COLOR=0xE60014FF> Hibuki </COLOR>..."
+    },
+    {
+      "id": 19,
+      "ja": "鬼であるってことは、鬼になってはいけないこと。",
+      "en": "Being a demon means not being a\ndemon."
+    },
+    {
+      "id": 20,
+      "ja": "記憶の檻の扉が、完全に開いたみたいね。\nさあ、<COLOR=0xE60014FF>響鬼</COLOR>のもとへ向かいましょう！",
+      "en": "It seems like the door to the cage\nof memory has opened completely.\nNow, let's head to <COLOR=0xE60014FF> Hibiki </COLOR>!"
+    },
+    {
+      "id": 21,
+      "ja": "気をつけて！\n敵が<COLOR=0xE60014FF>響鬼</COLOR>の目覚めを妨害してくるわ。",
+      "en": "Be careful! Enemies will prevent <COLOR=0xE60014FF>\nHibiki </COLOR> from awakening."
+    },
+    {
+      "id": 22,
+      "ja": "05 敵軍増援 （汎用）",
+      "en": "05 Enemy reinforcements (general\npurpose)"
+    },
+    {
+      "id": 23,
+      "ja": "全部倒してここを切り抜けましょう！",
+      "en": "Let's defeat them all and get\nthrough this!"
+    },
+    {
+      "id": 24,
+      "ja": "さてと…。いきますか！",
+      "en": "Well... Shall we go!"
+    },
+    {
+      "id": 25,
+      "ja": "<COLOR=0xE60014FF>響鬼</COLOR>を倒しましょう！\n偽の記憶を打ち破って目覚めさせるのよ！",
+      "en": "Let's defeat <COLOR=0xE60014FF> Hibiki </COLOR>! Break through\nthe false memories and wake up!"
+    },
+    {
+      "id": 26,
+      "ja": "03　作戦終盤（汎用）",
+      "en": "03 Final stage of the operation\n(general purpose)"
+    },
+    {
+      "id": 27,
+      "ja": "大変！\n記憶の扉が閉まるわ！！",
+      "en": "It’s hard!\nThe door of memory will close! !"
+    },
+    {
+      "id": 28,
+      "ja": "閉じきる前に<COLOR=0x6EDC00FF>アクセスポイント</COLOR>へ向かいましょう！\n…マップを確認してみて。",
+      "en": "Let's head to <COLOR=0x6EDC00FF> access point </COLOR> before\nit closes! ...Check the map."
+    },
+    {
+      "id": 29,
+      "ja": "そんな…、間に合わなかったなんて…。",
+      "en": "It's like... I didn't make it in\ntime..."
+    },
+    {
+      "id": 30,
+      "ja": "27　自分死亡（汎用）",
+      "en": "27 Self-death (general purpose)"
+    },
+    {
+      "id": 31,
+      "ja": "新種の童子か…。\nどうやら、お前が俺の倒すべき敵のようだな…！",
+      "en": "A new breed of child? Looks like\nyou're the enemy I need to\ndefeat...!"
+    },
+    {
+      "id": 32,
+      "ja": "新種！？\n何か未確認扱いされてた時を思い出すな…。",
+      "en": "New species! ? I remember a time\nwhen something was treated as\nunconfirmed..."
+    },
+    {
+      "id": 33,
+      "ja": "…って、呑気に思い出に浸ってる場合じゃないか。",
+      "en": "...Isn't it a time when you are\ncarefree and immersed in memories?"
+    },
+    {
+      "id": 34,
+      "ja": "いいえ、人違いです…！\n今からそれを思い出させてあげますよ…！！",
+      "en": "No, you're the wrong person...! I'll\nremind you of that from now on...! !"
+    },
+    {
+      "id": 35,
+      "ja": "童子？何のこと言ってるかわかんないけど、\nとにかく、あんたにも目覚めてもらうぜ！",
+      "en": "Doji? I don't know what you're\ntalking about, but Anyway, I'll have\nyou wake up too!"
+    },
+    {
+      "id": 36,
+      "ja": "その新種ってやつだと思ってもらってもいいぜ…。\nどうせ戦わなきゃならないんだからな。",
+      "en": "You can think of it as that new\nspecies... I have to fight anyway."
+    },
+    {
+      "id": 37,
+      "ja": "倒すべき敵は他にいるんだ！\n取り戻してくれ！　本来の自分を！！",
+      "en": "There are other enemies to defeat!\nPlease take it back! Be your true\nself! !"
+    },
+    {
+      "id": 38,
+      "ja": "どうじ…？違うな。俺の名は<COLOR=0x8DB4E2FF>天道総司</COLOR>。\n天の道を往き、総てを司る男だ。",
+      "en": "How about...? That's not right. My\nname is <COLOR=0x8DB4E2FF> Tendo Souji </COLOR>. He is a man\nwho follows the path of heaven and\ncontrols everything."
+    },
+    {
+      "id": 39,
+      "ja": "新種？\n俺を虫か何かと勘違いしてんのか！？",
+      "en": "A new species? Are you mistaking me\nfor an insect or something? ?"
+    },
+    {
+      "id": 40,
+      "ja": "お前だって、ツノも生えてるし、\n俺とそう変わりねえじゃねえか！",
+      "en": "You also have horns,\nIt's not that different from me!"
+    },
+    {
+      "id": 41,
+      "ja": "あなたが何と勘違いしてるかわかりませんが…、",
+      "en": "I don't know what you are\nmisunderstanding..."
+    },
+    {
+      "id": 42,
+      "ja": "僕達が戦わなきゃいけないことだけは、\n確かみたいです…。",
+      "en": "The only thing we have to fight for\nis It seems certain..."
+    },
+    {
+      "id": 43,
+      "ja": "別の世界のあんたは、魂を弟子に継がせるため、\nその命を燃やした。ここは俺達が命を燃やす場所か？",
+      "en": "You in another world, in order to\npass on your soul to your disciples,\nI burned that life. Is this where we\nburn our lives?"
+    },
+    {
+      "id": 44,
+      "ja": "童子？\nこれまた一風変わったライダーだな…。",
+      "en": "Doji?\nThis is another unusual rider..."
+    },
+    {
+      "id": 45,
+      "ja": "僕も知らない物語だ…。\n興味深いね。",
+      "en": "It's a story I don't know either...\nThat's interesting."
+    },
+    {
+      "id": 46,
+      "ja": "おっと、検索に夢中にならないでくれよ、相棒。\n集中しねえと、けっこう手強そうだぜ…！",
+      "en": "Oh, don't get carried away with your\nsearch, buddy. If you don't\nconcentrate, it will be quite\ntough...!"
+    },
+    {
+      "id": 47,
+      "ja": "いこう、<COLOR=0x78A0FAFF>翔太郎</COLOR>！",
+      "en": "Let’s go, <COLOR=0x78A0FAFF> Shotaro </COLOR>!"
+    },
+    {
+      "id": 48,
+      "ja": "ああ！\n<COLOR=0xE60014FF>響鬼</COLOR>、あんたを救ってみせるぜ！！",
+      "en": "Oh!\n<COLOR=0xE60014FF> Hibiki </COLOR>, I'll save you! !"
+    },
+    {
+      "id": 49,
+      "ja": "童子だと…？\n俺を子供扱いするなっ！！",
+      "en": "If it's a child...?\nDon't treat me like a child! !"
+    },
+    {
+      "id": 50,
+      "ja": "『新種』？『どうじ』？よくわかんないけど、\nこの人、もしかしてグリードのこと言ってるのかな？",
+      "en": "“New species”? “Doji”? I don't\nreally understand, but I wonder if\nthis person is talking about Greed?"
+    },
+    {
+      "id": 51,
+      "ja": "だとしたら、俺もグリードになってた訳だし、\n否定することはできないけど…。",
+      "en": "If that was the case, I would have\nbecome Greedo too, I can't deny it,\nbut..."
+    },
+    {
+      "id": 52,
+      "ja": "新種って、そりゃあんまりでしょ。\n俺なんて<COLOR=0x8DB4E2FF>火野</COLOR>や他の連中に比べたら、",
+      "en": "There aren't that many new species,\nright? When I compare myself to <COLOR=0x8DB4E2FF>\nHino </COLOR> and other guys,"
+    },
+    {
+      "id": 53,
+      "ja": "面白みのねえ、平々凡々な人間だぜ？",
+      "en": "He's not interesting, he's just an\nordinary person, right?"
+    },
+    {
+      "id": 54,
+      "ja": "『倒すべき敵』？…違うな！\n俺は『愛すべきダチ』になる男、<COLOR=0x78A0FAFF>如月弦太朗</COLOR>だ！",
+      "en": "“An enemy to defeat”? ...That's not\nright! I am <COLOR=0x78A0FAFF> Gentaro Kisaragi </COLOR>, the\nman who will become the “beloved\nfriend”!"
+    },
+    {
+      "id": 55,
+      "ja": "<COLOR=0x78A0FAFF>仮面ライダーフォーゼ</COLOR>！\nタイマン張らせてもらうぜ！！",
+      "en": "<COLOR=0x78A0FAFF> Kamen Rider Fourze </COLOR>!\nLet me put a tieman on you! !"
+    },
+    {
+      "id": 56,
+      "ja": "あんたは何者かに惑わされているんだ。\n俺が正しい方向へ導いてやろう。",
+      "en": "You are being misled by someone.\nI'll guide you in the right\ndirection."
+    },
+    {
+      "id": 57,
+      "ja": "<COLOR=0x78A0FAFF>仮面ライダーメテオ</COLOR>…、お前の運命は、俺が決める！",
+      "en": "<COLOR=0x78A0FAFF> Kamen Rider Meteor </COLOR>...I decide your\nfate!"
+    },
+    {
+      "id": 58,
+      "ja": "童子…？何のこと言ってんのか、\n全然わかんないけど、俺は倒される気はないよ。",
+      "en": "Doji...? What are you talking about?\nI have no idea, but I have no\nintention of being defeated."
+    },
+    {
+      "id": 59,
+      "ja": "あんたにも手伝ってもらわなきゃならないからね。",
+      "en": "I'll have to ask you to help me too."
+    },
+    {
+      "id": 60,
+      "ja": "新種って、動物扱いかよ…。\nまあ、俺の名は<COLOR=0x78A0FAFF>ビースト</COLOR>…、獣には違いないがな！！",
+      "en": "Are new species treated like\nanimals? Well, my name is <COLOR=0x78A0FAFF> Beast\n</COLOR>...but I'm definitely a beast! !"
+    },
+    {
+      "id": 61,
+      "ja": "<COLOR=0xE60014FF>響鬼</COLOR>を倒しましょう！\n偽の記憶を打ち破って目覚めさせるのよ！",
+      "en": "Let's defeat <COLOR=0xE60014FF> Hibiki </COLOR>! Break through\nthe false memories and wake up!"
+    }
+  ]
+}

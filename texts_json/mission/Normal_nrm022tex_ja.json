@@ -1,0 +1,336 @@
+{
+  "version": 538051347,
+  "unknown": 0,
+  "entries": [
+    {
+      "id": 0,
+      "ja": "俺は…、世界を救ってみせる。",
+      "en": "I...I'll save the world."
+    },
+    {
+      "id": 1,
+      "ja": "<COLOR=0xE60014FF>ディケイド</COLOR>の記憶にはアクセスできたけど、\nすでに記憶の扉を閉じようとしているわ。",
+      "en": "<COLOR=0xE60014FF> Decade I was able to access the\nmemory of </COLOR>, but I'm already trying\nto close the door to my memory."
+    },
+    {
+      "id": 2,
+      "ja": "閉じきる前に<COLOR=0x6EDC00FF>アクセスポイント</COLOR>へ向かいましょう！\n…マップを確認してみて。",
+      "en": "Let's head to <COLOR=0x6EDC00FF> access point </COLOR> before\nit closes! ...Check the map."
+    },
+    {
+      "id": 3,
+      "ja": "<COLOR=0xE60014FF>ディケイド</COLOR>は記憶の檻にとらわれ、\nライダーとしての記憶を失っているわ。",
+      "en": "<COLOR=0xE60014FF> Decade </COLOR> is caught in a cage of\nmemory, I've lost my memory as a\nrider."
+    },
+    {
+      "id": 4,
+      "ja": "<COLOR=0xE60014FF>ディケイド</COLOR>の記憶の奥底へ潜り、\n偽の記憶を打ち破って目覚めさせましょう！",
+      "en": "<COLOR=0xE60014FF> Decade Dive into the depths of </COLOR>'s\nmemories, Break through your false\nmemories and wake up!"
+    },
+    {
+      "id": 5,
+      "ja": "04　ミッション開始（汎用）",
+      "en": "04 Mission start (general purpose)"
+    },
+    {
+      "id": 6,
+      "ja": "何とか間に合ったわね。\nさあ、<COLOR=0xE60014FF>ディケイド</COLOR>を目覚めさせるわよ！",
+      "en": "Somehow I made it in time.\nNow, let's wake up <COLOR=0xE60014FF> Decade </COLOR>!"
+    },
+    {
+      "id": 7,
+      "ja": "敵が現れたわ。\n戦って、<COLOR=0xE60014FF>ディケイド</COLOR>の記憶に呼びかけるのよ！",
+      "en": "An enemy has appeared. Fight and\ncall upon the memories of <COLOR=0xE60014FF> Decade </COLOR>!"
+    },
+    {
+      "id": 8,
+      "ja": "気をつけて！\n敵が<COLOR=0xE60014FF>ディケイド</COLOR>の目覚めを妨害してくるわ。",
+      "en": "Be careful! Enemies will interfere\nwith the awakening of <COLOR=0xE60014FF> Decade </COLOR>."
+    },
+    {
+      "id": 9,
+      "ja": "05 敵軍増援 （汎用）",
+      "en": "05 Enemy reinforcements (general\npurpose)"
+    },
+    {
+      "id": 10,
+      "ja": "全部倒してここを切り抜けましょう！",
+      "en": "Let's defeat them all and get\nthrough this!"
+    },
+    {
+      "id": 11,
+      "ja": "結局こうなる運命か。",
+      "en": "Is this how it's destined to be in\nthe end?"
+    },
+    {
+      "id": 12,
+      "ja": "記憶の檻に反応があったわ。\nこの調子でがんばりましょう！",
+      "en": "There was a reaction in the memory\ncage. Let's do our best at this\npace!"
+    },
+    {
+      "id": 13,
+      "ja": "敵が現れたわ。\n戦って、<COLOR=0xE60014FF>ディケイド</COLOR>の記憶に呼びかけるのよ！",
+      "en": "An enemy has appeared. Fight and\ncall upon the memories of <COLOR=0xE60014FF> Decade </COLOR>!"
+    },
+    {
+      "id": 14,
+      "ja": "気をつけて！\n敵が<COLOR=0xE60014FF>ディケイド</COLOR>の目覚めを妨害してくるわ。",
+      "en": "Be careful! Enemies will interfere\nwith the awakening of <COLOR=0xE60014FF> Decade </COLOR>."
+    },
+    {
+      "id": 15,
+      "ja": "05 敵軍増援 （汎用）",
+      "en": "05 Enemy reinforcements (general\npurpose)"
+    },
+    {
+      "id": 16,
+      "ja": "全部倒してここを切り抜けましょう！",
+      "en": "Let's defeat them all and get\nthrough this!"
+    },
+    {
+      "id": 17,
+      "ja": "24 対決汎用（汎用）",
+      "en": "24 Confrontation general purpose\n(general purpose)"
+    },
+    {
+      "id": 18,
+      "ja": "08　催事開始（汎用）",
+      "en": "08 Start of event (general purpose)"
+    },
+    {
+      "id": 19,
+      "ja": "<COLOR=0xE60014FF>ディケイド</COLOR>の記憶から<COLOR=0xE60014FF>クウガ</COLOR>が生み出されたようね。",
+      "en": "It seems that <COLOR=0xE60014FF> Kuuga </COLOR> was created\nfrom the memory of <COLOR=0xE60014FF> Decade </COLOR>."
+    },
+    {
+      "id": 20,
+      "ja": "<COLOR=0xE60014FF>クウガ</COLOR>を倒して、<COLOR=0xE60014FF>ディケイド</COLOR>を目覚めさせないと…。",
+      "en": "I have to defeat <COLOR=0xE60014FF> Kuuga </COLOR> and wake up\n<COLOR=0xE60014FF> Decade </COLOR>..."
+    },
+    {
+      "id": 21,
+      "ja": "俺に戦いを挑もうなんてな。",
+      "en": "Don't try to challenge me to a\nfight."
+    },
+    {
+      "id": 22,
+      "ja": "記憶の檻が開きそうよ。\nあとひと押しだわ。",
+      "en": "The cage of memory is about to open.\nJust one more push."
+    },
+    {
+      "id": 23,
+      "ja": "敵が現れたわ。\n戦って、<COLOR=0xE60014FF>ディケイド</COLOR>の記憶に呼びかけるのよ！",
+      "en": "An enemy has appeared. Fight and\ncall upon the memories of <COLOR=0xE60014FF> Decade </COLOR>!"
+    },
+    {
+      "id": 24,
+      "ja": "気をつけて！\n敵が<COLOR=0xE60014FF>ディケイド</COLOR>の目覚めを妨害してくるわ。",
+      "en": "Be careful! Enemies will interfere\nwith the awakening of <COLOR=0xE60014FF> Decade </COLOR>."
+    },
+    {
+      "id": 25,
+      "ja": "05 敵軍増援 （汎用）",
+      "en": "05 Enemy reinforcements (general\npurpose)"
+    },
+    {
+      "id": 26,
+      "ja": "全部倒してここを切り抜けましょう！",
+      "en": "Let's defeat them all and get\nthrough this!"
+    },
+    {
+      "id": 27,
+      "ja": "24 対決汎用（汎用）",
+      "en": "24 Confrontation general purpose\n(general purpose)"
+    },
+    {
+      "id": 28,
+      "ja": "08　催事開始（汎用）",
+      "en": "08 Start of event (general purpose)"
+    },
+    {
+      "id": 29,
+      "ja": "<COLOR=0xE60014FF>ディケイド</COLOR>の記憶から\n<COLOR=0xE60014FF>ディエンド</COLOR>が生み出されたようね。",
+      "en": "From memories of <COLOR=0xE60014FF> Decade </COLOR> It seems\nthat the <COLOR=0xE60014FF> end </COLOR> has been created."
+    },
+    {
+      "id": 30,
+      "ja": "<COLOR=0xE60014FF>ディエンド</COLOR>を倒して、\n<COLOR=0xE60014FF>ディケイド</COLOR>を目覚めさせないと…。",
+      "en": "Defeat <COLOR=0xE60014FF> Diend </COLOR>,\n<COLOR=0xE60014FF> Decade I have to wake up </COLOR>..."
+    },
+    {
+      "id": 31,
+      "ja": "ひねりつぶしてやる。",
+      "en": "I'll crush it."
+    },
+    {
+      "id": 32,
+      "ja": "記憶の檻の扉が、完全に開いたみたいね。\nさあ、<COLOR=0xE60014FF>ディケイド</COLOR>のもとへ向かいましょう！",
+      "en": "It seems like the door to the cage\nof memory has opened completely.\nNow, let's head to <COLOR=0xE60014FF> Decade </COLOR>!"
+    },
+    {
+      "id": 33,
+      "ja": "この世界は、俺がケリをつける。",
+      "en": "I will decide this world."
+    },
+    {
+      "id": 34,
+      "ja": "<COLOR=0xE60014FF>ディケイド</COLOR>を倒しましょう！\n偽の記憶を打ち破って目覚めさせるのよ！",
+      "en": "Defeat <COLOR=0xE60014FF> Decade </COLOR>! Break through the\nfalse memories and wake up!"
+    },
+    {
+      "id": 35,
+      "ja": "03　作戦終盤（汎用）",
+      "en": "03 Final stage of the operation\n(general purpose)"
+    },
+    {
+      "id": 36,
+      "ja": "そんな…、間に合わなかったなんて…。",
+      "en": "It's like... I didn't make it in\ntime..."
+    },
+    {
+      "id": 37,
+      "ja": "27　自分死亡（汎用）",
+      "en": "27 Self-death (general purpose)"
+    },
+    {
+      "id": 38,
+      "ja": "お前もこの俺が破壊してやる…！！",
+      "en": "I will destroy you too...! !"
+    },
+    {
+      "id": 39,
+      "ja": "破壊…？\n何か痛そうだから遠慮しとくよ。",
+      "en": "Destruction...? It looks like it's\ngoing to hurt, so I'll refrain from\ndoing it."
+    },
+    {
+      "id": 40,
+      "ja": "俺は壊されないよ…。\n守らなきゃならないモノが、俺にもあるんだ！",
+      "en": "I won't be destroyed... I have\nsomething that I must protect too!"
+    },
+    {
+      "id": 41,
+      "ja": "破壊？なんかぶっそうなヤツだな…。\nまあいい…、お前にも目覚めてもらうぜ！",
+      "en": "Destruction? He looks like he's\nwearing something... Well, that's\nokay...I'll have you wake up too!"
+    },
+    {
+      "id": 42,
+      "ja": "そんなに何かを壊したいなら、\n一人で積み木崩しでもやってろ。",
+      "en": "If you want to destroy something\nthat much, Try breaking down the\nblocks by yourself."
+    },
+    {
+      "id": 43,
+      "ja": "戦うべき相手を間違えるな。\n俺が思い出させてやる！",
+      "en": "Don't choose the wrong person to\nfight. I'll remind you!"
+    },
+    {
+      "id": 44,
+      "ja": "俺はそう簡単に壊せやしないぜ。\nなんせ鍛えてますから…！",
+      "en": "I can't break it that easily.\nI'm training after all...!"
+    },
+    {
+      "id": 45,
+      "ja": "破壊すべきは、この偽りの世界。お前も一流の\n『破壊者』なら壊すべきものを見誤るな。",
+      "en": "This false world must be destroyed.\nyou are also top notch If you're a\n``destroyer,'' don't misjudge what\nneeds to be destroyed."
+    },
+    {
+      "id": 46,
+      "ja": "この俺を破壊するだと？\n面白え、やれるモンならやってみろ！",
+      "en": "Are you going to destroy me? It's\ninteresting, if you can do it, give\nit a try!"
+    },
+    {
+      "id": 47,
+      "ja": "<COLOR=0xE60014FF>ディケイド</COLOR>…、君のためにも\n僕は破壊される訳にはいかない。",
+      "en": "<COLOR=0xE60014FF> Decade </COLOR>...For you too\nI can't afford to be destroyed."
+    },
+    {
+      "id": 48,
+      "ja": "だから僕が、君の目を覚まさせてあげるよ…！",
+      "en": "So I'll wake you up...!"
+    },
+    {
+      "id": 49,
+      "ja": "早く自分の世界に帰るんだね。",
+      "en": "I'll be returning to my world soon."
+    },
+    {
+      "id": 50,
+      "ja": "無理言うなよ、<COLOR=0x78A0FAFF>フィリップ</COLOR>。\nそれで帰れるなら、誰も苦労しねえって。",
+      "en": "Don't force yourself, <COLOR=0x78A0FAFF> Philip </COLOR>. If\nwe can go home then no one will have\nto suffer."
+    },
+    {
+      "id": 51,
+      "ja": "まず目覚めさせて…、\n俺達の事も思い出してもらわなきゃな！",
+      "en": "Wake me up first...\nWe need you to remember us too!"
+    },
+    {
+      "id": 52,
+      "ja": "いこう、<COLOR=0x78A0FAFF>翔太郎</COLOR>！",
+      "en": "Let’s go, <COLOR=0x78A0FAFF> Shotaro </COLOR>!"
+    },
+    {
+      "id": 53,
+      "ja": "ああ。\n<COLOR=0xE60014FF>ディケイド</COLOR>、あんたを救ってみせるぜ！",
+      "en": "Oh.\n<COLOR=0xE60014FF> Decade </COLOR>, I'll save you!"
+    },
+    {
+      "id": 54,
+      "ja": "お前“も”…だと？\n他に何を破壊した？",
+      "en": "Are you “too”?\nWhat else did you destroy?"
+    },
+    {
+      "id": 55,
+      "ja": "器物損壊罪の罪で逮捕してやる。さあ、署まで\nおとなしく同行してもらおうか！！",
+      "en": "I'll arrest you for criminal damage\nto property. Now, go to the station.\nWould you please accompany me\nquietly? !"
+    },
+    {
+      "id": 56,
+      "ja": "破壊って、なんだか物騒だな…。壊されたくは\nないからね、俺も全力で抵抗させてもらうよ…！",
+      "en": "Destruction is kind of disturbing...\nI don't want to be destroyed Since\nthere is no such thing, I will\nresist with all my might...!"
+    },
+    {
+      "id": 57,
+      "ja": "ガキってのは、何でもすぐ壊したがる。",
+      "en": "Kids want to destroy everything\nright away."
+    },
+    {
+      "id": 58,
+      "ja": "壊すより生み出す方が、ずっと難しくて尊いって\nことを、責任ある大人が教えてやらねえとな…！",
+      "en": "It is much more difficult and\nprecious to create something than to\ndestroy it. A responsible adult\nneeds to tell me this...!"
+    },
+    {
+      "id": 59,
+      "ja": "じゃあ俺が、破壊できない『ダチの絆』ってヤツを\nあんたとの間に築いてみせるぜ、<COLOR=0xE60014FF>ディケイド先輩</COLOR>！！",
+      "en": "Then I'll create something called\nthe \"bonds of friend\" that can't be\ndestroyed. I'll build a relationship\nwith you, <COLOR=0xE60014FF> Decade senior </COLOR>! !"
+    },
+    {
+      "id": 60,
+      "ja": "<COLOR=0x78A0FAFF>仮面ライダーフォーゼ</COLOR>！\nタイマン張らせてもらうぜ！！",
+      "en": "<COLOR=0x78A0FAFF> Kamen Rider Fourze </COLOR>!\nLet me put a tieman on you! !"
+    },
+    {
+      "id": 61,
+      "ja": "この俺を破壊する？\n…そいつは無理だな。",
+      "en": "Will you destroy me?\n...That's impossible."
+    },
+    {
+      "id": 62,
+      "ja": "<COLOR=0x78A0FAFF>仮面ライダーメテオ</COLOR>…、お前の運命は、俺が決める！",
+      "en": "<COLOR=0x78A0FAFF> Kamen Rider Meteor </COLOR>...I decide your\nfate!"
+    },
+    {
+      "id": 63,
+      "ja": "あいにく、破壊される訳にはいかないな！",
+      "en": "Unfortunately, it can't be\ndestroyed!"
+    },
+    {
+      "id": 64,
+      "ja": "そう簡単に壊されてたまるかっての。",
+      "en": "It's so easy to get destroyed."
+    },
+    {
+      "id": 65,
+      "ja": "<COLOR=0xE60014FF>ディケイド</COLOR>を倒しましょう！\n偽の記憶を打ち破って目覚めさせるのよ！",
+      "en": "Defeat <COLOR=0xE60014FF> Decade </COLOR>! Break through the\nfalse memories and wake up!"
+    }
+  ]
+}

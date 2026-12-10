@@ -1,0 +1,66 @@
+{
+  "version": 538051347,
+  "unknown": 0,
+  "entries": [
+    {
+      "id": 0,
+      "ja": "マップを確認して先へ進め！",
+      "en": "Check the map and proceed!"
+    },
+    {
+      "id": 1,
+      "ja": "敵をすべて倒して先へ進め！",
+      "en": "Defeat all enemies and advance!"
+    },
+    {
+      "id": 2,
+      "ja": "マップを確認して先へ進め！",
+      "en": "Check the map and proceed!"
+    },
+    {
+      "id": 3,
+      "ja": "敵をすべて倒して先へ進め！",
+      "en": "Defeat all enemies and advance!"
+    },
+    {
+      "id": 4,
+      "ja": "マップを確認して先へ進め！",
+      "en": "Check the map and proceed!"
+    },
+    {
+      "id": 5,
+      "ja": "敵をすべて倒して先へ進め！",
+      "en": "Defeat all enemies and advance!"
+    },
+    {
+      "id": 6,
+      "ja": "マップを確認して先へ進め！",
+      "en": "Check the map and proceed!"
+    },
+    {
+      "id": 7,
+      "ja": "敵をすべて倒して先へ進め！",
+      "en": "Defeat all enemies and advance!"
+    },
+    {
+      "id": 8,
+      "ja": "マップを確認して先へ進め！",
+      "en": "Check the map and proceed!"
+    },
+    {
+      "id": 9,
+      "ja": "<COLOR=0xE60014FF>バットファンガイア</COLOR>を倒せ！",
+      "en": "<COLOR=0xE60014FF> Batfan Gaia Defeat </COLOR>!"
+    },
+    {
+      "id": 10,
+      "ja": "<COLOR=0x6EDC00FF>アクセスポイント</COLOR>へ急げ！",
+      "en": "Hurry to <COLOR=0x6EDC00FF> access point </COLOR>!"
+    },
+    {
+      "id": 11,
+      "ja": "<COLOR=0xE60014FF>バットファンガイア</COLOR>を倒したことで、<COLOR=0x6EDC00FF>アクセスポイント</COLOR>が開いた。\nしかし、<COLOR=0x6EDC00FF>アクセスポイント</COLOR>はすぐに閉じてしまうようだ。\n\n閉じきってしまう前に、<COLOR=0x6EDC00FF>アクセスポイント</COLOR>へ急げ！",
+      "en": "<COLOR=0xE60014FF> Batfan Gaia By defeating </COLOR>, <COLOR=0x6EDC00FF> access\npoint </COLOR> opened. However, it seems\nthat the <COLOR=0x6EDC00FF> access point </COLOR> will close\nsoon.\n\nHurry to <COLOR=0x6EDC00FF> access point </COLOR> before it\ncloses!"
+    }
+  ]
+}

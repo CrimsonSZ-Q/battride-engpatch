@@ -1,0 +1,61 @@
+{
+  "version": 538051347,
+  "unknown": 0,
+  "entries": [
+    {
+      "id": 0,
+      "ja": "マップを確認して先へ進め！",
+      "en": "Check the map and proceed!"
+    },
+    {
+      "id": 1,
+      "ja": "敵をすべて倒して先へ進め！",
+      "en": "Defeat all enemies and advance!"
+    },
+    {
+      "id": 2,
+      "ja": "マップを確認して先へ進め！",
+      "en": "Check the map and proceed!"
+    },
+    {
+      "id": 3,
+      "ja": "敵をすべて倒して先へ進め！",
+      "en": "Defeat all enemies and advance!"
+    },
+    {
+      "id": 4,
+      "ja": "<COLOR=0xE60014FF>カッシスワーム</COLOR>を倒せ！",
+      "en": "<COLOR=0xE60014FF> Cassis Swarm Defeat </COLOR>!"
+    },
+    {
+      "id": 5,
+      "ja": "マップを確認して先へ進め！",
+      "en": "Check the map and proceed!"
+    },
+    {
+      "id": 6,
+      "ja": "<COLOR=0xE60014FF>水のエル</COLOR>を倒せ！",
+      "en": "Defeat <COLOR=0xE60014FF> Water El </COLOR>!"
+    },
+    {
+      "id": 7,
+      "ja": "マップを確認して先へ進め！",
+      "en": "Check the map and proceed!"
+    },
+    {
+      "id": 8,
+      "ja": "<COLOR=0xE60014FF>ン・ダグバ・ゼバ</COLOR>を倒せ！",
+      "en": "Defeat <COLOR=0xE60014FF>'n Dagba Zeba </COLOR>!"
+    },
+    {
+      "id": 9,
+      "ja": "<COLOR=0x6EDC00FF>アクセスポイント</COLOR>が出現！\n\nマップで位置を確認し、時間内に辿り着け！",
+      "en": "<COLOR=0x6EDC00FF> access point </COLOR> has appeared!\n\nCheck the location on the map and\nget there within the time!"
+    },
+    {
+      "id": 10,
+      "ja": "<COLOR=0x6EDC00FF>アクセスポイント</COLOR>へ急げ！",
+      "en": "Hurry to <COLOR=0x6EDC00FF> access point </COLOR>!"
+    }
+  ]
+}

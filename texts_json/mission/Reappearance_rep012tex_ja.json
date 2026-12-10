@@ -1,0 +1,191 @@
+{
+  "version": 538051347,
+  "unknown": 0,
+  "entries": [
+    {
+      "id": 0,
+      "ja": "<COLOR=0xE60014FF>屑ヤミー</COLOR>が人々のところへむかっているわ。\n<COLOR=0x78A0FAFF>バリケード</COLOR>を守りながら敵を倒しましょう！",
+      "en": "<COLOR=0xE60014FF> Scum Yummy </COLOR> is heading to the\npeople. Defeat the enemy while\nprotecting <COLOR=0x78A0FAFF> Barricade </COLOR>!"
+    },
+    {
+      "id": 1,
+      "ja": "よかった…。敵が撤退していくわ。",
+      "en": "Good... The enemy will retreat."
+    },
+    {
+      "id": 2,
+      "ja": "！？<COLOR=0x78A0FAFF>バース</COLOR>がピンチよ！\nマップを見ながら救援へ向かいましょう。",
+      "en": "! ? <COLOR=0x78A0FAFF> berth </COLOR> is in a pinch! Let's go\nto the rescue while looking at the\nmap."
+    },
+    {
+      "id": 3,
+      "ja": "よかった！間に合った！",
+      "en": "Good! I made it on time!"
+    },
+    {
+      "id": 4,
+      "ja": "<COLOR=0x78A0FAFF>火野</COLOR>！いいところにきたな。\n手伝ってくれ。",
+      "en": "<COLOR=0x78A0FAFF>Hino</COLOR>! You've come to the right\nplace. Please help me."
+    },
+    {
+      "id": 5,
+      "ja": "周囲の<COLOR=0xE60014FF>屑ヤミー</COLOR>を殲滅しましょう。",
+      "en": "Let's destroy the surrounding <COLOR=0xE60014FF> trash\nYummy </COLOR>."
+    },
+    {
+      "id": 6,
+      "ja": "01　救援成功（汎用）",
+      "en": "01 Successful rescue (general\npurpose)"
+    },
+    {
+      "id": 7,
+      "ja": "悪いけど、手伝ってくんない？",
+      "en": "I'm sorry, but can you help me?"
+    },
+    {
+      "id": 8,
+      "ja": "周囲の<COLOR=0xE60014FF>屑ヤミー</COLOR>を殲滅しましょう。",
+      "en": "Let's destroy the surrounding <COLOR=0xE60014FF> trash\nYummy </COLOR>."
+    },
+    {
+      "id": 9,
+      "ja": "これで付近の<COLOR=0xE60014FF>屑ヤミー</COLOR>はだいたい殲滅したわね。",
+      "en": "With this, most of the nearby <COLOR=0xE60014FF> and\nyummy </COLOR> have been annihilated."
+    },
+    {
+      "id": 10,
+      "ja": "<COLOR=0x78A0FAFF>後藤ちゃん</COLOR>から通信？別の<COLOR=0x78A0FAFF>バリケード</COLOR>がピンチ！？\nここは俺がなんとかする。お前はもう一つを頼む。",
+      "en": "Communication from <COLOR=0x78A0FAFF> Goto-chan </COLOR>?\nAnother <COLOR=0x78A0FAFF> barricade </COLOR> is in a pinch! ?\nI'll do something about this. You\nask for another one."
+    },
+    {
+      "id": 11,
+      "ja": "これで付近の<COLOR=0xE60014FF>屑ヤミー</COLOR>はだいたい殲滅したわね。",
+      "en": "With this, most of the nearby <COLOR=0xE60014FF> and\nyummy </COLOR> have been annihilated."
+    },
+    {
+      "id": 12,
+      "ja": "仲間からの通信で別の<COLOR=0x78A0FAFF>バリケード</COLOR>がピンチらしい。\nここは俺がなんとかする。お前はもう一つを頼む。",
+      "en": "It seems that another <COLOR=0x78A0FAFF> barricade </COLOR> is\nin trouble due to a communication\nfrom a friend. I'll do something\nabout this. You ask for another one."
+    },
+    {
+      "id": 13,
+      "ja": "これで付近の<COLOR=0xE60014FF>屑ヤミー</COLOR>はだいたい殲滅したわね。",
+      "en": "With this, most of the nearby <COLOR=0xE60014FF> and\nyummy </COLOR> have been annihilated."
+    },
+    {
+      "id": 14,
+      "ja": "別の<COLOR=0x78A0FAFF>バリケード</COLOR>に敵が集結しているわ！\nバリケードを守りましょう。",
+      "en": "Enemies are gathering at another <COLOR=0x78A0FAFF>\nbarricade </COLOR>! Let's defend the\nbarricade."
+    },
+    {
+      "id": 15,
+      "ja": "<COLOR=0x78A0FAFF>バリケード</COLOR>を守りながら、敵を殲滅し、\n次の場所へ向かいましょう。",
+      "en": "<COLOR=0x78A0FAFF> barricade While protecting </COLOR>,\ndestroy the enemy, Let's head to the\nnext location."
+    },
+    {
+      "id": 16,
+      "ja": "ここは大丈夫そうね。\n次の<COLOR=0x78A0FAFF>バリケード</COLOR>へ向かいましょう。",
+      "en": "It looks okay here.\nLet's head to the next <COLOR=0x78A0FAFF> barricade </COLOR>."
+    },
+    {
+      "id": 17,
+      "ja": "<COLOR=0x78A0FAFF>バリケード</COLOR>を守りながら、敵を殲滅し、\n次の場所へ急ぎましょう。",
+      "en": "<COLOR=0x78A0FAFF> barricade While protecting </COLOR>,\ndestroy the enemy, Hurry to the next\nlocation."
+    },
+    {
+      "id": 18,
+      "ja": "ここは大丈夫そうね。\n次の<COLOR=0x78A0FAFF>バリケード</COLOR>へ急ぎましょう。",
+      "en": "It looks okay here.\nHurry to the next <COLOR=0x78A0FAFF> barricade </COLOR>."
+    },
+    {
+      "id": 19,
+      "ja": "<COLOR=0x78A0FAFF>バリケード</COLOR>がだいぶ損傷しているわ。\n破壊されないよう守りながら戦いましょう！",
+      "en": "<COLOR=0x78A0FAFF> barricade </COLOR> is quite damaged. Let's\nfight while protecting it from being\ndestroyed!"
+    },
+    {
+      "id": 20,
+      "ja": "<COLOR=0xE60014FF>ドクター</COLOR>が北にあらわれたぜ。\nここは俺にまかせて、お前は<COLOR=0xE60014FF>ドクター</COLOR>を頼む。",
+      "en": "<COLOR=0xE60014FF> Doctor </COLOR> has appeared in the north.\nLeave this to me and ask <COLOR=0xE60014FF> doctor </COLOR>."
+    },
+    {
+      "id": 21,
+      "ja": "ここは<COLOR=0x78A0FAFF>バース</COLOR>に任せて、北へ向かいましょう。",
+      "en": "Let's leave this to <COLOR=0x78A0FAFF> berth </COLOR> and head\nnorth."
+    },
+    {
+      "id": 22,
+      "ja": "そんな…、こんな時に、\n北に<COLOR=0xE60014FF>恐竜グリード</COLOR>が出現したわ…。",
+      "en": "At times like this... <COLOR=0xE60014FF> Dinosaur\nGreed </COLOR> has appeared in the north..."
+    },
+    {
+      "id": 23,
+      "ja": "不滅の男、<COLOR=0x78A0FAFF>伊達</COLOR>復活！\nここは俺にまかせて、お前は<COLOR=0xE60014FF>ドクター</COLOR>を頼む。",
+      "en": "Immortal man, <COLOR=0x78A0FAFF> Date </COLOR> is back!\nLeave this to me and ask <COLOR=0xE60014FF> doctor </COLOR>."
+    },
+    {
+      "id": 24,
+      "ja": "ここは<COLOR=0x78A0FAFF>バース</COLOR>に任せて、北へ向かいましょう。",
+      "en": "Let's leave this to <COLOR=0x78A0FAFF> berth </COLOR> and head\nnorth."
+    },
+    {
+      "id": 25,
+      "ja": "今度こそ最後にしましょう、君のメダルをもらいます。",
+      "en": "This time for the last time, I will\nget your medal."
+    },
+    {
+      "id": 26,
+      "ja": "よき終末を。",
+      "en": "Have a good ending."
+    },
+    {
+      "id": 27,
+      "ja": "<COLOR=0xE60014FF>恐竜グリード</COLOR>を倒しましょう。",
+      "en": "<COLOR=0xE60014FF> Dinosaur Greed Defeat </COLOR>."
+    },
+    {
+      "id": 28,
+      "ja": "03　作戦終盤（汎用）",
+      "en": "03 Final stage of the operation\n(general purpose)"
+    },
+    {
+      "id": 29,
+      "ja": "よき終末を。",
+      "en": "Have a good ending."
+    },
+    {
+      "id": 30,
+      "ja": "<COLOR=0xE60014FF>恐竜グリード</COLOR>を倒しましょう。",
+      "en": "<COLOR=0xE60014FF> Dinosaur Greed Defeat </COLOR>."
+    },
+    {
+      "id": 31,
+      "ja": "そんな…。<COLOR=0x78A0FAFF>バリケード</COLOR>が…。",
+      "en": "That's it... <COLOR=0x78A0FAFF> barricade </COLOR>..."
+    },
+    {
+      "id": 32,
+      "ja": "力が…、欲しい。",
+      "en": "I want power..."
+    },
+    {
+      "id": 33,
+      "ja": "そんな…。<COLOR=0x78A0FAFF>バリケード</COLOR>が…。",
+      "en": "That's it... <COLOR=0x78A0FAFF> barricade </COLOR>..."
+    },
+    {
+      "id": 34,
+      "ja": "27　自分死亡（汎用）",
+      "en": "27 Self-death (general purpose)"
+    },
+    {
+      "id": 35,
+      "ja": "病院行きは、願い下げ。",
+      "en": "I wish I could go to the hospital."
+    },
+    {
+      "id": 36,
+      "ja": "<COLOR=0x78A0FAFF>バース</COLOR>は戻ったみたいね。",
+      "en": "<COLOR=0x78A0FAFF> Birth It looks like </COLOR> has returned."
+    }
+  ]
+}

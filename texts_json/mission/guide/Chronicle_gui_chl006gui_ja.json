@@ -1,0 +1,66 @@
+{
+  "version": 538051347,
+  "unknown": 0,
+  "entries": [
+    {
+      "id": 0,
+      "ja": "この場所には大切な<COLOR=0x78A0FAFF>メモリータンク（防衛）</COLOR>が３つ存在している。\n\nそれぞれの場所で、群がる敵を一掃し、\nすべての<COLOR=0x78A0FAFF>メモリータンク（防衛）</COLOR>を守りきれ！",
+      "en": "There are three important <COLOR=0x78A0FAFF> memory\ntanks (defense) </COLOR> in this location.\n\nAt each location, wipe out the\nswarming enemies, Protect all <COLOR=0x78A0FAFF>\nmemory tanks (defense) </COLOR>!"
+    },
+    {
+      "id": 1,
+      "ja": "<COLOR=0x78A0FAFF>メモリータンク（防衛）</COLOR>を守りながら戦え！",
+      "en": "<COLOR=0x78A0FAFF> Memory Tank (Defense) Fight while\nprotecting </COLOR>!"
+    },
+    {
+      "id": 2,
+      "ja": "<COLOR=0x78A0FAFF>メモリータンク（防衛）</COLOR>を守りながら、<COLOR=0xE60014FF>フェニックス</COLOR>を倒せ！",
+      "en": "Defeat <COLOR=0xE60014FF> Phoenix </COLOR> while protecting <COLOR=0x78A0FAFF>\nMemory Tank (Defense) </COLOR>!"
+    },
+    {
+      "id": 3,
+      "ja": "次の<COLOR=0x78A0FAFF>メモリータンク（防衛）</COLOR>のもとへ急げ！",
+      "en": "Hurry to the next <COLOR=0x78A0FAFF> memory tank\n(defense) </COLOR>!"
+    },
+    {
+      "id": 4,
+      "ja": "<COLOR=0x78A0FAFF>メモリータンク（防衛）</COLOR>を守りながら戦え！",
+      "en": "<COLOR=0x78A0FAFF> Memory Tank (Defense) Fight while\nprotecting </COLOR>!"
+    },
+    {
+      "id": 5,
+      "ja": "<COLOR=0x78A0FAFF>メモリータンク（防衛）</COLOR>を守りながら、<COLOR=0xE60014FF>アルビノジョーカー</COLOR>を倒せ！",
+      "en": "Defeat <COLOR=0xE60014FF> Albino Joker </COLOR> while\nprotecting <COLOR=0x78A0FAFF> Memory Tank (Defense) </COLOR>!"
+    },
+    {
+      "id": 6,
+      "ja": "次の<COLOR=0x78A0FAFF>メモリータンク（防衛）</COLOR>のもとへ急げ！",
+      "en": "Hurry to the next <COLOR=0x78A0FAFF> memory tank\n(defense) </COLOR>!"
+    },
+    {
+      "id": 7,
+      "ja": "<COLOR=0x78A0FAFF>メモリータンク（防衛）</COLOR>を守りながら戦え！",
+      "en": "<COLOR=0x78A0FAFF> Memory Tank (Defense) Fight while\nprotecting </COLOR>!"
+    },
+    {
+      "id": 8,
+      "ja": "<COLOR=0x78A0FAFF>メモリータンク（防衛）</COLOR>を守りながら、<COLOR=0xE60014FF>水のエル</COLOR>を倒せ！",
+      "en": "Defeat <COLOR=0xE60014FF> Water El </COLOR> while protecting <COLOR=0x78A0FAFF>\nMemory Tank (Defense) </COLOR>!"
+    },
+    {
+      "id": 9,
+      "ja": "次の<COLOR=0x78A0FAFF>メモリータンク（防衛）</COLOR>のもとへ急げ！",
+      "en": "Hurry to the next <COLOR=0x78A0FAFF> memory tank\n(defense) </COLOR>!"
+    },
+    {
+      "id": 10,
+      "ja": "<COLOR=0x78A0FAFF>メモリータンク（防衛）</COLOR>を守ったことで、\n他の仮面ライダーたちが具現化された。\n\n彼らと力を合わせて、敵を打ち破れ！",
+      "en": "<COLOR=0x78A0FAFF> Memory Tank (Defense) By protecting\n</COLOR>, Other Kamen Riders have been\nmaterialized.\n\nJoin forces with them and defeat the\nenemy!"
+    },
+    {
+      "id": 11,
+      "ja": "<COLOR=0x78A0FAFF>メモリータンク（防衛）</COLOR>を守りながら、<COLOR=0xE60014FF>サジタリウス</COLOR>を倒せ！",
+      "en": "Defeat <COLOR=0xE60014FF> Sagittarius </COLOR> while\nprotecting <COLOR=0x78A0FAFF> Memory Tank (Defense) </COLOR>!"
+    }
+  ]
+}

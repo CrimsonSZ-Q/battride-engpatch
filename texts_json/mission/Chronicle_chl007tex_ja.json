@@ -1,0 +1,411 @@
+{
+  "version": 538051347,
+  "unknown": 0,
+  "entries": [
+    {
+      "id": 0,
+      "ja": "この場所は、あなたと…、<COLOR=0x78A0FAFF>Ｗ</COLOR>が担当よ。",
+      "en": "You and <COLOR=0x78A0FAFF>W</COLOR> are in charge of this\nplace."
+    },
+    {
+      "id": 1,
+      "ja": "いきなりなのだけれど、<COLOR=0x78A0FAFF>Ｗ</COLOR>は\n敵の増援を食い止めておいて欲しいわ。",
+      "en": "It's sudden, but <COLOR=0x78A0FAFF>W</COLOR> I want you to\nhold off enemy reinforcements."
+    },
+    {
+      "id": 2,
+      "ja": "その間に、私達が敵の司令塔を探し出し倒す。\nこの作戦でどうかしら？",
+      "en": "During that time, we will find and\ndefeat the enemy control tower. How\nabout this strategy?"
+    },
+    {
+      "id": 3,
+      "ja": "04　作戦開始（汎用）",
+      "en": "04 Operation start (general purpose)"
+    },
+    {
+      "id": 4,
+      "ja": "街の北の方角に強い反応があるわ。\nとりあえずそこへ向かいましょう！",
+      "en": "There is a strong reaction in the\nnorthern part of the city. Let's\nhead there for now!"
+    },
+    {
+      "id": 5,
+      "ja": "上空からも敵の攻撃がくるわよ！\n気をつけながら進んで！",
+      "en": "Enemy attacks will come from above!\nProceed with caution!"
+    },
+    {
+      "id": 6,
+      "ja": "17　事態悪化（汎用）",
+      "en": "17　Situation worsening (general\npurpose)"
+    },
+    {
+      "id": 7,
+      "ja": "敵に囲まれたわね…。\n全て倒して先に進みましょう。",
+      "en": "I'm surrounded by enemies...\nDefeat them all and move on."
+    },
+    {
+      "id": 8,
+      "ja": "05　敵軍増援（汎用）",
+      "en": "05 Enemy reinforcements (general\npurpose)"
+    },
+    {
+      "id": 9,
+      "ja": "00　戦況変化（汎用）",
+      "en": "00 Battle situation change (general\npurpose)"
+    },
+    {
+      "id": 10,
+      "ja": "敵が街の各所に地雷を設置したわ。\n触れると爆発するわよ、気をつけて！",
+      "en": "The enemy has planted mines in\nvarious parts of the city. It will\nexplode if you touch it, so be\ncareful!"
+    },
+    {
+      "id": 11,
+      "ja": "08　催事発生（汎用）",
+      "en": "08 Event occurrence (general\npurpose)"
+    },
+    {
+      "id": 12,
+      "ja": "おかしな敵が出てきたわね。\n倒せばいいことでもあるかしら？",
+      "en": "A strange enemy has appeared. Is\nthere something good about defeating\nme?"
+    },
+    {
+      "id": 13,
+      "ja": "どうです…。私のもとで働いてみませんか？",
+      "en": "What do you think... Would you like\nto work for me?"
+    },
+    {
+      "id": 14,
+      "ja": "耳を貸す必要もなさそうね。\nさあ、<COLOR=0xE60014FF>恐竜グリード</COLOR>を倒しましょう。",
+      "en": "I don't think you need to listen.\nNow, let's defeat <COLOR=0xE60014FF> Dinosaur Greed </COLOR>."
+    },
+    {
+      "id": 15,
+      "ja": "24　対決汎用（汎用）",
+      "en": "24 Confrontation general purpose\n(general purpose)"
+    },
+    {
+      "id": 16,
+      "ja": "どうやら逃げられたようね…。\nきっとまだこの街にいるわ。探しましょう！",
+      "en": "It looks like he managed to\nescape... I'm sure he's still in\ntown. Let's find it!"
+    },
+    {
+      "id": 17,
+      "ja": "またどこかへ行ってしまったわ…。\n敵を全て倒して追いかけましょう。",
+      "en": "I went somewhere else... Defeat all\nthe enemies and chase them."
+    },
+    {
+      "id": 18,
+      "ja": "05　敵軍増援（汎用）",
+      "en": "05 Enemy reinforcements (general\npurpose)"
+    },
+    {
+      "id": 19,
+      "ja": "敵を全て倒したわ！その調子よ！\nさあ、<COLOR=0xE60014FF>恐竜グリード</COLOR>を探しましょう！",
+      "en": "I defeated all the enemies! That's\nhow it is! Now, let's look for <COLOR=0xE60014FF>\nDinosaur Greed </COLOR>!"
+    },
+    {
+      "id": 20,
+      "ja": "03　作戦終盤（汎用）",
+      "en": "03 Final stage of the operation\n(general purpose)"
+    },
+    {
+      "id": 21,
+      "ja": "いたわ！<COLOR=0xE60014FF>恐竜グリード</COLOR>よ！",
+      "en": "There it was! <COLOR=0xE60014FF> Dinosaur Greed </COLOR>!"
+    },
+    {
+      "id": 22,
+      "ja": "あなたも終末の美しさがわからないのですか。",
+      "en": "Do you also not understand the\nbeauty of the end?"
+    },
+    {
+      "id": 23,
+      "ja": "今度こそ、<COLOR=0xE60014FF>恐竜グリード</COLOR>を倒しましょう！",
+      "en": "This time, let's defeat <COLOR=0xE60014FF> Dinosaur\nGreed </COLOR>!"
+    },
+    {
+      "id": 24,
+      "ja": "24　対決汎用（汎用）",
+      "en": "24 Confrontation general purpose\n(general purpose)"
+    },
+    {
+      "id": 25,
+      "ja": "08　催事発生（汎用）",
+      "en": "08 Event occurrence (general\npurpose)"
+    },
+    {
+      "id": 26,
+      "ja": "<COLOR=0xE60014FF>エターナル</COLOR>！？\n奪われたライダーがとうとう現れたわね…。",
+      "en": "<COLOR=0xE60014FF> Eternal </COLOR>! ? The stolen rider has\nfinally appeared..."
+    },
+    {
+      "id": 27,
+      "ja": "<COLOR=0x78A0FAFF>Ｗ</COLOR>が既に戦っているわ。\n私たちも急ぎましょう！",
+      "en": "<COLOR=0x78A0FAFF>W</COLOR> is already fighting.\nLet's hurry too!"
+    },
+    {
+      "id": 28,
+      "ja": "<COLOR=0x78A0FAFF>Ｗ</COLOR>と共に<COLOR=0xE60014FF>エターナル</COLOR>を倒しましょう！",
+      "en": "Let's defeat <COLOR=0xE60014FF> Eternal </COLOR> with <COLOR=0x78A0FAFF>W</COLOR>!"
+    },
+    {
+      "id": 29,
+      "ja": "24　対決汎用（汎用）",
+      "en": "24 Confrontation general purpose\n(general purpose)"
+    },
+    {
+      "id": 30,
+      "ja": "<COLOR=0xE60014FF>エターナル</COLOR>を倒しましょう！",
+      "en": "Defeat <COLOR=0xE60014FF> Eternal </COLOR>!"
+    },
+    {
+      "id": 31,
+      "ja": "24　対決汎用（汎用）",
+      "en": "24 Confrontation general purpose\n(general purpose)"
+    },
+    {
+      "id": 32,
+      "ja": "さすがに、やべぇな…。",
+      "en": "As expected, it's crazy..."
+    },
+    {
+      "id": 33,
+      "ja": "<COLOR=0x78A0FAFF>Ｗ</COLOR>は戻ったみたいね。",
+      "en": "Looks like <COLOR=0x78A0FAFF>W</COLOR> is back."
+    },
+    {
+      "id": 34,
+      "ja": "<COLOR=0xE60014FF>大道克己</COLOR>……！？\nいや、その喋り方……、てめえ何者だ！",
+      "en": "<COLOR=0xE60014FF> Katsumi Daido </COLOR>...! ? No, the way\nyou speak... Who the hell are you!"
+    },
+    {
+      "id": 35,
+      "ja": "ああ。ちょっと彼の体を借りているだけだ。\n私の名は『<COLOR=0xE60014FF>カラス</COLOR>』。",
+      "en": "Oh. I'm just borrowing his body for\na bit. My name is \"<COLOR=0xE60014FF> Crow </COLOR>\"."
+    },
+    {
+      "id": 36,
+      "ja": "君達の記憶を奪い、\nここに閉じ込めた『<COLOR=0x6EDC00FF>Ｃ．Ｏ．Ｍ．</COLOR>』。",
+      "en": "steal your memories,\n``<COLOR=0x6EDC00FF>C.'' trapped here. O. M. </COLOR>”."
+    },
+    {
+      "id": 37,
+      "ja": "『<COLOR=0x6EDC00FF>ＣＡＧＥ　ＯＦ　ＭＥＭＯＲＹ</COLOR>』の創始者にして…\nこの空間、『<COLOR=0x6EDC00FF>鳥籠</COLOR>』の支配者だ！",
+      "en": "The founder of \"<COLOR=0x6EDC00FF>CAGE OF MEMORY</COLOR>\"...\nThis space is the ruler of “<COLOR=0x6EDC00FF>\nBirdcage </COLOR>”!"
+    },
+    {
+      "id": 38,
+      "ja": "『<COLOR=0x6EDC00FF>ＣＡＧＥ　ＯＦ　ＭＥＭＯＲＹ</COLOR>』\n記憶の檻ってわけか…。",
+      "en": "\"<COLOR=0x6EDC00FF>CAGE OF MEMORY</COLOR>\"\nIt's like a cage of memories..."
+    },
+    {
+      "id": 39,
+      "ja": "檻から勝手に逃げ出されちゃ困るな。\n<COLOR=0xE60014FF>財団Ｘ</COLOR>にプレゼンできないじゃないか。",
+      "en": "I wouldn't be in trouble if someone\nescaped from the cage without\npermission. I can't give a\npresentation to the <COLOR=0xE60014FF> Foundation X</COLOR>."
+    },
+    {
+      "id": 40,
+      "ja": "君達を捕まえるのには苦労したんだよ。",
+      "en": "I had a hard time catching you guys."
+    },
+    {
+      "id": 41,
+      "ja": "君達の存在は、まことしやかに\n人々の間で、囁かれ続けていた。",
+      "en": "Your existence is truly It continued\nto be whispered among people."
+    },
+    {
+      "id": 42,
+      "ja": "『<COLOR=0x6EDC00FF>Ｆｒｉｅｎｄ　ｏｆ　ａ　Ｆｒｉｅｎｄ</COLOR>』\nいわゆる『<COLOR=0x6EDC00FF>友達の友達</COLOR>』から聞いた話としてね。",
+      "en": "『<COLOR=0x6EDC00FF>Friend of a Friend</COLOR>』 This is what\nI heard from the so-called \"</COLOR> friend\nof a friend of <COLOR=0x6EDC00FF>\"."
+    },
+    {
+      "id": 43,
+      "ja": "だから私は、このシステムを使い、\n人々の記憶の糸を辿っていったんだ。",
+      "en": "So I use this system, I followed the\nthreads of people's memories."
+    },
+    {
+      "id": 44,
+      "ja": "友達から、友達の友達、\nそのまた友達へとね…。",
+      "en": "From friends, friends of friends,\nTo my friends again..."
+    },
+    {
+      "id": 45,
+      "ja": "そして、ようやく君達にたどり着いたんだ。\nわかるかい？この苦労が…！",
+      "en": "And finally, I've reached you.\nDo you understand? This hardship...!"
+    },
+    {
+      "id": 46,
+      "ja": "だから、君達には籠の中の『<COLOR=0x6EDC00FF>鳥</COLOR>』でいて\nもらわなきゃ困るんだよ。",
+      "en": "That's why I'm the \"<COLOR=0x6EDC00FF> bird </COLOR>\" in the\ncage to you guys. I'll be in trouble\nif I don't get it."
+    },
+    {
+      "id": 47,
+      "ja": "『<COLOR=0x6EDC00FF>餌</COLOR>』なら、ちゃんとあげよう。たっぷりね。",
+      "en": "If you use ``<COLOR=0x6EDC00FF> Bait </COLOR>,'' let's feed it\nproperly. Plenty."
+    },
+    {
+      "id": 48,
+      "ja": "敵を倒す達成感！人々を絶望から救う快感！\n賞賛の声！尊敬の眼差し！",
+      "en": "A sense of accomplishment in\ndefeating the enemy! The pleasure of\nsaving people from despair! Kudos! A\nlook of respect!"
+    },
+    {
+      "id": 49,
+      "ja": "だいたい、現実世界なんてつまらないだろ？",
+      "en": "After all, the real world is boring,\nright?"
+    },
+    {
+      "id": 50,
+      "ja": "君達がいくら体を張って、人々を助けても、\n平和になれば皆、全て忘れてしまうんだ。",
+      "en": "No matter how much you put your body\non the line and help people, When\nthere is peace, everyone forgets\neverything."
+    },
+    {
+      "id": 51,
+      "ja": "結局、君達は『<COLOR=0x6EDC00FF>英雄</COLOR>』にはなれない。",
+      "en": "In the end, you cannot become the \"<COLOR=0x6EDC00FF>\nhero </COLOR>\"."
+    },
+    {
+      "id": 52,
+      "ja": "私に身も心も委ねたまえ！\n君達を永遠の『<COLOR=0x6EDC00FF>英雄</COLOR>』にしてあげよう。",
+      "en": "Entrust your body and soul to me!\nLet's make you all the eternal \"<COLOR=0x6EDC00FF>\nheroes </COLOR>\"."
+    },
+    {
+      "id": 53,
+      "ja": "絶望から救う快感だ？それを味わうには、\n誰かが絶望を味わわなきゃいけねえってことだろ？",
+      "en": "Is it the pleasure that saves you\nfrom despair? To taste it, Someone\nhas to experience despair, right?"
+    },
+    {
+      "id": 54,
+      "ja": "そんなの快感であるはずがねえ！",
+      "en": "That can't be a pleasurable feeling!"
+    },
+    {
+      "id": 55,
+      "ja": "…そうか。ならば仕方がない…。飼い主の意に\n沿わない『<COLOR=0x6EDC00FF>鳥</COLOR>』を飼い馴らす方法を考えるとしよう。",
+      "en": "...I see. If that's the case, I\ncan't help it... according to the\nowner's wishes Let's think of a way\nto tame the ``<COLOR=0x6EDC00FF> bird </COLOR>'' that doesn't\nfollow the rules."
+    },
+    {
+      "id": 56,
+      "ja": "彼の言葉に耳を貸す必要はないわ！<COLOR=0x78A0FAFF>\nＷ</COLOR>と共に<COLOR=0xE60014FF>エターナル</COLOR>を倒しましょう！",
+      "en": "You don't have to listen to his\nwords! <COLOR=0x78A0FAFF> Let's defeat <COLOR=0xE60014FF> Eternal </COLOR> with\nW</COLOR>!"
+    },
+    {
+      "id": 57,
+      "ja": "大道克己……！？\nいや、その喋り方……、てめえ何者だ！",
+      "en": "Katsumi Daido...! ? No, the way you\nspeak... Who the hell are you!"
+    },
+    {
+      "id": 58,
+      "ja": "ああ。ちょっと彼の体を借りているだけだ。\n私の名は『<COLOR=0xE60014FF>カラス</COLOR>』。",
+      "en": "Oh. I'm just borrowing his body for\na bit. My name is \"<COLOR=0xE60014FF> Crow </COLOR>\"."
+    },
+    {
+      "id": 59,
+      "ja": "君達の記憶を奪い、\nここに閉じ込めた『<COLOR=0x6EDC00FF>Ｃ．Ｏ．Ｍ．</COLOR>』。",
+      "en": "steal your memories,\n``<COLOR=0x6EDC00FF>C.'' trapped here. O. M. </COLOR>”."
+    },
+    {
+      "id": 60,
+      "ja": "『<COLOR=0x6EDC00FF>ＣＡＧＥ　ＯＦ　ＭＥＭＯＲＹ</COLOR>』の創始者にして…\nこの空間、『<COLOR=0x6EDC00FF>鳥籠</COLOR>』の支配者だ！",
+      "en": "The founder of \"<COLOR=0x6EDC00FF>CAGE OF MEMORY</COLOR>\"...\nThis space is the ruler of “<COLOR=0x6EDC00FF>\nBirdcage </COLOR>”!"
+    },
+    {
+      "id": 61,
+      "ja": "『<COLOR=0x6EDC00FF>ＣＡＧＥ　ＯＦ　ＭＥＭＯＲＹ</COLOR>』\n記憶の檻ってわけか…。",
+      "en": "\"<COLOR=0x6EDC00FF>CAGE OF MEMORY</COLOR>\"\nIt's like a cage of memories..."
+    },
+    {
+      "id": 62,
+      "ja": "檻から勝手に逃げ出されちゃ困るな。\n<COLOR=0xE60014FF>財団Ｘ</COLOR>にプレゼンできないじゃないか。",
+      "en": "I wouldn't be in trouble if someone\nescaped from the cage without\npermission. I can't give a\npresentation to the <COLOR=0xE60014FF> Foundation X</COLOR>."
+    },
+    {
+      "id": 63,
+      "ja": "君達を捕まえるのには苦労したんだよ。",
+      "en": "I had a hard time catching you guys."
+    },
+    {
+      "id": 64,
+      "ja": "君達の存在は、まことしやかに\n人々の間で、囁かれ続けていた。",
+      "en": "Your existence is truly It continued\nto be whispered among people."
+    },
+    {
+      "id": 65,
+      "ja": "『<COLOR=0x6EDC00FF>Ｆｒｉｅｎｄ　ｏｆ　ａ　Ｆｒｉｅｎｄ</COLOR>』\nいわゆる『<COLOR=0x6EDC00FF>友達の友達</COLOR>』から聞いた話としてね。",
+      "en": "『<COLOR=0x6EDC00FF>Friend of a Friend</COLOR>』 This is what\nI heard from the so-called \"</COLOR> friend\nof a friend of <COLOR=0x6EDC00FF>\"."
+    },
+    {
+      "id": 66,
+      "ja": "だから私は、このシステムを使い、\n人々の記憶の糸を辿っていったんだ。",
+      "en": "So I use this system, I followed the\nthreads of people's memories."
+    },
+    {
+      "id": 67,
+      "ja": "友達から、友達の友達、\nそのまた友達へとね…。",
+      "en": "From friends, friends of friends,\nTo my friends again..."
+    },
+    {
+      "id": 68,
+      "ja": "そして、ようやく君達にたどり着いたんだ。\nわかるかい？この苦労が…！",
+      "en": "And finally, I've reached you.\nDo you understand? This hardship...!"
+    },
+    {
+      "id": 69,
+      "ja": "だから、君達には籠の中の『<COLOR=0x6EDC00FF>鳥</COLOR>』でいて\nもらわなきゃ困るんだよ。",
+      "en": "That's why I'm the \"<COLOR=0x6EDC00FF> bird </COLOR>\" in the\ncage to you guys. I'll be in trouble\nif I don't get it."
+    },
+    {
+      "id": 70,
+      "ja": "『<COLOR=0x6EDC00FF>餌</COLOR>』なら、ちゃんとあげよう。たっぷりね。",
+      "en": "If you use ``<COLOR=0x6EDC00FF> Bait </COLOR>,'' let's feed it\nproperly. Plenty."
+    },
+    {
+      "id": 71,
+      "ja": "敵を倒す達成感！人々を絶望から救う快感！\n賞賛の声！尊敬の眼差し！",
+      "en": "A sense of accomplishment in\ndefeating the enemy! The pleasure of\nsaving people from despair! Kudos! A\nlook of respect!"
+    },
+    {
+      "id": 72,
+      "ja": "だいたい、現実世界なんてつまらないだろ？",
+      "en": "After all, the real world is boring,\nright?"
+    },
+    {
+      "id": 73,
+      "ja": "君達がいくら体を張って、人々を助けても、\n平和になれば皆、全て忘れてしまうんだ。",
+      "en": "No matter how much you put your body\non the line and help people, When\nthere is peace, everyone forgets\neverything."
+    },
+    {
+      "id": 74,
+      "ja": "結局、君達は『<COLOR=0x6EDC00FF>英雄</COLOR>』にはなれない。",
+      "en": "In the end, you cannot become the \"<COLOR=0x6EDC00FF>\nhero </COLOR>\"."
+    },
+    {
+      "id": 75,
+      "ja": "私に身も心も委ねたまえ！\n君達を永遠の『<COLOR=0x6EDC00FF>英雄</COLOR>』にしてあげよう。",
+      "en": "Entrust your body and soul to me!\nLet's make you all the eternal \"<COLOR=0x6EDC00FF>\nheroes </COLOR>\"."
+    },
+    {
+      "id": 76,
+      "ja": "絶望から救う快感だ？それを味わうには、\n誰かが絶望を味わわなきゃいけねえってことだろ？",
+      "en": "Is it the pleasure that saves you\nfrom despair? To taste it, Someone\nhas to experience despair, right?"
+    },
+    {
+      "id": 77,
+      "ja": "そんなの快感であるはずがねえ！",
+      "en": "That can't be a pleasurable feeling!"
+    },
+    {
+      "id": 78,
+      "ja": "…そうか。ならば仕方がない…。飼い主の意に\n沿わない『<COLOR=0x6EDC00FF>鳥</COLOR>』を飼い馴らす方法を考えるとしよう。",
+      "en": "...I see. If that's the case, I\ncan't help it... according to the\nowner's wishes Let's think of a way\nto tame the ``<COLOR=0x6EDC00FF> bird </COLOR>'' that doesn't\nfollow the rules."
+    },
+    {
+      "id": 79,
+      "ja": "彼の言葉に耳を貸す必要はないわ！<COLOR=0x78A0FAFF>\n</COLOR><COLOR=0xE60014FF>エターナル</COLOR>を倒しましょう！",
+      "en": "You don't have to listen to his\nwords! <COLOR=0x78A0FAFF> Defeat </COLOR><COLOR=0xE60014FF> Eternal </COLOR>!"
+    },
+    {
+      "id": 80,
+      "ja": "体力が回復しているみたいね…。\n気をつけて！",
+      "en": "It seems like my physical strength\nis recovering... be careful!"
+    }
+  ]
+}

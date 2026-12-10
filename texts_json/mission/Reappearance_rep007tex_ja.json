@@ -1,0 +1,406 @@
+{
+  "version": 538051347,
+  "unknown": 0,
+  "entries": [
+    {
+      "id": 0,
+      "ja": "<COLOR=0x78A0FAFF>ガタック</COLOR>が<COLOR=0xE60014FF>ワーム</COLOR>に囲まれてしまったわ！",
+      "en": "<COLOR=0x78A0FAFF> Gatack </COLOR> is surrounded by <COLOR=0xE60014FF> Worm </COLOR>!"
+    },
+    {
+      "id": 1,
+      "ja": "待っていろ、<COLOR=0x78A0FAFF>加賀美</COLOR>！",
+      "en": "Wait for me, <COLOR=0x78A0FAFF> Kagami </COLOR>!"
+    },
+    {
+      "id": 2,
+      "ja": "くそっ！そう簡単に死ぬわけには…。",
+      "en": "Damn it! I can't die that easily..."
+    },
+    {
+      "id": 3,
+      "ja": "このままじゃ絶体絶命よ。\nガタックの戦っている倉庫へ急ぎましょう。",
+      "en": "If this continues, we'll be in a\ndesperate situation. Rush to the\nwarehouse where Ghatak is fighting."
+    },
+    {
+      "id": 4,
+      "ja": "<COLOR=0x78A0FAFF>ガタック</COLOR>が<COLOR=0xE60014FF>ワーム</COLOR>に囲まれてしまったわ！",
+      "en": "<COLOR=0x78A0FAFF> Gatack </COLOR> is surrounded by <COLOR=0xE60014FF> Worm </COLOR>!"
+    },
+    {
+      "id": 5,
+      "ja": "02　相方危機（汎用）",
+      "en": "02 Partner crisis (general purpose)"
+    },
+    {
+      "id": 6,
+      "ja": "くそっ！そう簡単に死ぬわけには…。",
+      "en": "Damn it! I can't die that easily..."
+    },
+    {
+      "id": 7,
+      "ja": "このままじゃ絶体絶命よ。\nガタックの戦っている倉庫へ急ぎましょう。",
+      "en": "If this continues, we'll be in a\ndesperate situation. Rush to the\nwarehouse where Ghatak is fighting."
+    },
+    {
+      "id": 8,
+      "ja": "しっかりしろ！",
+      "en": "Stay strong!"
+    },
+    {
+      "id": 9,
+      "ja": "<COLOR=0x78A0FAFF>天道</COLOR>…。",
+      "en": "<COLOR=0x78A0FAFF>Tendou </COLOR>…."
+    },
+    {
+      "id": 10,
+      "ja": "これまでの戦いでボロボロだわ。\nお願い、<COLOR=0x78A0FAFF>ガタック</COLOR>を守りながら戦って！",
+      "en": "It's torn apart from all the battles\nI've been through. Please, fight\nwhile protecting <COLOR=0x78A0FAFF> Gatack </COLOR>!"
+    },
+    {
+      "id": 11,
+      "ja": "06　救援到着（汎用）",
+      "en": "06 Relief arrival (general purpose)"
+    },
+    {
+      "id": 12,
+      "ja": "俺は負けない…。負けられないんだ！",
+      "en": "I won't lose... I can't lose!"
+    },
+    {
+      "id": 13,
+      "ja": "これまでの戦いで<COLOR=0x78A0FAFF>ガタック</COLOR>はボロボロだわ。\n彼を守りながら戦いましょう。",
+      "en": "<COLOR=0x78A0FAFF> Gatack </COLOR> has been torn apart in the\nbattles so far. Let's fight while\nprotecting him."
+    },
+    {
+      "id": 14,
+      "ja": "ＺＥＣＴが押されているようね。\n別のエリアが突破される寸前よ。",
+      "en": "Looks like ZECT is pressed. Another\narea is about to be breached."
+    },
+    {
+      "id": 15,
+      "ja": "俺は俺の道を行く。邪魔するな！",
+      "en": "I'll go my own way. Don't disturb\nme!"
+    },
+    {
+      "id": 16,
+      "ja": "<COLOR=0x78A0FAFF>ガタック</COLOR>…。彼を助けましょう！",
+      "en": "<COLOR=0x78A0FAFF> Gatack </COLOR>…. Let's help him!"
+    },
+    {
+      "id": 17,
+      "ja": "どうやら、さっきのエリアが突破されたようね。\n敵が増えたけれど…、あなたなら大丈夫よね？",
+      "en": "It looks like the area from earlier\nhas been breached. The number of\nenemies has increased, but you'll be\nfine, right?"
+    },
+    {
+      "id": 18,
+      "ja": "お出迎えか。人気者はつらいな。",
+      "en": "Would you like to welcome me? It's\ntough being popular."
+    },
+    {
+      "id": 19,
+      "ja": "08　催事発生（汎用）",
+      "en": "08 Event occurrence (general\npurpose)"
+    },
+    {
+      "id": 20,
+      "ja": "どうやら、さっきのエリアが突破されたようね。\n敵が増えたわ。囲まれないよう気をつけて！！",
+      "en": "It looks like the area from earlier\nhas been breached. The number of\nenemies has increased. Be careful\nnot to get surrounded! !"
+    },
+    {
+      "id": 21,
+      "ja": "くっ！こんなざまじゃ足でまといだ…。\n一旦、引かせてくれ。",
+      "en": "Damn it! In this situation, I have\nto wrap my legs around me... Let me\npull back for now."
+    },
+    {
+      "id": 22,
+      "ja": "<COLOR=0x78A0FAFF>ガタック</COLOR>はさがったみたいね。\n少しでも休めるといいけど…。",
+      "en": "<COLOR=0x78A0FAFF> Gatack </COLOR> seems to have gone down.\nI hope I can get some rest..."
+    },
+    {
+      "id": 23,
+      "ja": "シャッターが開いたわね。\nちょっと嫌な予感がするけれど、行きましょう。",
+      "en": "The shutter has opened. I have a bad\nfeeling about it, but let's go."
+    },
+    {
+      "id": 24,
+      "ja": "…閉じ込められたみたいね。\nとにかく敵を倒しましょう。",
+      "en": "...Looks like you're trapped.\nLet's defeat the enemy anyway."
+    },
+    {
+      "id": 25,
+      "ja": "ふぅ…。道が開けたわね…。\nマップに反応があるわ！先に進みましょう。",
+      "en": "Phew…. The path has opened... There\nis a response on the map! Let's move\non."
+    },
+    {
+      "id": 26,
+      "ja": "おや、やっと来たか。<COLOR=0x78A0FAFF>カブト</COLOR>。\n<COLOR=0x78A0FAFF>ガタック君</COLOR>はどうしたのかな？逃げ出したか？",
+      "en": "Hey, you've finally arrived. <COLOR=0x78A0FAFF> Kabuto\n</COLOR>. <COLOR=0x78A0FAFF> Gatak-kun, what happened to </COLOR>? Did\nyou run away?"
+    },
+    {
+      "id": 27,
+      "ja": "ふっ…。\n貴様ごときに俺たちの絆がわかるものか。",
+      "en": "Huh...\nDo you understand our bond?"
+    },
+    {
+      "id": 28,
+      "ja": "まあいい。君も私の餌になるといい。",
+      "en": "Oh well. I hope you become my bait\ntoo."
+    },
+    {
+      "id": 29,
+      "ja": "ここで食い止めないと、追い詰められた\nＺＥＣＴが何をするかわからないわ。",
+      "en": "If I don't stop it now, I'm\ncornered. I don't know what ZECT\nwill do."
+    },
+    {
+      "id": 30,
+      "ja": "<COLOR=0xE60014FF>カッシスワーム</COLOR>を倒しましょう！",
+      "en": "<COLOR=0xE60014FF> Cassis Swarm Let's defeat </COLOR>!"
+    },
+    {
+      "id": 31,
+      "ja": "君も餌になるといい。",
+      "en": "I hope you become bait too."
+    },
+    {
+      "id": 32,
+      "ja": "24　対決汎用（汎用）",
+      "en": "24 Confrontation general purpose\n(general purpose)"
+    },
+    {
+      "id": 33,
+      "ja": "ここで食い止めないと、追い詰められた\nＺＥＣＴが何をするかわからないわ。",
+      "en": "If I don't stop it now, I'm\ncornered. I don't know what ZECT\nwill do."
+    },
+    {
+      "id": 34,
+      "ja": "<COLOR=0xE60014FF>カッシスワーム</COLOR>を倒しましょう！",
+      "en": "<COLOR=0xE60014FF> Cassis Swarm Let's defeat </COLOR>!"
+    },
+    {
+      "id": 35,
+      "ja": "敵の数が増えたわね…。",
+      "en": "The number of enemies has\nincreased..."
+    },
+    {
+      "id": 36,
+      "ja": "時は私のためだけに、流れているのだ。",
+      "en": "Time is flowing just for me."
+    },
+    {
+      "id": 37,
+      "ja": "おばあちゃんが言っていた。",
+      "en": "Grandma said."
+    },
+    {
+      "id": 38,
+      "ja": "人が歩むのは人の道。その道を開くのは、天の道。",
+      "en": "What people walk is the human path.\nThe path that opens that path is the\npath of heaven."
+    },
+    {
+      "id": 39,
+      "ja": "00　戦況変化（汎用）",
+      "en": "00 Battle situation change (general\npurpose)"
+    },
+    {
+      "id": 40,
+      "ja": "敵の数が増えたわね…。",
+      "en": "The number of enemies has\nincreased..."
+    },
+    {
+      "id": 41,
+      "ja": "時は私のためだけに、流れているのだ。",
+      "en": "Time is flowing just for me."
+    },
+    {
+      "id": 42,
+      "ja": "<COLOR=0xE60014FF>カッシスワーム</COLOR>は逃げたみたいね…。",
+      "en": "<COLOR=0xE60014FF> Cassis Swarm </COLOR> seems to have\nescaped..."
+    },
+    {
+      "id": 43,
+      "ja": "そんな！？\nＺＥＣＴが基地を爆破する気らしいわ…。",
+      "en": "That’s it! ? It looks like ZECT is\ngoing to blow up the base..."
+    },
+    {
+      "id": 44,
+      "ja": "ＺＥＣＴが自爆を決める前に、\n<COLOR=0xE60014FF>カッシスワーム</COLOR>を倒しましょう。",
+      "en": "Before ZECT decides to\nself-destruct, <COLOR=0xE60014FF> Cassis Swarm Defeat\n</COLOR>."
+    },
+    {
+      "id": 45,
+      "ja": "！？\nまた罠ね…。手早く倒して、先に進みましょう！",
+      "en": "! ? Another trap... Defeat it\nquickly and move on!"
+    },
+    {
+      "id": 46,
+      "ja": "道が開けたわ！早く先に進みましょう！\n<COLOR=0xE60014FF>カッシスワーム</COLOR>は北の倉庫にいるみたいよ。",
+      "en": "The way is open! Let's move on\nquickly! <COLOR=0xE60014FF> Cassis Swarm </COLOR> seems to be\nin the north warehouse."
+    },
+    {
+      "id": 47,
+      "ja": "おそらく、この先に<COLOR=0xE60014FF>カッシスワーム</COLOR>がいるはずよ。\n周りの敵が邪魔ね。倒しましょう。",
+      "en": "There should probably be <COLOR=0xE60014FF> Cassis\nSwarm </COLOR> ahead of us. Enemies around\nyou will get in the way. Let's\ndefeat it."
+    },
+    {
+      "id": 48,
+      "ja": "警備の厳重さから言っても、ここで間違いないわね。",
+      "en": "Judging from the strict security,\nthere is no doubt that this is the\nplace."
+    },
+    {
+      "id": 49,
+      "ja": "あらかた片付いたかしら、\n<COLOR=0xE60014FF>カッシスワーム</COLOR>のもとへ急ぎましょう。",
+      "en": "I hope everything is sorted out,\n<COLOR=0xE60014FF> Cassis Swarm Let's hurry to </COLOR>."
+    },
+    {
+      "id": 50,
+      "ja": "ＺＥＣＴの諸君！諸君たちを餌にして、\n強くなった私の力、存分に味わいたまえ！",
+      "en": "Dear ZECT members! Using you as\nbait, Enjoy my strengthened power to\nthe fullest!"
+    },
+    {
+      "id": 51,
+      "ja": "！？分裂したわ…、<COLOR=0x78A0FAFF>カブト</COLOR>、気をつけて！\n片方だけに気を取られてはダメよ！",
+      "en": "! ? We've split up...<COLOR=0x78A0FAFF> Kabuto </COLOR>, be\ncareful! Don't be distracted by only\none!"
+    },
+    {
+      "id": 52,
+      "ja": "今度こそ、貴様を倒す。<COLOR=0x78A0FAFF>カブト</COLOR>。",
+      "en": "This time, I will defeat you. <COLOR=0x78A0FAFF>\nKabuto </COLOR>."
+    },
+    {
+      "id": 53,
+      "ja": "おばあちゃんが言っていた。\n二兎を追うものは二兎とも得ろと。",
+      "en": "Grandma said. Those who chase two\nrabbits will get both."
+    },
+    {
+      "id": 54,
+      "ja": "できるものか！一人で挑むなど、愚かだ。",
+      "en": "Is it possible? It would be foolish\nto take on this challenge alone."
+    },
+    {
+      "id": 55,
+      "ja": "誰が一人だと？",
+      "en": "Who is alone?"
+    },
+    {
+      "id": 56,
+      "ja": "分裂！？両方を相手にすると危険よ！\n片方づつ倒しましょう。",
+      "en": "Split! ? It's dangerous to deal with\nboth! Let's defeat them one by one."
+    },
+    {
+      "id": 57,
+      "ja": "できるものか！一人で挑むなど愚かだ。",
+      "en": "Is it possible? It would be foolish\nto take on the challenge alone."
+    },
+    {
+      "id": 58,
+      "ja": "一人じゃないわ！",
+      "en": "You're not alone!"
+    },
+    {
+      "id": 59,
+      "ja": "俺たちなら倒せる！",
+      "en": "We can defeat it!"
+    },
+    {
+      "id": 60,
+      "ja": "<COLOR=0x78A0FAFF>ガタック</COLOR>！",
+      "en": "<COLOR=0x78A0FAFF> Gatack </COLOR>!"
+    },
+    {
+      "id": 61,
+      "ja": "これが、俺たちの絆だ。",
+      "en": "This is our bond."
+    },
+    {
+      "id": 62,
+      "ja": "くだらん！",
+      "en": "That's nonsense!"
+    },
+    {
+      "id": 63,
+      "ja": "散々、邪魔をしてくれたな！だが、もう終わりだ！",
+      "en": "You've gotten in my way a lot! But\nit's over!"
+    },
+    {
+      "id": 64,
+      "ja": "俺たちなら倒せる！",
+      "en": "We can defeat it!"
+    },
+    {
+      "id": 65,
+      "ja": "<COLOR=0x78A0FAFF>ガタック</COLOR>！",
+      "en": "<COLOR=0x78A0FAFF> Gatack </COLOR>!"
+    },
+    {
+      "id": 66,
+      "ja": "<COLOR=0x78A0FAFF>ガタック</COLOR>…。\n彼と協力して戦いましょう。",
+      "en": "<COLOR=0x78A0FAFF> Gatack </COLOR>….\nLet's fight together with him."
+    },
+    {
+      "id": 67,
+      "ja": "くだらん！",
+      "en": "That's nonsense!"
+    },
+    {
+      "id": 68,
+      "ja": "散々、邪魔をしてくれたな！だが、もう終わりだ！",
+      "en": "You've gotten in my way a lot! But\nit's over!"
+    },
+    {
+      "id": 69,
+      "ja": "くっ！こしゃくなーー！",
+      "en": "Damn it! Don't worry!"
+    },
+    {
+      "id": 70,
+      "ja": "お前の実力では俺には到底およばない。",
+      "en": "With your ability, you can't even\nmatch mine."
+    },
+    {
+      "id": 71,
+      "ja": "くっ！こしゃくなーー！",
+      "en": "Damn it! Don't worry!"
+    },
+    {
+      "id": 72,
+      "ja": "16　事態好転（汎用）",
+      "en": "16　Situation improvement (general\npurpose)"
+    },
+    {
+      "id": 73,
+      "ja": "そんなバカな！",
+      "en": "Such an idiot!"
+    },
+    {
+      "id": 74,
+      "ja": "そんな…。<COLOR=0x78A0FAFF>ガタック</COLOR>が倒されるなんて…。",
+      "en": "That's it... <COLOR=0x78A0FAFF> Gatack </COLOR> will be\ndefeated..."
+    },
+    {
+      "id": 75,
+      "ja": "くっ！こんなざまじゃ足でまといだ…。\n一旦、引かせてくれ。",
+      "en": "Damn it! In this situation, I have\nto wrap my legs around me... Let me\npull back for now."
+    },
+    {
+      "id": 76,
+      "ja": "<COLOR=0x78A0FAFF>ガタック</COLOR>は戻ったみたいね。",
+      "en": "<COLOR=0x78A0FAFF> Gatak </COLOR> seems to be back."
+    },
+    {
+      "id": 77,
+      "ja": "いけない！\nＺＥＣＴがエリアＺの爆発を強行したわ…。",
+      "en": "No! ZECT forced the explosion in\nArea Z..."
+    },
+    {
+      "id": 78,
+      "ja": "27 自分死亡（汎用）",
+      "en": "27 Self-death (general purpose)"
+    },
+    {
+      "id": 79,
+      "ja": "このままもう一体も倒しましょう。",
+      "en": "Let's defeat another one like this."
+    }
+  ]
+}

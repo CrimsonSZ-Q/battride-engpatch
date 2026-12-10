@@ -1,0 +1,356 @@
+{
+  "version": 538051347,
+  "unknown": 0,
+  "entries": [
+    {
+      "id": 0,
+      "ja": "この街を守るためなら、何度でも戦ってやるぜ！",
+      "en": "I'll fight as many times as I want\nto protect this city!"
+    },
+    {
+      "id": 1,
+      "ja": "<COLOR=0xE60014FF>Ｗ</COLOR>は記憶の檻にとらわれ、\nライダーとしての記憶を失っているわ。",
+      "en": "<COLOR=0xE60014FF>W</COLOR> is trapped in a cage of memory,\nI've lost my memory as a rider."
+    },
+    {
+      "id": 2,
+      "ja": "<COLOR=0xE60014FF>Ｗ</COLOR>の記憶の奥底へ潜り、\n偽の記憶を打ち破って目覚めさせましょう！",
+      "en": "Dive deep into the memories of <COLOR=0xE60014FF>W</COLOR>,\nBreak through your false memories\nand wake up!"
+    },
+    {
+      "id": 3,
+      "ja": "04　ミッション開始（汎用）",
+      "en": "04 Mission start (general purpose)"
+    },
+    {
+      "id": 4,
+      "ja": "敵が現れたわ。\n戦って、<COLOR=0xE60014FF>Ｗ</COLOR>の記憶に呼びかけるのよ！",
+      "en": "An enemy has appeared.\nFight and call to the memory of <COLOR=0xE60014FF>W</COLOR>!"
+    },
+    {
+      "id": 5,
+      "ja": "24 対決汎用（汎用）",
+      "en": "24 Confrontation general purpose\n(general purpose)"
+    },
+    {
+      "id": 6,
+      "ja": "08　催事開始（汎用）",
+      "en": "08 Start of event (general purpose)"
+    },
+    {
+      "id": 7,
+      "ja": "<COLOR=0xE60014FF>Ｗ</COLOR>の記憶から<COLOR=0xE60014FF>エターナル</COLOR>が生み出されたようね。",
+      "en": "It seems that <COLOR=0xE60014FF> and Eternal </COLOR> were\ncreated from the memories of <COLOR=0xE60014FF>W</COLOR>."
+    },
+    {
+      "id": 8,
+      "ja": "<COLOR=0xE60014FF>エターナル</COLOR>を倒して、<COLOR=0xE60014FF>Ｗ</COLOR>を目覚めさせないと…。",
+      "en": "I have to defeat <COLOR=0xE60014FF> Eternal </COLOR> and wake\nup <COLOR=0xE60014FF>W</COLOR>..."
+    },
+    {
+      "id": 9,
+      "ja": "俺はハーフじゃねえ…、ハードボイルドだ…。",
+      "en": "I'm not half-Japanese...I'm\nhard-boiled..."
+    },
+    {
+      "id": 10,
+      "ja": "記憶の檻に反応があったわ。\nこの調子でがんばりましょう！",
+      "en": "There was a reaction in the memory\ncage. Let's do our best at this\npace!"
+    },
+    {
+      "id": 11,
+      "ja": "敵が現れたわ。\n戦って、<COLOR=0xE60014FF>Ｗ</COLOR>の記憶に呼びかけるのよ！",
+      "en": "An enemy has appeared.\nFight and call to the memory of <COLOR=0xE60014FF>W</COLOR>!"
+    },
+    {
+      "id": 12,
+      "ja": "気をつけて！\n敵が<COLOR=0xE60014FF>Ｗ</COLOR>の目覚めを妨害してくるわ。",
+      "en": "Be careful! Enemies will prevent <COLOR=0xE60014FF>W</COLOR>\nfrom waking up."
+    },
+    {
+      "id": 13,
+      "ja": "05 敵軍増援 （汎用）",
+      "en": "05 Enemy reinforcements (general\npurpose)"
+    },
+    {
+      "id": 14,
+      "ja": "全部倒してここを切り抜けましょう！",
+      "en": "Let's defeat them all and get\nthrough this!"
+    },
+    {
+      "id": 15,
+      "ja": "24 対決汎用（汎用）",
+      "en": "24 Confrontation general purpose\n(general purpose)"
+    },
+    {
+      "id": 16,
+      "ja": "08　催事開始（汎用）",
+      "en": "08 Start of event (general purpose)"
+    },
+    {
+      "id": 17,
+      "ja": "<COLOR=0xE60014FF>Ｗ</COLOR>の記憶から<COLOR=0xE60014FF>スカル</COLOR>が生み出されたようね。",
+      "en": "It seems that <COLOR=0xE60014FF> Skull </COLOR> was created\nfrom the memory of <COLOR=0xE60014FF>W</COLOR>."
+    },
+    {
+      "id": 18,
+      "ja": "<COLOR=0xE60014FF>スカル</COLOR>を倒して、<COLOR=0xE60014FF>Ｗ</COLOR>を目覚めさせないと…。",
+      "en": "I have to defeat <COLOR=0xE60014FF> Skull </COLOR> and wake up\n<COLOR=0xE60014FF>W</COLOR>..."
+    },
+    {
+      "id": 19,
+      "ja": "ホント君って…、ハーフボイルドなんだね。",
+      "en": "You really are...half-boiled."
+    },
+    {
+      "id": 20,
+      "ja": "記憶の檻が開きそうよ。\nあとひと押しだわ。",
+      "en": "The cage of memory is about to open.\nJust one more push."
+    },
+    {
+      "id": 21,
+      "ja": "敵が現れたわ。\n戦って、<COLOR=0xE60014FF>Ｗ</COLOR>の記憶に呼びかけるのよ！",
+      "en": "An enemy has appeared.\nFight and call to the memory of <COLOR=0xE60014FF>W</COLOR>!"
+    },
+    {
+      "id": 22,
+      "ja": "気をつけて！\n敵が<COLOR=0xE60014FF>Ｗ</COLOR>の目覚めを妨害してくるわ。",
+      "en": "Be careful! Enemies will prevent <COLOR=0xE60014FF>W</COLOR>\nfrom waking up."
+    },
+    {
+      "id": 23,
+      "ja": "05 敵軍増援 （汎用）",
+      "en": "05 Enemy reinforcements (general\npurpose)"
+    },
+    {
+      "id": 24,
+      "ja": "全部倒してここを切り抜けましょう！",
+      "en": "Let's defeat them all and get\nthrough this!"
+    },
+    {
+      "id": 25,
+      "ja": "24 対決汎用（汎用）",
+      "en": "24 Confrontation general purpose\n(general purpose)"
+    },
+    {
+      "id": 26,
+      "ja": "08　催事開始（汎用）",
+      "en": "08 Start of event (general purpose)"
+    },
+    {
+      "id": 27,
+      "ja": "<COLOR=0xE60014FF>Ｗ</COLOR>の記憶から<COLOR=0xE60014FF>アクセル</COLOR>が生み出されたようね。",
+      "en": "It seems that <COLOR=0xE60014FF> Axel </COLOR> was created\nfrom the memory of <COLOR=0xE60014FF>W</COLOR>."
+    },
+    {
+      "id": 28,
+      "ja": "<COLOR=0xE60014FF>アクセル</COLOR>を倒して、<COLOR=0xE60014FF>Ｗ</COLOR>を目覚めさせないと…。",
+      "en": "I have to defeat <COLOR=0xE60014FF> Axel </COLOR> and wake up\n<COLOR=0xE60014FF>W</COLOR>..."
+    },
+    {
+      "id": 29,
+      "ja": "どんな悪だろうと、この街を泣かすやつは許さねえ！",
+      "en": "No matter what kind of evil it is, I\nwill not forgive anyone who makes\nthis city cry!"
+    },
+    {
+      "id": 30,
+      "ja": "記憶の檻の扉が、完全に開いたみたいね。\nさあ、<COLOR=0xE60014FF>Ｗ</COLOR>のもとへ向かいましょう！",
+      "en": "It seems like the door to the cage\nof memory has opened completely.\nNow, let's head to <COLOR=0xE60014FF>W</COLOR>!"
+    },
+    {
+      "id": 31,
+      "ja": "さあ、お前の罪を数えろ！",
+      "en": "Now count your sins!"
+    },
+    {
+      "id": 32,
+      "ja": "<COLOR=0xE60014FF>Ｗ</COLOR>を倒しましょう！\n偽の記憶を打ち破って目覚めさせるのよ！",
+      "en": "Let's defeat <COLOR=0xE60014FF>W</COLOR>! Break through the\nfalse memories and wake up!"
+    },
+    {
+      "id": 33,
+      "ja": "03　作戦終盤（汎用）",
+      "en": "03 Final stage of the operation\n(general purpose)"
+    },
+    {
+      "id": 34,
+      "ja": "大変！\n記憶の扉が閉まるわ！！",
+      "en": "It’s hard!\nThe door of memory will close! !"
+    },
+    {
+      "id": 35,
+      "ja": "閉じきる前に<COLOR=0x6EDC00FF>アクセスポイント</COLOR>へ向かいましょう！\n…マップを確認してみて。",
+      "en": "Let's head to <COLOR=0x6EDC00FF> access point </COLOR> before\nit closes! ...Check the map."
+    },
+    {
+      "id": 36,
+      "ja": "そんな…、間に合わなかったなんて…。",
+      "en": "It's like... I didn't make it in\ntime..."
+    },
+    {
+      "id": 37,
+      "ja": "27　自分死亡（汎用）",
+      "en": "27 Self-death (general purpose)"
+    },
+    {
+      "id": 38,
+      "ja": "あいつか、俺達の街を泣かせてるヤツは…！",
+      "en": "He's the one who's making our town\ncry...!"
+    },
+    {
+      "id": 39,
+      "ja": "俺の罪…？技なら２０００以上あるんだけど…。\nあ、聞いてない？",
+      "en": "My sin...? There are over 2000\ntechniques... Oh, haven't you heard?"
+    },
+    {
+      "id": 40,
+      "ja": "いきなり数えろって言われてもなあ…、\nどこからどこまでが罪になるんだっけ？",
+      "en": "Even if you suddenly ask me to\ncount... From where does it become a\ncrime?"
+    },
+    {
+      "id": 41,
+      "ja": "っと…！\nそんなこと言ってる場合じゃないか…！！",
+      "en": "Well…! Isn't it time to say\nsomething like that...! !"
+    },
+    {
+      "id": 42,
+      "ja": "罪！？俺は犯罪者じゃねえぞ？\n<COLOR=0xE60014FF>浅倉</COLOR>と間違ってんのか？",
+      "en": "Sin! ? I'm not a criminal, right?\nIs <COLOR=0xE60014FF> Asakura wrong with </COLOR>?"
+    },
+    {
+      "id": 43,
+      "ja": "俺の罪か…。\n数えりゃ、それで何か変わるのかよ。",
+      "en": "Is it my fault...? If you count,\nwill that change anything?"
+    },
+    {
+      "id": 44,
+      "ja": "俺の罪か…。悪いが、それを数えるのは\nお前達を目覚めさせてからだ！！",
+      "en": "Is it my fault...? I'm sorry, but\nit's important to count it After I\nwake you up! !"
+    },
+    {
+      "id": 45,
+      "ja": "罪を数えろ、か…。\n面白いことを言うんだな、君達は…。",
+      "en": "Count your sins, huh? You guys have\nsome interesting things to say..."
+    },
+    {
+      "id": 46,
+      "ja": "悪いが数えるのは後回しだ。\n今は君達を助けるのに全力を注がせてもらう！",
+      "en": "I'm sorry, but I'll have to wait\nuntil later to count them. Right\nnow, I'm going to put all my effort\ninto helping you guys!"
+    },
+    {
+      "id": 47,
+      "ja": "おばあちゃんが言っていた。\n正義とは俺自身。俺が正義だ、と…。",
+      "en": "Grandma said.\nJustice is me. I am justice..."
+    },
+    {
+      "id": 48,
+      "ja": "たとえ罪を犯すことになっても\n俺は俺の信じた道を往くだけだ。",
+      "en": "even if it means committing a crime\nI'll just follow the path I believe\nin."
+    },
+    {
+      "id": 49,
+      "ja": "罪？何だてめえら、時間警察か何かか？\n言っとくが俺達は味方だからな。",
+      "en": "Sin? What the hell, are you a time\npolice or something? I'm telling\nyou, we're on your side."
+    },
+    {
+      "id": 50,
+      "ja": "目を覚ましても、逮捕とかすんじゃねえぞ…！",
+      "en": "Even if I wake up, I won't arrest\nyou...!"
+    },
+    {
+      "id": 51,
+      "ja": "僕はある意味、生まれた時から\n罪を背負っているといっていいかもしれない…。",
+      "en": "In a sense, since I was born You\ncould say that I'm burdened with\nguilt..."
+    },
+    {
+      "id": 52,
+      "ja": "でも僕は、その罪も背負ったまま生きると決めたんだ。\nだから、僕はもう迷わない…！！",
+      "en": "But I decided to live with that\nguilt on my shoulders. So I don't\nhesitate anymore...! !"
+    },
+    {
+      "id": 53,
+      "ja": "お前達には一度助けてもらったからな。\n今度はこっちが助ける番だ。",
+      "en": "You guys helped me once.\nThis time it's my turn to help."
+    },
+    {
+      "id": 54,
+      "ja": "どうした、<COLOR=0xE60014FF>左</COLOR>…、<COLOR=0xE60014FF>フィリップ</COLOR>…、\nお前達の不在に街が泣いているぞ。",
+      "en": "What's up, <COLOR=0xE60014FF> left </COLOR>..., <COLOR=0xE60014FF> Philip </COLOR>...,\nThe city is crying because of your\nabsence."
+    },
+    {
+      "id": 55,
+      "ja": "俺が教えてやる。\n絶望がお前達のゴールじゃないことを！",
+      "en": "I'll teach you.\nMay despair not be your goal!"
+    },
+    {
+      "id": 56,
+      "ja": "罪を数えろか…。そのセリフ、自分に向けられると\nけっこう堪えますよね…。",
+      "en": "Let's count our sins... When that\nline is directed at me It's quite\nbearable..."
+    },
+    {
+      "id": 57,
+      "ja": "なんて、落ち込んでる場合じゃないか、\n二人にも早く、俺の事思い出してもらわなきゃ！",
+      "en": "Isn't this the time when you're\nfeeling down? I need to get them\nboth to remember me soon!"
+    },
+    {
+      "id": 58,
+      "ja": "罪…、ね。ほら、俺って罪作りなナイスガイだからさ。\nまあいいや。",
+      "en": "Sin... you know. You know, I'm a\nnice guy who doesn't commit crimes.\nOh well."
+    },
+    {
+      "id": 59,
+      "ja": "罪を数えて、おたくらを助けられるなら\n幾らでも数えてやるさ！",
+      "en": "If I can count my sins and help you\nguys I'll count as many as you want!"
+    },
+    {
+      "id": 60,
+      "ja": "<COLOR=0xE60014FF>Ｗ先輩</COLOR>…、<COLOR=0x78A0FAFF>なでしこ</COLOR>の時には世話になったよな。\nダチとして、あの時の恩を返す時が来たぜ！",
+      "en": "<COLOR=0xE60014FF>W senior </COLOR>..., <COLOR=0x78A0FAFF> Nadeshiko helped me\nwhen I was at </COLOR>. As a friend, it's\ntime to repay that favor!"
+    },
+    {
+      "id": 61,
+      "ja": "<COLOR=0x78A0FAFF>仮面ライダーフォーゼ</COLOR>！\nタイマン張らせてもらうぜ！！",
+      "en": "<COLOR=0x78A0FAFF> Kamen Rider Fourze </COLOR>!\nLet me put a tieman on you! !"
+    },
+    {
+      "id": 62,
+      "ja": "俺の罪か…。たくさんあるけど、その中でも\n重いのはあいつをこの手に掛けたことだろうな…。",
+      "en": "Is it my fault...? There are many,\nbut among them I guess the heavy\npart is that I held him in my\nhands..."
+    },
+    {
+      "id": 63,
+      "ja": "…もうあんな思いを味わうのはゴメンだ！\nだからあんた達も、必ずこの手で目覚めさせてみせる！",
+      "en": "...I don't want to feel that way\nanymore! That's why I'll definitely\nwake you up with my own hands!"
+    },
+    {
+      "id": 64,
+      "ja": "<COLOR=0x78A0FAFF>仮面ライダーメテオ</COLOR>…、お前の運命は、俺が決める！",
+      "en": "<COLOR=0x78A0FAFF> Kamen Rider Meteor </COLOR>...I decide your\nfate!"
+    },
+    {
+      "id": 65,
+      "ja": "悪いけど…、今は後ろ向きに\n自分の罪を数えてる場合じゃないんだ。",
+      "en": "Sorry, but now I'm looking\nbackwards. This is not the time to\ncount your sins."
+    },
+    {
+      "id": 66,
+      "ja": "魔法使いになった、あの日からね…。",
+      "en": "Ever since the day I became a\nwizard..."
+    },
+    {
+      "id": 67,
+      "ja": "わかってるぜ！\n数えてる隙に攻撃しようって魂胆だろ？",
+      "en": "I know! You're brave enough to\nattack while I'm counting, aren't\nyou?"
+    },
+    {
+      "id": 68,
+      "ja": "そんな手に乗るかよっ！\nクーッ、俺って頭イイっ！！",
+      "en": "Do you want to get into that kind of\nhands? Coo, I'm smart! !"
+    },
+    {
+      "id": 69,
+      "ja": "<COLOR=0xE60014FF>Ｗ</COLOR>を倒しましょう！\n偽の記憶を打ち破って目覚めさせるのよ！",
+      "en": "Let's defeat <COLOR=0xE60014FF>W</COLOR>! Break through the\nfalse memories and wake up!"
+    }
+  ]
+}

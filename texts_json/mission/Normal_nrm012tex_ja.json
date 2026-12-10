@@ -1,0 +1,126 @@
+{
+  "version": 538051347,
+  "unknown": 0,
+  "entries": [
+    {
+      "id": 0,
+      "ja": "このあたりに\n<COLOR=0x6EDC00FF>アクセスポイント</COLOR>があるはずなのだけれど…。",
+      "en": "around here There should be a <COLOR=0x6EDC00FF>\naccess point </COLOR>, but..."
+    },
+    {
+      "id": 1,
+      "ja": "？<COLOR=0xE60014FF>メモリーポッド</COLOR>ね…、動いていないのかしら？\n一応、破壊しておきましょう！",
+      "en": "? <COLOR=0xE60014FF> Memory pod </COLOR>...I wonder if it's\nnot working? Let's just destroy it!"
+    },
+    {
+      "id": 2,
+      "ja": "04　作戦開始（汎用）",
+      "en": "04 Operation start (general purpose)"
+    },
+    {
+      "id": 3,
+      "ja": "敵が…、軽率だったわ。\nどうやらセキュリティが働いてしまったみたい…。",
+      "en": "The enemy was... careless. It seems\nlike security has been activated..."
+    },
+    {
+      "id": 4,
+      "ja": "17　事態悪化（汎用）",
+      "en": "17　Situation worsening (general\npurpose)"
+    },
+    {
+      "id": 5,
+      "ja": "こうなったら全ての<COLOR=0xE60014FF>メモリーポッド</COLOR>を\n壊すしかないわ！",
+      "en": "If this happens, all <COLOR=0xE60014FF> memory pods </COLOR>\nI have no choice but to destroy it!"
+    },
+    {
+      "id": 6,
+      "ja": "やはりセキュリティが強化されてしまったわね。\n<COLOR=0xE60014FF>地雷</COLOR>に気をつけながら、次へ急ぎましょう！",
+      "en": "As expected, security has been\nstrengthened. <COLOR=0xE60014FF> Landmine Let's hurry\nto the next one while being careful\nof </COLOR>!"
+    },
+    {
+      "id": 7,
+      "ja": "無事に<COLOR=0xE60014FF>メモリーポッド</COLOR>は全て破壊できたようね。",
+      "en": "It looks like you have successfully\ndestroyed all the <COLOR=0xE60014FF> memory pods and </COLOR>."
+    },
+    {
+      "id": 8,
+      "ja": "16　事態好転（汎用）",
+      "en": "16　Situation improvement (general\npurpose)"
+    },
+    {
+      "id": 9,
+      "ja": "どうやら敵が集中している場所があるみたい…。\n向かいましょう！",
+      "en": "It looks like there's a place where\nthe enemies are concentrated...\nLet's head over!"
+    },
+    {
+      "id": 10,
+      "ja": "まったく…、敵がうようよいるわね。\n片っ端から片付けましょう。",
+      "en": "There are so many enemies...\nLet's clear it up from one end."
+    },
+    {
+      "id": 11,
+      "ja": "この先に反応があるわ。行ってみましょう。",
+      "en": "There's a reaction ahead. Let's go."
+    },
+    {
+      "id": 12,
+      "ja": "敵に囲まれたわ。\nけれど、あなたなら大丈夫よね？",
+      "en": "I'm surrounded by enemies.\nBut you're fine, right?"
+    },
+    {
+      "id": 13,
+      "ja": "05　敵軍増援（汎用）",
+      "en": "05 Enemy reinforcements (general\npurpose)"
+    },
+    {
+      "id": 14,
+      "ja": "反応があるわ…、この先よ。\nさあ行きましょう！",
+      "en": "There's a reaction... from now on.\nLet's go!"
+    },
+    {
+      "id": 15,
+      "ja": "03　作戦終盤（汎用）",
+      "en": "03 Final stage of the operation\n(general purpose)"
+    },
+    {
+      "id": 16,
+      "ja": "07　救援来着（汎用）",
+      "en": "07 Relief arrival (general purpose)"
+    },
+    {
+      "id": 17,
+      "ja": "23 共闘汎用 （汎用）",
+      "en": "23 General purpose cooperation\n(general purpose)"
+    },
+    {
+      "id": 18,
+      "ja": "24 対決汎用 （汎用）",
+      "en": "24 Confrontation general purpose\n(general purpose)"
+    },
+    {
+      "id": 19,
+      "ja": "24 対決汎用 （汎用）",
+      "en": "24 Confrontation general purpose\n(general purpose)"
+    },
+    {
+      "id": 20,
+      "ja": "<COLOR=0x78A0FAFF>イクサ</COLOR>と協力して敵を倒しましょう。",
+      "en": "Cooperate with <COLOR=0x78A0FAFF> Ixa </COLOR> to defeat the\nenemy."
+    },
+    {
+      "id": 21,
+      "ja": "ようやく<COLOR=0x6EDC00FF>アクセスポイント</COLOR>が見つかったわ！\n閉じてしまう前に向かいましょう！",
+      "en": "I finally found the <COLOR=0x6EDC00FF> access point </COLOR>!\nLet's go before it closes!"
+    },
+    {
+      "id": 22,
+      "ja": "そんな…、間に合わなかったわ…。",
+      "en": "Well...I didn't make it in time..."
+    },
+    {
+      "id": 23,
+      "ja": "27　自分死亡（汎用）",
+      "en": "27 Self-death (general purpose)"
+    }
+  ]
+}

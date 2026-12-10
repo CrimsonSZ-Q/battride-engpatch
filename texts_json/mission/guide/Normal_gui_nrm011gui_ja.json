@@ -1,0 +1,56 @@
+{
+  "version": 538051347,
+  "unknown": 0,
+  "entries": [
+    {
+      "id": 0,
+      "ja": "マップを確認して先へ進め！",
+      "en": "Check the map and proceed!"
+    },
+    {
+      "id": 1,
+      "ja": "<COLOR=0x78A0FAFF>カイザ</COLOR>と協力し、敵をすべて倒して先へ進め！",
+      "en": "Cooperate with <COLOR=0x78A0FAFF> Kaiza </COLOR>, defeat all\nenemies and advance!"
+    },
+    {
+      "id": 2,
+      "ja": "<COLOR=0xE60014FF>メモリータンク</COLOR>をすべて破壊しろ！",
+      "en": "Destroy all <COLOR=0xE60014FF> memory tanks </COLOR>!"
+    },
+    {
+      "id": 3,
+      "ja": "マップを確認して先へ進め！",
+      "en": "Check the map and proceed!"
+    },
+    {
+      "id": 4,
+      "ja": "敵をすべて倒して先へ進め！",
+      "en": "Defeat all enemies and advance!"
+    },
+    {
+      "id": 5,
+      "ja": "北東にある裏門から\n強い<COLOR=0x6EDC00FF>エネルギー反応</COLOR>が出ている！\n\n裏門に向かい、その正体を確認しろ！ ",
+      "en": "From the back gate in the northeast\nStrong <COLOR=0x6EDC00FF> energy reaction </COLOR> is\nappearing!\n\nHead to the back gate and find out\nwho it is!"
+    },
+    {
+      "id": 6,
+      "ja": "裏門へ急行し、<COLOR=0x6EDC00FF>エネルギー反応</COLOR>の正体を確認しろ！",
+      "en": "Rush to the back gate and confirm\nthe identity of <COLOR=0x6EDC00FF> energy reaction </COLOR>!"
+    },
+    {
+      "id": 7,
+      "ja": "マップを確認して先へ進め！",
+      "en": "Check the map and proceed!"
+    },
+    {
+      "id": 8,
+      "ja": "<COLOR=0xE60014FF>メモリータンク</COLOR>を破壊しろ！",
+      "en": "Destroy the <COLOR=0xE60014FF> memory tank </COLOR>!"
+    },
+    {
+      "id": 9,
+      "ja": "<COLOR=0xE60014FF>アルビノレオイマジン</COLOR>を倒せ！",
+      "en": "Defeat <COLOR=0xE60014FF> Albino Leo Imagine </COLOR>!"
+    }
+  ]
+}

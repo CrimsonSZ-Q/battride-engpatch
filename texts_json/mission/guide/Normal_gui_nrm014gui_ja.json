@@ -1,0 +1,56 @@
+{
+  "version": 538051347,
+  "unknown": 0,
+  "entries": [
+    {
+      "id": 0,
+      "ja": "<COLOR=0x6EDC00FF>アクセスポイント</COLOR>へ急げ！",
+      "en": "Hurry to <COLOR=0x6EDC00FF> access point </COLOR>!"
+    },
+    {
+      "id": 1,
+      "ja": "<COLOR=0xE60014FF>アギト</COLOR>の記憶の世界には到達したが、\n記憶の扉は閉まりかけている。\n\n記憶の扉が閉じきる前に、<COLOR=0x6EDC00FF>アクセスポイント</COLOR>へ急げ！",
+      "en": "<COLOR=0xE60014FF> Agito reached the world of </COLOR>'s\nmemories, but The door of memory is\nclosing.\n\nHurry to <COLOR=0x6EDC00FF> access point </COLOR> before the\ndoor of memory closes!"
+    },
+    {
+      "id": 2,
+      "ja": "<COLOR=0xE60014FF>メモリーポッド</COLOR>をすべて破壊しろ！",
+      "en": "Destroy all <COLOR=0xE60014FF> memory pods </COLOR>!"
+    },
+    {
+      "id": 3,
+      "ja": "マップを確認して先へ進め！",
+      "en": "Check the map and proceed!"
+    },
+    {
+      "id": 4,
+      "ja": "敵をすべて倒して先へ進め！",
+      "en": "Defeat all enemies and advance!"
+    },
+    {
+      "id": 5,
+      "ja": "マップを確認して先へ進め！",
+      "en": "Check the map and proceed!"
+    },
+    {
+      "id": 6,
+      "ja": "敵をすべて倒して先へ進め！",
+      "en": "Defeat all enemies and advance!"
+    },
+    {
+      "id": 7,
+      "ja": "<COLOR=0xE60014FF>Ｇ３－Ｘ</COLOR>を倒せ！",
+      "en": "Defeat <COLOR=0xE60014FF>G3-X</COLOR>!"
+    },
+    {
+      "id": 8,
+      "ja": "マップを確認して先へ進め！",
+      "en": "Check the map and proceed!"
+    },
+    {
+      "id": 9,
+      "ja": "<COLOR=0xE60014FF>アギト</COLOR>を倒し、目覚めさせろ！",
+      "en": "Defeat <COLOR=0xE60014FF> Agito </COLOR> and wake up!"
+    }
+  ]
+}

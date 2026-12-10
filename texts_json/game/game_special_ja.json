@@ -1,0 +1,5001 @@
+{
+  "version": 538051347,
+  "unknown": 0,
+  "entries": [
+    {
+      "id": 0,
+      "ja": "？",
+      "en": "?"
+    },
+    {
+      "id": 1,
+      "ja": "？？？？？",
+      "en": "? ? ? ? ?"
+    },
+    {
+      "id": 2,
+      "ja": "？？？？？",
+      "en": "? ? ? ? ?"
+    },
+    {
+      "id": 3,
+      "ja": "",
+      "en": ""
+    },
+    {
+      "id": 4,
+      "ja": "",
+      "en": ""
+    },
+    {
+      "id": 5,
+      "ja": "＋",
+      "en": "+"
+    },
+    {
+      "id": 6,
+      "ja": "長押し",
+      "en": " Long Press"
+    },
+    {
+      "id": 7,
+      "ja": "長押し",
+      "en": " Long Press"
+    },
+    {
+      "id": 8,
+      "ja": "アッパーカット",
+      "en": "Uppercut"
+    },
+    {
+      "id": 9,
+      "ja": "マイティキック",
+      "en": "Mighty Kick"
+    },
+    {
+      "id": 10,
+      "ja": "ダッシュマイティキック",
+      "en": "Dash Mighty Kick"
+    },
+    {
+      "id": 11,
+      "ja": "溜め攻撃",
+      "en": "Charge attack"
+    },
+    {
+      "id": 12,
+      "ja": "超変身",
+      "en": "Super transformation"
+    },
+    {
+      "id": 13,
+      "ja": "その場で空中にアッパーカットし、浮かせ\nた相手を地面に叩き付ける。",
+      "en": "Uppercut into the air on the spot and\nfloat. slams the opponent into the\nground."
+    },
+    {
+      "id": 14,
+      "ja": "前方にステップし、横蹴りを行う。\n\n溜め時間によって攻撃力と範囲が増加し、\n最大まで溜めるとガードクラッシュ効果が\n付与される。",
+      "en": "Step forward and perform a side kick.\n\nAttack power and range increase\ndepending on charging time, When\ncharged to the maximum, guard crush\neffect is activated. Granted."
+    },
+    {
+      "id": 15,
+      "ja": "一定距離突進し、ライダーキックを行う。\n溜め時間によって、攻撃力が増加する。\n\nまた、突進中に追加入力をすると、突進を\n中断し、その場でライダーキックを行う。",
+      "en": "Rushes a certain distance and performs\na rider kick. Attack power increases\ndepending on the charging time.\n\nAlso, if you enter additional input\nduring a lunge, the lunge will\nInterrupt and perform a rider kick on\nthe spot."
+    },
+    {
+      "id": 16,
+      "ja": "一定時間力を溜める事で、攻撃力と範囲を\n増加させる。",
+      "en": "By accumulating power for a certain\nperiod of time, attack power and range\ncan be increased. Increase."
+    },
+    {
+      "id": 17,
+      "ja": "選択したフォームに、フォームチェンジを\n行う。",
+      "en": "Apply form change to selected form\ndo"
+    },
+    {
+      "id": 18,
+      "ja": "",
+      "en": ""
+    },
+    {
+      "id": 19,
+      "ja": "",
+      "en": ""
+    },
+    {
+      "id": 20,
+      "ja": "＋",
+      "en": "+"
+    },
+    {
+      "id": 21,
+      "ja": "長押し",
+      "en": " Long Press"
+    },
+    {
+      "id": 22,
+      "ja": "長押し",
+      "en": " Long Press"
+    },
+    {
+      "id": 23,
+      "ja": "突進打ち上げ",
+      "en": "Rush Launch"
+    },
+    {
+      "id": 24,
+      "ja": "ジャンプ落下突き",
+      "en": "Jump Fall Thrust"
+    },
+    {
+      "id": 25,
+      "ja": "スプラッシュドラゴン",
+      "en": "Splash Dragon"
+    },
+    {
+      "id": 26,
+      "ja": "溜め攻撃",
+      "en": "Charge attack"
+    },
+    {
+      "id": 27,
+      "ja": "超変身",
+      "en": "Super transformation"
+    },
+    {
+      "id": 28,
+      "ja": "突進し、ドラゴンロッドで敵を打ち上げる\nと同時に、自身も空中に飛び上がる。\n\nその後、ジャンプ攻撃に繋げる事が可能。",
+      "en": "Rush forward and launch the enemy with\nthe dragon rod At the same time, he\nalso jumps into the air.\n\nAfter that, you can connect it to a\njump attack."
+    },
+    {
+      "id": 29,
+      "ja": "ドラゴンロッドを使って高く飛び上がり、\n落下しながら地面を攻撃。衝撃波で、周囲\nの敵を吹き飛ばす。\n\nジャンプ直後は、一瞬だけ無敵状態になる。",
+      "en": "Use the dragon rod to jump high,\nAttack the ground while falling.\nSurroundings due to shock waves Blow\naway the enemies.\n\nImmediately after jumping, you will be\ninvincible for a moment."
+    },
+    {
+      "id": 30,
+      "ja": "前方に向かって勢いよく突進した後、ドラ\nゴンロッドを力強く突き出して、攻撃する。",
+      "en": "After charging forward, the dragon\nAttack by thrusting Gonrod forcefully."
+    },
+    {
+      "id": 31,
+      "ja": "一定時間力を溜める事で、攻撃力と範囲を\n増加させる。",
+      "en": "By accumulating power for a certain\nperiod of time, attack power and range\ncan be increased. Increase."
+    },
+    {
+      "id": 32,
+      "ja": "選択したフォームに、フォームチェンジを\n行う。",
+      "en": "Apply form change to selected form\ndo"
+    },
+    {
+      "id": 33,
+      "ja": "",
+      "en": ""
+    },
+    {
+      "id": 34,
+      "ja": "",
+      "en": ""
+    },
+    {
+      "id": 35,
+      "ja": "＋",
+      "en": "+"
+    },
+    {
+      "id": 36,
+      "ja": "長押し",
+      "en": " Long Press"
+    },
+    {
+      "id": 37,
+      "ja": "長押し",
+      "en": " Long Press"
+    },
+    {
+      "id": 38,
+      "ja": "拡散射撃",
+      "en": "Spread Fire"
+    },
+    {
+      "id": 39,
+      "ja": "ブラストレイン",
+      "en": "Brass Train"
+    },
+    {
+      "id": 40,
+      "ja": "ブラストペガサス",
+      "en": "Blast Pegasus"
+    },
+    {
+      "id": 41,
+      "ja": "溜め攻撃",
+      "en": "Charge attack"
+    },
+    {
+      "id": 42,
+      "ja": "超変身",
+      "en": "Super transformation"
+    },
+    {
+      "id": 43,
+      "ja": "回転して周囲の敵を攻撃し、前方に光の矢\nを放つ。",
+      "en": "Spin to attack surrounding enemies and\nshoot a light arrow in front of you.\nemit."
+    },
+    {
+      "id": 44,
+      "ja": "上空に向かって連続で射撃し、降り注いだ\n光の矢で攻撃する。\n\n後方移動中は一瞬だけ無敵状態になる。",
+      "en": "Fired continuously into the sky and\nrained down Attack with arrows of\nlight.\n\nWhile moving backwards, you become\ninvincible for a moment."
+    },
+    {
+      "id": 45,
+      "ja": "正面に、貫通する大きな光の矢を放つ。\n溜め時間によって、攻撃力と範囲が増加す\nる。",
+      "en": "Fires a large penetrating arrow of\nlight in front of you. Attack power\nand range increase depending on\ncharging time. Ru."
+    },
+    {
+      "id": 46,
+      "ja": "一定時間力を溜める事で、攻撃力と範囲を\n増加させる。",
+      "en": "By accumulating power for a certain\nperiod of time, attack power and range\ncan be increased. Increase."
+    },
+    {
+      "id": 47,
+      "ja": "選択したフォームに、フォームチェンジを\n行う。",
+      "en": "Apply form change to selected form\ndo"
+    },
+    {
+      "id": 48,
+      "ja": "",
+      "en": ""
+    },
+    {
+      "id": 49,
+      "ja": "",
+      "en": ""
+    },
+    {
+      "id": 50,
+      "ja": "＋",
+      "en": "+"
+    },
+    {
+      "id": 51,
+      "ja": "長押し",
+      "en": " Long Press"
+    },
+    {
+      "id": 52,
+      "ja": "長押し",
+      "en": " Long Press"
+    },
+    {
+      "id": 53,
+      "ja": "カウンター",
+      "en": "Counter"
+    },
+    {
+      "id": 54,
+      "ja": "連続斬り",
+      "en": "Continuous slash"
+    },
+    {
+      "id": 55,
+      "ja": "カラミティタイタン",
+      "en": "Calamity Titan"
+    },
+    {
+      "id": 56,
+      "ja": "溜め攻撃",
+      "en": "Charge attack"
+    },
+    {
+      "id": 57,
+      "ja": "超変身",
+      "en": "Super transformation"
+    },
+    {
+      "id": 58,
+      "ja": "正面に手を構える。構えている最中に攻撃\nを受けると、強力な突きでカウンター攻撃\nを行う、当身技。",
+      "en": "Hold your hands in front of you.\nAttack while preparing When hit,\ncounter attack with a powerful thrust\nAtemi-waza to perform."
+    },
+    {
+      "id": 59,
+      "ja": "タイタンソードで周囲の敵を薙ぎ払う、\n３段技。",
+      "en": "Mow down surrounding enemies with the\nTitan Sword, 3-stage technique."
+    },
+    {
+      "id": 60,
+      "ja": "力を溜め、正面に勢いよく突きを繰り出す。\n溜め時間によって、攻撃力と範囲が増加す\nる。",
+      "en": "Gather up your strength and forcefully\nthrust forward. Attack power and range\nincrease depending on charging time.\nRu."
+    },
+    {
+      "id": 61,
+      "ja": "一定時間力を溜める事で、攻撃力と範囲を\n増加させる。",
+      "en": "By accumulating power for a certain\nperiod of time, attack power and range\ncan be increased. Increase."
+    },
+    {
+      "id": 62,
+      "ja": "選択したフォームに、フォームチェンジを\n行う。",
+      "en": "Apply form change to selected form\ndo"
+    },
+    {
+      "id": 63,
+      "ja": "",
+      "en": ""
+    },
+    {
+      "id": 64,
+      "ja": "",
+      "en": ""
+    },
+    {
+      "id": 65,
+      "ja": "＋",
+      "en": "+"
+    },
+    {
+      "id": 66,
+      "ja": "長押し",
+      "en": " Long Press"
+    },
+    {
+      "id": 67,
+      "ja": "",
+      "en": ""
+    },
+    {
+      "id": 68,
+      "ja": "アッパーカット",
+      "en": "Uppercut"
+    },
+    {
+      "id": 69,
+      "ja": "アルティメットキック",
+      "en": "Ultimate Kick"
+    },
+    {
+      "id": 70,
+      "ja": "ダッシュアルティメットキック",
+      "en": "Dash Ultimate Kick"
+    },
+    {
+      "id": 71,
+      "ja": "溜め攻撃",
+      "en": "Charge attack"
+    },
+    {
+      "id": 72,
+      "ja": "パイロキネシス",
+      "en": "Pyrokinesis"
+    },
+    {
+      "id": 73,
+      "ja": "その場で空中にアッパーカットし、浮かせ\nた相手を地面に叩き付ける。",
+      "en": "Uppercut into the air on the spot and\nfloat. slams the opponent into the\nground."
+    },
+    {
+      "id": 74,
+      "ja": "前方にステップし、横蹴りを行う。\n\n溜め時間によって攻撃力と範囲が増加し、\n最大まで溜めるとガードクラッシュ効果が\n付与される。",
+      "en": "Step forward and perform a side kick.\n\nAttack power and range increase\ndepending on charging time, When\ncharged to the maximum, guard crush\neffect is activated. Granted."
+    },
+    {
+      "id": 75,
+      "ja": "一定距離突進し、ライダーキックを行う。\n溜め時間によって、攻撃力が増加する。\n\nまた、突進中に追加入力をすると、突進を\n中断し、その場でライダーキックを行う。",
+      "en": "Rushes a certain distance and performs\na rider kick. Attack power increases\ndepending on the charging time.\n\nAlso, if you enter additional input\nduring a lunge, the lunge will\nInterrupt and perform a rider kick on\nthe spot."
+    },
+    {
+      "id": 76,
+      "ja": "一定時間力を溜める事で、攻撃力と範囲を\n増加させる。",
+      "en": "By accumulating power for a certain\nperiod of time, attack power and range\ncan be increased. Increase."
+    },
+    {
+      "id": 77,
+      "ja": "正面に手をかざし、前方広範囲に炎を収束\nさせて、大爆発を起こす。",
+      "en": "Hold your hand in front of you and\nfocus the flames over a wide area in\nfront of you. and cause a huge\nexplosion."
+    },
+    {
+      "id": 78,
+      "ja": "",
+      "en": ""
+    },
+    {
+      "id": 79,
+      "ja": "",
+      "en": ""
+    },
+    {
+      "id": 80,
+      "ja": "＋",
+      "en": "+"
+    },
+    {
+      "id": 81,
+      "ja": "長押し",
+      "en": " Long Press"
+    },
+    {
+      "id": 82,
+      "ja": "ライダーパンチ",
+      "en": "Rider Punch"
+    },
+    {
+      "id": 83,
+      "ja": "グランドクラッシュ",
+      "en": "Grand Crush"
+    },
+    {
+      "id": 84,
+      "ja": "ライダーキック",
+      "en": "Rider Kick"
+    },
+    {
+      "id": 85,
+      "ja": "フォームチェンジ",
+      "en": "Form Change"
+    },
+    {
+      "id": 86,
+      "ja": "正拳突きをして、前方の敵を吹き飛ばす。\n\n溜め時間によって、攻撃力と範囲が増加す\nる。",
+      "en": "Perform a punch and blow away the\nenemy in front of you.\n\nAttack power and range increase\ndepending on charging time. Ru."
+    },
+    {
+      "id": 87,
+      "ja": "地面を殴った衝撃波によって、周囲の敵を\n吹き飛ばす。\n\n溜め時間によって、攻撃力と範囲が増加す\nる。",
+      "en": "The shock wave from hitting the ground\nwill destroy surrounding enemies. Blow\naway.\n\nAttack power and range increase\ndepending on charging time. Ru."
+    },
+    {
+      "id": 88,
+      "ja": "その場で飛び上がり、前方へライダー\nキックを行う。\n\n溜め時間によって、攻撃力と範囲が増加す\nる。",
+      "en": "Jump up on the spot and ride forward\nperform a kick.\n\nAttack power and range increase\ndepending on charging time. Ru."
+    },
+    {
+      "id": 89,
+      "ja": "選択したフォームに、フォームチェンジを\n行う。",
+      "en": "Apply form change to selected form\ndo"
+    },
+    {
+      "id": 90,
+      "ja": "",
+      "en": ""
+    },
+    {
+      "id": 91,
+      "ja": "",
+      "en": ""
+    },
+    {
+      "id": 92,
+      "ja": "＋",
+      "en": "+"
+    },
+    {
+      "id": 93,
+      "ja": "長押し",
+      "en": " Long Press"
+    },
+    {
+      "id": 94,
+      "ja": "ハルバードラッシュ",
+      "en": "Halberd Rush"
+    },
+    {
+      "id": 95,
+      "ja": "ハルバードスピア",
+      "en": "Halberd Spear"
+    },
+    {
+      "id": 96,
+      "ja": "ハルバードスピン",
+      "en": "Halberd Spin"
+    },
+    {
+      "id": 97,
+      "ja": "フォームチェンジ",
+      "en": "Form Change"
+    },
+    {
+      "id": 98,
+      "ja": "前方に竜巻を発生させて敵を集め、突進\n突きを行う。\n\nその後、追加入力で追撃が発生する。",
+      "en": "Generates a tornado in front of you to\ngather enemies and charge forward.\nPerform a thrust.\n\nAfter that, a follow-up attack will\noccur with additional input."
+    },
+    {
+      "id": 99,
+      "ja": "力を溜め、正面に勢いよく突進突きを行う。\n\n追加入力で、最大３回まで出す事が可能。",
+      "en": "Gather up your strength and do a\npowerful lunge in front of you.\n\nWith additional input, it is possible\nto issue up to 3 times."
+    },
+    {
+      "id": 100,
+      "ja": "ストームハルバードを頭上で回転させ、\n敵を斬り裂いた後、敵を薙ぎ払う。\n\nその後、追加入力で追撃が発生する。",
+      "en": "Rotate the storm halberd above your\nhead, After cutting the enemy to\npieces, mow it down.\n\nAfter that, a follow-up attack will\noccur with additional input."
+    },
+    {
+      "id": 101,
+      "ja": "選択したフォームに、フォームチェンジを\n行う。",
+      "en": "Apply form change to selected form\ndo"
+    },
+    {
+      "id": 102,
+      "ja": "",
+      "en": ""
+    },
+    {
+      "id": 103,
+      "ja": "",
+      "en": ""
+    },
+    {
+      "id": 104,
+      "ja": "＋",
+      "en": "+"
+    },
+    {
+      "id": 105,
+      "ja": "長押し",
+      "en": " Long Press"
+    },
+    {
+      "id": 106,
+      "ja": "突進斬り",
+      "en": "Rushing slash"
+    },
+    {
+      "id": 107,
+      "ja": "回転斬り",
+      "en": "Rotating Slash"
+    },
+    {
+      "id": 108,
+      "ja": "セイバースラッシュ",
+      "en": "Saber Slash"
+    },
+    {
+      "id": 109,
+      "ja": "フォームチェンジ",
+      "en": "Form Change"
+    },
+    {
+      "id": 110,
+      "ja": "正面に突進を行う。\n\n敵にヒットすると、上空へ飛び上がりなが\nら、炎をまとったフレイムセイバーで敵を\n斬る。",
+      "en": "Perform a lunge forward.\n\nWhen you hit an enemy, you will fly up\ninto the sky. Kill the enemy with\nFlame Saber, which is covered in\nflames. Cut."
+    },
+    {
+      "id": 111,
+      "ja": "炎をまとったフレイムセイバーで、周囲の\n敵を薙ぎ払う。\n\nその後、追加入力で追撃が発生する。",
+      "en": "Flame Saber is engulfed in flames, and\nthe surrounding area is destroyed. mow\ndown the enemy.\n\nAfter that, a follow-up attack will\noccur with additional input."
+    },
+    {
+      "id": 112,
+      "ja": "その場で正面に突きを行う。\n\n敵にヒットすると、フレイムセイバーで\n一刀両断し、発火させる。",
+      "en": "Perform a punch forward on the spot.\n\nWhen you hit an enemy, use Flame\nSaber. Cut it in two and set it on\nfire."
+    },
+    {
+      "id": 113,
+      "ja": "選択したフォームに、フォームチェンジを\n行う。",
+      "en": "Apply form change to selected form\ndo"
+    },
+    {
+      "id": 114,
+      "ja": "",
+      "en": ""
+    },
+    {
+      "id": 115,
+      "ja": "",
+      "en": ""
+    },
+    {
+      "id": 116,
+      "ja": "＋",
+      "en": "+"
+    },
+    {
+      "id": 117,
+      "ja": "長押し",
+      "en": " Long Press"
+    },
+    {
+      "id": 118,
+      "ja": "バーニングパンチ",
+      "en": "Burning Punch"
+    },
+    {
+      "id": 119,
+      "ja": "バーニングクラッシュ",
+      "en": "Burning Crash"
+    },
+    {
+      "id": 120,
+      "ja": "バーニングキック",
+      "en": "Burning kick"
+    },
+    {
+      "id": 121,
+      "ja": "フォームチェンジ",
+      "en": "Form Change"
+    },
+    {
+      "id": 122,
+      "ja": "正拳突きをして、前方の敵を吹き飛ばす。\n\n溜め時間によって、攻撃力と範囲が増加す\nる。",
+      "en": "Perform a punch and blow away the\nenemy in front of you.\n\nAttack power and range increase\ndepending on charging time. Ru."
+    },
+    {
+      "id": 123,
+      "ja": "地面を殴った衝撃波によって、周囲の敵を\n吹き飛ばす。\n\n溜め時間によって、攻撃力と範囲が増加す\nる。",
+      "en": "The shock wave from hitting the ground\nwill destroy surrounding enemies. Blow\naway.\n\nAttack power and range increase\ndepending on charging time. Ru."
+    },
+    {
+      "id": 124,
+      "ja": "その場で飛び上がり、前方へライダー\nキックを行う。\n\n溜め時間によって、攻撃力と範囲が増加す\nる。",
+      "en": "Jump up on the spot and ride forward\nperform a kick.\n\nAttack power and range increase\ndepending on charging time. Ru."
+    },
+    {
+      "id": 125,
+      "ja": "選択したフォームに、フォームチェンジを\n行う。",
+      "en": "Apply form change to selected form\ndo"
+    },
+    {
+      "id": 126,
+      "ja": "",
+      "en": ""
+    },
+    {
+      "id": 127,
+      "ja": "",
+      "en": ""
+    },
+    {
+      "id": 128,
+      "ja": "＋",
+      "en": "+"
+    },
+    {
+      "id": 129,
+      "ja": "",
+      "en": ""
+    },
+    {
+      "id": 130,
+      "ja": "シャイニングクラッシュ",
+      "en": "Shining Crush"
+    },
+    {
+      "id": 131,
+      "ja": "回転斬り",
+      "en": "Rotating Slash"
+    },
+    {
+      "id": 132,
+      "ja": "シャイニングライダーキック",
+      "en": "Shining Rider Kick"
+    },
+    {
+      "id": 133,
+      "ja": "シャイニングライダーキック",
+      "en": "Shining Rider Kick"
+    },
+    {
+      "id": 134,
+      "ja": "シャイニングカリバーを高速で振り回し、\n前方広範囲を連続で斬り刻む。",
+      "en": "Swinging Shining Calibur at high\nspeed, Continuously slash a wide area\nin front of you."
+    },
+    {
+      "id": 135,
+      "ja": "前方へ突進しながらシャイニングカリバー\nを振り回し、敵を連続で斬り刻む。",
+      "en": "Shining Calibur rushes forward Swings\naround and slashes the enemy\ncontinuously."
+    },
+    {
+      "id": 136,
+      "ja": "その場で飛び上がり、前方へライダー\nキックを行う。",
+      "en": "Jump up on the spot and ride forward\nperform a kick."
+    },
+    {
+      "id": 137,
+      "ja": "空中に紋章を２つ出現させ、その場で飛び\n上がり、強烈なライダーキックを叩き込む。",
+      "en": "Make two emblems appear in the air and\nfly on the spot. He goes up and hits a\npowerful rider kick."
+    },
+    {
+      "id": 138,
+      "ja": "",
+      "en": ""
+    },
+    {
+      "id": 139,
+      "ja": "",
+      "en": ""
+    },
+    {
+      "id": 140,
+      "ja": "＋",
+      "en": "+"
+    },
+    {
+      "id": 141,
+      "ja": "",
+      "en": ""
+    },
+    {
+      "id": 142,
+      "ja": "ストライクベント",
+      "en": "Strike Vent"
+    },
+    {
+      "id": 143,
+      "ja": "ガードベント",
+      "en": "Guard Vent"
+    },
+    {
+      "id": 144,
+      "ja": "ファイナルベント",
+      "en": "Final Vent"
+    },
+    {
+      "id": 145,
+      "ja": "アドベント",
+      "en": "Advent"
+    },
+    {
+      "id": 146,
+      "ja": "ドラグレッダーを召喚し、火球を同時に３つ\n前方に吐いて攻撃。\n\nレベルアップすると溜めが可能になり、溜\nめ時間によって、攻撃力と範囲が増加する。",
+      "en": "Summons Dragredder and fires 3\nfireballs at the same time. Attack by\nspitting forward.\n\nAs you level up, you will be able to\ncollect and Attack power and range\nincrease depending on time."
+    },
+    {
+      "id": 147,
+      "ja": "ドラグシールドを両腕に付け、前方に向か\nって突進。突進中は、ガード効果が付加さ\nれる。\n\nまた、突進中にボタン長押しで、突進する\n距離が延びる。",
+      "en": "Attach drag shields to both arms and\nface forward. Rushing forward. While\ncharging, a guard effect is added. It\nwill be done.\n\nAlso, press and hold the button while\ncharging to charge. The distance\nincreases."
+    },
+    {
+      "id": 148,
+      "ja": "ドラグレッダーを召喚し、周囲を攻撃しな\nがら上昇。空中で構えて、ライダーキック\nを行う。",
+      "en": "Summon Dragredder and attack the\nsurrounding area. The sky rises. Set\nup in the air and do a rider kick do."
+    },
+    {
+      "id": 149,
+      "ja": "ドラグレッダーを召喚し、一定時間周囲を\n攻撃。\n\n通常コンボを出しながら召喚する事ができ、\n龍騎のコンボと合わせる事で、広範囲の敵\nを攻撃する事ができる。",
+      "en": "Summons a dragredder and surrounds it\nfor a certain period of time. Attack.\n\nCan be summoned while performing a\nnormal combo, Combined with Ryuki's\ncombo, you can attack a wide range of\nenemies. can attack."
+    },
+    {
+      "id": 150,
+      "ja": "",
+      "en": ""
+    },
+    {
+      "id": 151,
+      "ja": "",
+      "en": ""
+    },
+    {
+      "id": 152,
+      "ja": "＋",
+      "en": "+"
+    },
+    {
+      "id": 153,
+      "ja": "",
+      "en": ""
+    },
+    {
+      "id": 154,
+      "ja": "連続斬り",
+      "en": "Continuous slash"
+    },
+    {
+      "id": 155,
+      "ja": "ドラグバイザーツバイ",
+      "en": "Drag Visor Visor"
+    },
+    {
+      "id": 156,
+      "ja": "回転斬り",
+      "en": "Rotating Slash"
+    },
+    {
+      "id": 157,
+      "ja": "シュートベント",
+      "en": "Chute Vent"
+    },
+    {
+      "id": 158,
+      "ja": "ドラグブレードで周囲の敵を薙ぎ払う。\n追加入力で、最大４回まで攻撃が可能。",
+      "en": "Mow down surrounding enemies with a\ndrag blade. With additional input, you\ncan attack up to 4 times."
+    },
+    {
+      "id": 159,
+      "ja": "左から右にレーザーを撃ち、前方広範囲を\n攻撃。",
+      "en": "Shoot a laser from left to right,\ncovering a wide area in front of you.\nAttack."
+    },
+    {
+      "id": 160,
+      "ja": "力を溜め、その場で回転斬りをして、周囲\nを攻撃。\n溜め時間によって、攻撃力と範囲が増加す\nる。",
+      "en": "Gather up your power and do a spinning\nslash on the spot to attack the\nsurrounding area. attack. Attack power\nand range increase depending on\ncharging time. Ru."
+    },
+    {
+      "id": 161,
+      "ja": "巨大なレーザーを放射して、前方広範囲を\n攻撃する。",
+      "en": "Emit a huge laser to cover a wide area\nin front of you. attack."
+    },
+    {
+      "id": 162,
+      "ja": "",
+      "en": ""
+    },
+    {
+      "id": 163,
+      "ja": "",
+      "en": ""
+    },
+    {
+      "id": 164,
+      "ja": "＋",
+      "en": "+"
+    },
+    {
+      "id": 165,
+      "ja": "長押し",
+      "en": " Long Press"
+    },
+    {
+      "id": 166,
+      "ja": "スパークルカット",
+      "en": "Sparkle Cut"
+    },
+    {
+      "id": 167,
+      "ja": "グランインパクト",
+      "en": "Grand Impact"
+    },
+    {
+      "id": 168,
+      "ja": "クリムゾンスマッシュ",
+      "en": "Crimson Smash"
+    },
+    {
+      "id": 169,
+      "ja": "アクセルフォーム化",
+      "en": "Accel form"
+    },
+    {
+      "id": 170,
+      "ja": "ファイズエッジから放ったエネルギー波で\n敵を拘束。\n\nレベルアップすると、追加入力によって、\n拘束した敵に向かって突進斬りを行う事が\n可能になる。",
+      "en": "With the energy waves emitted from\nFaiz Edge restrain the enemy.\n\nWhen you level up, with additional\ninput, You can perform a lunge slash\ntowards a restrained enemy. It becomes\npossible."
+    },
+    {
+      "id": 171,
+      "ja": "ファイズショットを付けて突進し、パンチ\nを叩き込む。\n\n溜め時間によって、攻撃力と範囲が増加す\nる。",
+      "en": "Charge with Faiz Shot and punch Hit\nit.\n\nAttack power and range increase\ndepending on charging time. Ru."
+    },
+    {
+      "id": 172,
+      "ja": "その場で上昇し、前方にポインターを発射。\n\n敵にヒットすると、そのままライダー\nキックを行う。",
+      "en": "It rises on the spot and fires a\npointer forward.\n\nIf you hit an enemy, you will become a\nrider. perform a kick."
+    },
+    {
+      "id": 173,
+      "ja": "アクセルフォームに、フォームチェンジを\n行う。\n\nフォームチェンジ後は１０秒間だけ超高速\n状態になり、技の性能が変化する。",
+      "en": "Form change to accel form do\n\nSuper fast for 10 seconds after\nchanging form The state changes, and\nthe performance of the technique\nchanges."
+    },
+    {
+      "id": 174,
+      "ja": "",
+      "en": ""
+    },
+    {
+      "id": 175,
+      "ja": "",
+      "en": ""
+    },
+    {
+      "id": 176,
+      "ja": "＋",
+      "en": "+"
+    },
+    {
+      "id": 177,
+      "ja": "アクセルスパークルカット",
+      "en": "Axel Sparkle Cut"
+    },
+    {
+      "id": 178,
+      "ja": "アクセルグランインパクト",
+      "en": "Accelerator Grand Impact"
+    },
+    {
+      "id": 179,
+      "ja": "アクセルクリムゾンスマッシュ",
+      "en": "Accel Crimson Smash"
+    },
+    {
+      "id": 180,
+      "ja": "前方に突進突きを行う。\n\nレベルアップすると、追加入力によって、\n２段斬り、上段蹴りを出す事が可能。",
+      "en": "Perform a lunge forward.\n\nWhen you level up, with additional\ninput, It is possible to perform a\ntwo-stage slash and an upper-stage\nkick."
+    },
+    {
+      "id": 181,
+      "ja": "ファイズショットを付けて突進し、パンチ\nを連続で叩き込む。\n\n溜め時間によって、攻撃力と範囲が増加す\nる。",
+      "en": "Charge with Faiz Shot and punch Hit\ncontinuously.\n\nAttack power and range increase\ndepending on charging time. Ru."
+    },
+    {
+      "id": 182,
+      "ja": "その場で上昇し、前方にポインターを発射。\n\n敵にヒットすると、連続でライダーキック\nを行う。",
+      "en": "It rises on the spot and fires a\npointer forward.\n\nIf you hit an enemy, you will receive\na continuous rider kick. do."
+    },
+    {
+      "id": 183,
+      "ja": "",
+      "en": ""
+    },
+    {
+      "id": 184,
+      "ja": "",
+      "en": ""
+    },
+    {
+      "id": 185,
+      "ja": "＋",
+      "en": "+"
+    },
+    {
+      "id": 186,
+      "ja": "",
+      "en": ""
+    },
+    {
+      "id": 187,
+      "ja": "ブラッディ・キャノン",
+      "en": "Bloody Cannon"
+    },
+    {
+      "id": 188,
+      "ja": "フォトンバスター",
+      "en": "Photon Buster"
+    },
+    {
+      "id": 189,
+      "ja": "フォトンブレイカー",
+      "en": "Photon Breaker"
+    },
+    {
+      "id": 190,
+      "ja": "超強化クリムゾンスマッシュ",
+      "en": "Super Enhanced Crimson Smash"
+    },
+    {
+      "id": 191,
+      "ja": "両肩から光弾を２発連続で発射する。\n\n追加入力で、最大３回まで攻撃が可能。",
+      "en": "Fires two light bullets in succession\nfrom both shoulders.\n\nWith additional input, you can attack\nup to 3 times."
+    },
+    {
+      "id": 192,
+      "ja": "正面に向かって、敵を貫通する強力な光弾\nを発射する。\n\n溜め時間によって、攻撃力と範囲が増加す\nる。",
+      "en": "A powerful light bullet that pierces\nthe enemy towards the front. fire.\n\nAttack power and range increase\ndepending on charging time. Ru."
+    },
+    {
+      "id": 193,
+      "ja": "その場で上昇し、空中から地上に向かって\n突進しつつファイズブラスターで敵を両断\nする。",
+      "en": "Rise on the spot and head from the air\nto the ground Charge and cut the enemy\nin half with Faiz Blaster I will."
+    },
+    {
+      "id": 194,
+      "ja": "その場で上昇し、急降下しつつライダー\nキックを行う。\n\n敵にヒットすると、フォトンブラッドで\n周囲ごと攻撃。",
+      "en": "The rider rises on the spot and\ndescends rapidly. perform a kick.\n\nWhen you hit an enemy, you will\nreceive photon blood. Attack all\naround."
+    },
+    {
+      "id": 195,
+      "ja": "",
+      "en": ""
+    },
+    {
+      "id": 196,
+      "ja": "",
+      "en": ""
+    },
+    {
+      "id": 197,
+      "ja": "＋",
+      "en": "+"
+    },
+    {
+      "id": 198,
+      "ja": "長押し",
+      "en": " Long Press"
+    },
+    {
+      "id": 199,
+      "ja": "長押し",
+      "en": " Long Press"
+    },
+    {
+      "id": 200,
+      "ja": "長押し",
+      "en": " Long Press"
+    },
+    {
+      "id": 201,
+      "ja": "長押し",
+      "en": " Long Press"
+    },
+    {
+      "id": 202,
+      "ja": "長押し",
+      "en": " Long Press"
+    },
+    {
+      "id": 203,
+      "ja": "長押し",
+      "en": " Long Press"
+    },
+    {
+      "id": 204,
+      "ja": "長押し",
+      "en": " Long Press"
+    },
+    {
+      "id": 205,
+      "ja": "長押し",
+      "en": " Long Press"
+    },
+    {
+      "id": 206,
+      "ja": "長押し",
+      "en": " Long Press"
+    },
+    {
+      "id": 207,
+      "ja": "長押し",
+      "en": " Long Press"
+    },
+    {
+      "id": 208,
+      "ja": "突進突き",
+      "en": "Lunge Thrust"
+    },
+    {
+      "id": 209,
+      "ja": "連続斬り",
+      "en": "Continuous slash"
+    },
+    {
+      "id": 210,
+      "ja": "回転斬り",
+      "en": "Rotating Slash"
+    },
+    {
+      "id": 211,
+      "ja": "リザードスラッシュ",
+      "en": "Slash Lizard"
+    },
+    {
+      "id": 212,
+      "ja": "ライオンビート",
+      "en": "Beat Lion"
+    },
+    {
+      "id": 213,
+      "ja": "ボアタックル",
+      "en": "Tackle Boar"
+    },
+    {
+      "id": 214,
+      "ja": "ローカストキック",
+      "en": "Kick Locust"
+    },
+    {
+      "id": 215,
+      "ja": "ディアーサンダー",
+      "en": "Thunder Deer"
+    },
+    {
+      "id": 216,
+      "ja": "トリロバイトメタル",
+      "en": "Metal Trilobite"
+    },
+    {
+      "id": 217,
+      "ja": "ジャックフォーム",
+      "en": "Jack Form"
+    },
+    {
+      "id": 218,
+      "ja": "ライトニングスラッシュ",
+      "en": "Lightning Slash"
+    },
+    {
+      "id": 219,
+      "ja": "ライトニングブラスト",
+      "en": "Lightning Blast"
+    },
+    {
+      "id": 220,
+      "ja": "ライトニングソニック",
+      "en": "Lightning Sonic"
+    },
+    {
+      "id": 221,
+      "ja": "前方に突進突きを行う。\n\nボタンを押し続けると、突進した後に回転\n斬りを行う。",
+      "en": "Perform a lunge forward.\n\nIf you hold down the button, it will\nrotate after lunging. Perform a slash."
+    },
+    {
+      "id": 222,
+      "ja": "その場で素早く、連続水平斬りを行う。\n\n追加入力で、攻撃回数が増加する。",
+      "en": "Quickly perform continuous horizontal\nslashes on the spot.\n\nAdditional input increases the number\nof attacks."
+    },
+    {
+      "id": 223,
+      "ja": "その場で力を溜め、回転斬りで周囲の敵を\n薙ぎ払う。\n\n溜め時間によって、攻撃力と範囲が増加す\nる。",
+      "en": "Gather up your power on the spot and\nuse a rotating slash to attack\nsurrounding enemies. Scrape away.\n\nAttack power and range increase\ndepending on charging time. Ru."
+    },
+    {
+      "id": 224,
+      "ja": "一定時間、ブレイラウザーの攻撃範囲を\n増加させる。\n\nＡＰを消費して発動。",
+      "en": "For a certain period of time,\nBrairauser's attack range will be\nincreased. Increase.\n\nActivates by consuming AP."
+    },
+    {
+      "id": 225,
+      "ja": "前方へ向かって、ガードクラッシュ効果の\nある強力なパンチを放つ。\n\nＡＰを消費して発動。",
+      "en": "Guard crush effect towards the front.\nThrow a powerful punch.\n\nActivates by consuming AP."
+    },
+    {
+      "id": 226,
+      "ja": "前方へ向かって、高速で突進攻撃を行う。\n\nＡＰを消費して発動。",
+      "en": "Performs a high-speed lunge attack\ntowards the front.\n\nActivates by consuming AP."
+    },
+    {
+      "id": 227,
+      "ja": "その場で上昇し、急降下しつつライダー\nキックを行う。\n\nＡＰを消費して発動。",
+      "en": "The rider rises on the spot and\ndescends rapidly. perform a kick.\n\nActivates by consuming AP."
+    },
+    {
+      "id": 228,
+      "ja": "前方へ向かって、強力な電撃を放出する。\n\nＡＰを消費して発動。",
+      "en": "Releases a powerful electric shock\ntowards the front.\n\nActivates by consuming AP."
+    },
+    {
+      "id": 229,
+      "ja": "衝撃波で周囲を攻撃すると共に、一定時間\n身体を硬質化する。\n\nＡＰを消費して発動。",
+      "en": "Attacks the surrounding area with a\nshock wave and attacks for a certain\nperiod of time. hardens the body.\n\nActivates by consuming AP."
+    },
+    {
+      "id": 230,
+      "ja": "ジャックフォームに、フォームチェンジを\n行う。\n\nＡＰを消費して発動。",
+      "en": "Form change to Jack form\ndo\n\nActivates by consuming AP."
+    },
+    {
+      "id": 231,
+      "ja": "その場で上昇し、強力な急降下斬りを放つ。\n\nＡＰを消費して発動。",
+      "en": "Rise up on the spot and unleash a\npowerful swooping slash.\n\nActivates by consuming AP."
+    },
+    {
+      "id": 232,
+      "ja": "その場で上昇し、雷を帯びたライダー\nキックを行う。\n\nＡＰを消費して発動。",
+      "en": "Rider rising on the spot and charged\nwith thunder perform a kick.\n\nActivates by consuming AP."
+    },
+    {
+      "id": 233,
+      "ja": "突進して敵をまとめた後、そのまま上昇し\n雷を帯びたライダーキックを行う。\n\nＡＰを消費して発動。",
+      "en": "Rush forward and collect the enemies,\nthen continue to rise. Performs a\nlightning rider kick.\n\nActivates by consuming AP."
+    },
+    {
+      "id": 234,
+      "ja": "",
+      "en": ""
+    },
+    {
+      "id": 235,
+      "ja": "",
+      "en": ""
+    },
+    {
+      "id": 236,
+      "ja": "＋",
+      "en": "+"
+    },
+    {
+      "id": 237,
+      "ja": "",
+      "en": ""
+    },
+    {
+      "id": 238,
+      "ja": "ストレートフラッシュ",
+      "en": "Straight Flush"
+    },
+    {
+      "id": 239,
+      "ja": "キングパンチ",
+      "en": "King Punch"
+    },
+    {
+      "id": 240,
+      "ja": "フォーカード",
+      "en": "Four Of A Kind"
+    },
+    {
+      "id": 241,
+      "ja": "ロイヤルストレートフラッシュ",
+      "en": "Royal Straight Flush"
+    },
+    {
+      "id": 242,
+      "ja": "キングラウザーとブレイラウザーを両手に\n持ち、Ｘ字状に、前方広範囲を斬り裂く。",
+      "en": "King Rouser and Bray Rouser in both\nhands Hold it and slash a wide area in\nfront of you in an X-shape."
+    },
+    {
+      "id": 243,
+      "ja": "前方へ向かって、ガードクラッシュ効果の\nある強力なパンチを放つ。",
+      "en": "Guard crush effect towards the front.\nThrow a powerful punch."
+    },
+    {
+      "id": 244,
+      "ja": "前方へ向かって突進しながら、カードの力\nを乗せたキングラウザーで力強く薙ぎ払う。",
+      "en": "While charging forward, the power of\nthe card It powerfully mows down with\na King Rouser carrying a."
+    },
+    {
+      "id": 245,
+      "ja": "目の前に５枚のカードを召喚し、カードを\n突き破るように、前方へ向かって超巨大な\nレーザーを放出する。",
+      "en": "Summon 5 cards in front of you and\nplay the cards. As if breaking\nthrough, a super huge Emits a laser."
+    },
+    {
+      "id": 246,
+      "ja": "",
+      "en": ""
+    },
+    {
+      "id": 247,
+      "ja": "",
+      "en": ""
+    },
+    {
+      "id": 248,
+      "ja": "→途中で放す",
+      "en": "→Release halfway"
+    },
+    {
+      "id": 249,
+      "ja": "→敵にヒット",
+      "en": " → Hit enemy"
+    },
+    {
+      "id": 250,
+      "ja": "→着地",
+      "en": " → Landing"
+    },
+    {
+      "id": 251,
+      "ja": "＋",
+      "en": "+"
+    },
+    {
+      "id": 252,
+      "ja": "＋→",
+      "en": "＋→"
+    },
+    {
+      "id": 253,
+      "ja": "＋→",
+      "en": "＋→"
+    },
+    {
+      "id": 254,
+      "ja": "＋→",
+      "en": "＋→"
+    },
+    {
+      "id": 255,
+      "ja": "長押し",
+      "en": " Long Press"
+    },
+    {
+      "id": 256,
+      "ja": "",
+      "en": ""
+    },
+    {
+      "id": 257,
+      "ja": "ジャンプ中",
+      "en": "Jumping"
+    },
+    {
+      "id": 258,
+      "ja": "長押し",
+      "en": " Long Press"
+    },
+    {
+      "id": 259,
+      "ja": "烈火弾",
+      "en": "Reccadan"
+    },
+    {
+      "id": 260,
+      "ja": "回転突進",
+      "en": "Rotating Lunge"
+    },
+    {
+      "id": 261,
+      "ja": "鬼火",
+      "en": "Onibi"
+    },
+    {
+      "id": 262,
+      "ja": "音撃打　火炎連打の型",
+      "en": "Sound attack: Flame continuous attack\ntype"
+    },
+    {
+      "id": 263,
+      "ja": "叩きつけ",
+      "en": "Slap"
+    },
+    {
+      "id": 264,
+      "ja": "音撃打　始動",
+      "en": "Sound attack start"
+    },
+    {
+      "id": 265,
+      "ja": "音撃打　火炎連打の型",
+      "en": "Sound attack: Flame continuous attack\ntype"
+    },
+    {
+      "id": 266,
+      "ja": "音撃打　猛火怒涛の型",
+      "en": "Sound attack: raging fire type"
+    },
+    {
+      "id": 267,
+      "ja": "音撃打　一気火勢の型",
+      "en": "Sound attack, one fire force type"
+    },
+    {
+      "id": 268,
+      "ja": "音撃鼓",
+      "en": "Sound Drum"
+    },
+    {
+      "id": 269,
+      "ja": "ジャンプキャンセル",
+      "en": "Jump Cancel"
+    },
+    {
+      "id": 270,
+      "ja": "滑空",
+      "en": "Gliding"
+    },
+    {
+      "id": 271,
+      "ja": "紅変化",
+      "en": "Red Change"
+    },
+    {
+      "id": 272,
+      "ja": "前方に火球を飛ばす。\n\n追加入力で、火球を飛ばす数が増える。",
+      "en": "Throws a fireball forward.\n\nAdditional input increases the number\nof fireballs thrown."
+    },
+    {
+      "id": 273,
+      "ja": "その場で軽くジャンプし、回転しながら\n前方へ突進する。\n\n突進した後は、技が派生する。",
+      "en": "Jump lightly on the spot and rotate\nwhile Rush forward.\n\nAfter charging, the technique will be\nderived."
+    },
+    {
+      "id": 274,
+      "ja": "空中で回転を止め、地上に向かって口から\n紫色の炎を噴射する。",
+      "en": "Stop spinning in the air and shoot\nfrom your mouth toward the ground.\nSprays purple flame."
+    },
+    {
+      "id": 275,
+      "ja": "敵の上にまたがって、左右の音撃棒で交互\nに敵を叩く。\n\n周囲の敵も、同時に攻撃。",
+      "en": "Straddle over the enemy and alternate\nwith the left and right sound sticks.\nhit the enemy.\n\nSurrounding enemies also attack at the\nsame time."
+    },
+    {
+      "id": 276,
+      "ja": "地面を叩いて地震を起こし、周囲の敵を\n攻撃する。",
+      "en": "Strike the ground to create an\nearthquake and destroy surrounding\nenemies. attack."
+    },
+    {
+      "id": 277,
+      "ja": "正面に、音撃鼓を展開する。\n\nその後、各ボタンを押す事で、対応する技\nが発生する。",
+      "en": "A sound drum is deployed in front.\n\nAfter that, by pressing each button,\nyou can use the corresponding\ntechnique. occurs."
+    },
+    {
+      "id": 278,
+      "ja": "怒涛の連打で、正面の敵に大ダメージを与\nえる。\n\nボタン連打で攻撃回数が増加する。",
+      "en": "Deals heavy damage to the enemy in\nfront of you with a series of furious\nattacks. I can do it.\n\nThe number of attacks increases by\npressing the button repeatedly."
+    },
+    {
+      "id": 279,
+      "ja": "一定のリズムで叩き、周囲の敵にダメージ\nを与える。\n\nボタン連打で攻撃回数が増加する。",
+      "en": "Strike with a certain rhythm to damage\nsurrounding enemies give.\n\nThe number of attacks increases by\npressing the button repeatedly."
+    },
+    {
+      "id": 280,
+      "ja": "激しい連打で正面の敵を攻撃し、その後、\n後方へ飛ばして爆発させる。\n\nボタン連打で攻撃回数が増加する。",
+      "en": "Attacks the enemy in front with a\nseries of intense attacks, then It\nflies backwards and explodes.\n\nThe number of attacks increases by\npressing the button repeatedly."
+    },
+    {
+      "id": 281,
+      "ja": "正面に、音撃鼓を展開させる。\n\nその後、技をキャンセルして音撃打に繋ぐ\nと、音撃打の攻撃力が増加する。",
+      "en": "Deploy the sound drum in front.\n\nAfter that, cancel the technique and\nconnect it to the sound attack. , the\nattack power of the sound attack\nincreases."
+    },
+    {
+      "id": 282,
+      "ja": "各技の硬直時間中にジャンプをする事で、\n硬直時間をキャンセルする事ができる。",
+      "en": "By jumping during the recovery time of\neach technique, Recovery time can be\ncanceled."
+    },
+    {
+      "id": 283,
+      "ja": "ボタンを押している間、空中を滑るように\n前方へ飛行する。",
+      "en": "Glide through the air while holding\ndown the button. Fly forward."
+    },
+    {
+      "id": 284,
+      "ja": "炎をまとい、響鬼紅にフォームチェンジす\nる。",
+      "en": "Cloaked in flames, it changes its form\nto Hibiki Kurenai. Ru."
+    },
+    {
+      "id": 285,
+      "ja": "",
+      "en": ""
+    },
+    {
+      "id": 286,
+      "ja": "",
+      "en": ""
+    },
+    {
+      "id": 287,
+      "ja": "→途中で放す",
+      "en": "→Release halfway"
+    },
+    {
+      "id": 288,
+      "ja": "→敵にヒット",
+      "en": " → Hit enemy"
+    },
+    {
+      "id": 289,
+      "ja": "→着地",
+      "en": " → Landing"
+    },
+    {
+      "id": 290,
+      "ja": "＋",
+      "en": "+"
+    },
+    {
+      "id": 291,
+      "ja": "＋→",
+      "en": "＋→"
+    },
+    {
+      "id": 292,
+      "ja": "＋→",
+      "en": "＋→"
+    },
+    {
+      "id": 293,
+      "ja": "＋→",
+      "en": "＋→"
+    },
+    {
+      "id": 294,
+      "ja": "長押し",
+      "en": " Long Press"
+    },
+    {
+      "id": 295,
+      "ja": "",
+      "en": ""
+    },
+    {
+      "id": 296,
+      "ja": "ジャンプ中",
+      "en": "Jumping"
+    },
+    {
+      "id": 297,
+      "ja": "長押し",
+      "en": " Long Press"
+    },
+    {
+      "id": 298,
+      "ja": "烈火弾",
+      "en": "Reccadan"
+    },
+    {
+      "id": 299,
+      "ja": "回転突進",
+      "en": "Rotating Lunge"
+    },
+    {
+      "id": 300,
+      "ja": "鬼火",
+      "en": "Onibi"
+    },
+    {
+      "id": 301,
+      "ja": "音撃打　火炎連打の型",
+      "en": "Sound attack: Flame continuous attack\ntype"
+    },
+    {
+      "id": 302,
+      "ja": "叩きつけ",
+      "en": "Slap"
+    },
+    {
+      "id": 303,
+      "ja": "音撃打　始動",
+      "en": "Sound attack start"
+    },
+    {
+      "id": 304,
+      "ja": "音撃打　火炎連打の型",
+      "en": "Sound attack: Flame continuous attack\ntype"
+    },
+    {
+      "id": 305,
+      "ja": "音撃打　猛火怒涛の型",
+      "en": "Sound attack: raging fire type"
+    },
+    {
+      "id": 306,
+      "ja": "音撃打　一気火勢の型",
+      "en": "Sound attack, one fire force type"
+    },
+    {
+      "id": 307,
+      "ja": "音撃鼓",
+      "en": "Sound Drum"
+    },
+    {
+      "id": 308,
+      "ja": "ジャンプキャンセル",
+      "en": "Jump Cancel"
+    },
+    {
+      "id": 309,
+      "ja": "滑空",
+      "en": "Gliding"
+    },
+    {
+      "id": 310,
+      "ja": "紅変化",
+      "en": "Red Change"
+    },
+    {
+      "id": 311,
+      "ja": "前方に火球を飛ばす。\n\n追加入力で、火球を飛ばす数が増える。",
+      "en": "Throws a fireball forward.\n\nAdditional input increases the number\nof fireballs thrown."
+    },
+    {
+      "id": 312,
+      "ja": "その場で軽くジャンプし、回転しながら\n前方へ突進する。\n\n突進した後は、技が派生する。",
+      "en": "Jump lightly on the spot and rotate\nwhile Rush forward.\n\nAfter charging, the technique will be\nderived."
+    },
+    {
+      "id": 313,
+      "ja": "空中で回転を止め、地上に向かって口から\n紫色の炎を噴射する。",
+      "en": "Stop spinning in the air and shoot\nfrom your mouth toward the ground.\nSprays purple flame."
+    },
+    {
+      "id": 314,
+      "ja": "敵の上にまたがって、左右の音撃棒で交互\nに敵を叩く。\n\n周囲の敵も、同時に攻撃。",
+      "en": "Straddle over the enemy and alternate\nwith the left and right sound sticks.\nhit the enemy.\n\nSurrounding enemies also attack at the\nsame time."
+    },
+    {
+      "id": 315,
+      "ja": "地面を叩いて地震を起こし、周囲の敵を\n攻撃する。",
+      "en": "Strike the ground to create an\nearthquake and destroy surrounding\nenemies. attack."
+    },
+    {
+      "id": 316,
+      "ja": "正面に、音撃鼓を展開する。\n\nその後、各ボタンを押す事で、対応する技\nが発生する。",
+      "en": "A sound drum is deployed in front.\n\nAfter that, by pressing each button,\nyou can use the corresponding\ntechnique. occurs."
+    },
+    {
+      "id": 317,
+      "ja": "怒涛の連打で、正面の敵に大ダメージを与\nえる。\n\nボタン連打で攻撃回数が増加する。",
+      "en": "Deals heavy damage to the enemy in\nfront of you with a series of furious\nattacks. I can do it.\n\nThe number of attacks increases by\npressing the button repeatedly."
+    },
+    {
+      "id": 318,
+      "ja": "一定のリズムで叩き、周囲の敵にダメージ\nを与える。\n\nボタン連打で攻撃回数が増加する。",
+      "en": "Strike with a certain rhythm to damage\nsurrounding enemies give.\n\nThe number of attacks increases by\npressing the button repeatedly."
+    },
+    {
+      "id": 319,
+      "ja": "激しい連打で正面の敵を攻撃し、その後、\n後方へ飛ばして爆発させる。\n\nボタン連打で攻撃回数が増加する。",
+      "en": "Attacks the enemy in front with a\nseries of intense attacks, then It\nflies backwards and explodes.\n\nThe number of attacks increases by\npressing the button repeatedly."
+    },
+    {
+      "id": 320,
+      "ja": "正面に、音撃鼓を展開させる。\n\nその後、技をキャンセルして音撃打に繋ぐ\nと、音撃打の攻撃力が増加する。",
+      "en": "Deploy the sound drum in front.\n\nAfter that, cancel the technique and\nconnect it to the sound attack. , the\nattack power of the sound attack\nincreases."
+    },
+    {
+      "id": 321,
+      "ja": "各技の硬直時間中にジャンプをする事で、\n硬直時間をキャンセルする事ができる。",
+      "en": "By jumping during the recovery time of\neach technique, Recovery time can be\ncanceled."
+    },
+    {
+      "id": 322,
+      "ja": "ボタンを押している間、空中を滑るように\n前方へ飛行する。",
+      "en": "Glide through the air while holding\ndown the button. Fly forward."
+    },
+    {
+      "id": 323,
+      "ja": "炎をまとい、響鬼紅にフォームチェンジす\nる。",
+      "en": "Cloaked in flames, it changes its form\nto Hibiki Kurenai. Ru."
+    },
+    {
+      "id": 324,
+      "ja": "",
+      "en": ""
+    },
+    {
+      "id": 325,
+      "ja": "",
+      "en": ""
+    },
+    {
+      "id": 326,
+      "ja": "→途中で放す",
+      "en": "→Release halfway"
+    },
+    {
+      "id": 327,
+      "ja": "→敵にヒット",
+      "en": " → Hit enemy"
+    },
+    {
+      "id": 328,
+      "ja": "→着地",
+      "en": " → Landing"
+    },
+    {
+      "id": 329,
+      "ja": "＋",
+      "en": "+"
+    },
+    {
+      "id": 330,
+      "ja": "＋→",
+      "en": "＋→"
+    },
+    {
+      "id": 331,
+      "ja": "＋→",
+      "en": "＋→"
+    },
+    {
+      "id": 332,
+      "ja": "＋→",
+      "en": "＋→"
+    },
+    {
+      "id": 333,
+      "ja": "",
+      "en": ""
+    },
+    {
+      "id": 334,
+      "ja": "ジャンプ中",
+      "en": "Jumping"
+    },
+    {
+      "id": 335,
+      "ja": "",
+      "en": ""
+    },
+    {
+      "id": 336,
+      "ja": "烈火弾",
+      "en": "Reccadan"
+    },
+    {
+      "id": 337,
+      "ja": "回転突進",
+      "en": "Rotating Lunge"
+    },
+    {
+      "id": 338,
+      "ja": "鬼火",
+      "en": "Onibi"
+    },
+    {
+      "id": 339,
+      "ja": "音撃打　火炎連打の型",
+      "en": "Sound attack: Flame continuous attack\ntype"
+    },
+    {
+      "id": 340,
+      "ja": "叩きつけ",
+      "en": "Slap"
+    },
+    {
+      "id": 341,
+      "ja": "音撃打　始動",
+      "en": "Sound attack start"
+    },
+    {
+      "id": 342,
+      "ja": "音撃打　火炎連打の型",
+      "en": "Sound attack: Flame continuous attack\ntype"
+    },
+    {
+      "id": 343,
+      "ja": "音撃打　猛火怒涛の型",
+      "en": "Sound attack: raging fire type"
+    },
+    {
+      "id": 344,
+      "ja": "音撃打　一気火勢の型",
+      "en": "Sound attack, one fire force type"
+    },
+    {
+      "id": 345,
+      "ja": "ジャンプキャンセル",
+      "en": "Jump Cancel"
+    },
+    {
+      "id": 346,
+      "ja": "滑空",
+      "en": "Gliding"
+    },
+    {
+      "id": 347,
+      "ja": "鬼神覚声",
+      "en": "Demon Voice"
+    },
+    {
+      "id": 348,
+      "ja": "前方に火球を飛ばす。\n\n追加入力で、火球を飛ばす数が増える。",
+      "en": "Throws a fireball forward.\n\nAdditional input increases the number\nof fireballs thrown."
+    },
+    {
+      "id": 349,
+      "ja": "その場で軽くジャンプし、回転しながら\n前方へ突進する。\n\n突進した後は、技が派生する。",
+      "en": "Jump lightly on the spot and rotate\nwhile Rush forward.\n\nAfter charging, the technique will be\nderived."
+    },
+    {
+      "id": 350,
+      "ja": "空中で回転を止め、地上に向かって口から\n紫色の炎を噴射する。",
+      "en": "Stop spinning in the air and shoot\nfrom your mouth toward the ground.\nSprays purple flame."
+    },
+    {
+      "id": 351,
+      "ja": "敵の上にまたがって、左右の音撃棒で交互\nに敵を叩く。\n\n周囲の敵も、同時に攻撃。",
+      "en": "Straddle over the enemy and alternate\nwith the left and right sound sticks.\nhit the enemy.\n\nSurrounding enemies also attack at the\nsame time."
+    },
+    {
+      "id": 352,
+      "ja": "地面を叩いて地震を起こし、周囲の敵を\n攻撃する。",
+      "en": "Strike the ground to create an\nearthquake and destroy surrounding\nenemies. attack."
+    },
+    {
+      "id": 353,
+      "ja": "正面に、音撃鼓を展開する。\n\nその後、各ボタンを押す事で、対応する技\nが発生する。",
+      "en": "A sound drum is deployed in front.\n\nAfter that, by pressing each button,\nyou can use the corresponding\ntechnique. occurs."
+    },
+    {
+      "id": 354,
+      "ja": "怒涛の連打で、正面の敵に大ダメージを与\nえる。\n\nボタン連打で攻撃回数が増加する。",
+      "en": "Deals heavy damage to the enemy in\nfront of you with a series of furious\nattacks. I can do it.\n\nThe number of attacks increases by\npressing the button repeatedly."
+    },
+    {
+      "id": 355,
+      "ja": "一定のリズムで叩き、周囲の敵にダメージ\nを与える。\n\nボタン連打で攻撃回数が増加する。",
+      "en": "Strike with a certain rhythm to damage\nsurrounding enemies give.\n\nThe number of attacks increases by\npressing the button repeatedly."
+    },
+    {
+      "id": 356,
+      "ja": "激しい連打で正面の敵を攻撃し、その後、\n後方へ飛ばして爆発させる。\n\nボタン連打で攻撃回数が増加する。",
+      "en": "Attacks the enemy in front with a\nseries of intense attacks, then It\nflies backwards and explodes.\n\nThe number of attacks increases by\npressing the button repeatedly."
+    },
+    {
+      "id": 357,
+      "ja": "各技の硬直時間中にジャンプをする事で、\n硬直時間をキャンセルする事ができる。",
+      "en": "By jumping during the recovery time of\neach technique, Recovery time can be\ncanceled."
+    },
+    {
+      "id": 358,
+      "ja": "ボタンを押している間、空中を滑るように\n前方へ飛行する。",
+      "en": "Glide through the air while holding\ndown the button. Fly forward."
+    },
+    {
+      "id": 359,
+      "ja": "声を清めの音に変換、増幅させ、前方に向\nかって三日月型の斬撃を飛ばし、広範囲の\n敵を両断する。",
+      "en": "Convert your voice into a cleansing\nsound, amplify it, and direct it\nforward. He used to send a\ncrescent-shaped slash and cover a wide\nrange. Cut the enemy in half."
+    },
+    {
+      "id": 360,
+      "ja": "",
+      "en": ""
+    },
+    {
+      "id": 361,
+      "ja": "",
+      "en": ""
+    },
+    {
+      "id": 362,
+      "ja": "＋",
+      "en": "+"
+    },
+    {
+      "id": 363,
+      "ja": "長押し",
+      "en": " Long Press"
+    },
+    {
+      "id": 364,
+      "ja": "クロックアップ",
+      "en": "Clock Up"
+    },
+    {
+      "id": 365,
+      "ja": "アバランチスラッシュ",
+      "en": "Avalanche Slash"
+    },
+    {
+      "id": 366,
+      "ja": "ライダーキック",
+      "en": "Rider Kick"
+    },
+    {
+      "id": 367,
+      "ja": "プットオン",
+      "en": "Put On"
+    },
+    {
+      "id": 368,
+      "ja": "クロックアップで超高速状態に入りつつ、\n突進突きを行う。その後、敵にダメージを\n与え続けると、超高速状態が継続する。\n\nレベルアップすると、追加入力によって\n追撃が発生する。",
+      "en": "While entering a super high speed\nstate by clocking up, Perform a lunge\nthrust. Then damage the enemy If you\nkeep giving it, the super high speed\nstate will continue.\n\nAs you level up, additional input will\nA chase occurs."
+    },
+    {
+      "id": 369,
+      "ja": "一瞬で前方広範囲を移動し、嵐のように\n斬撃を繰り出す。\n\n溜め時間によって攻撃回数、範囲が増加す\nる。また、レベルアップすると、追加入力\nによって追撃が発生する。",
+      "en": "In an instant, it moves across a wide\narea in front of you, like a storm.\nUnleash a slashing attack.\n\nThe number of attacks and range\nincrease depending on the charging\ntime. Ru. Also, when you level up,\nadditional input A pursuit occurs."
+    },
+    {
+      "id": 370,
+      "ja": "ベルトのスイッチ・フルスロットルを１回\n押す。\n\n４回押すと、その場で超強力なライダー\nキックを放つ。",
+      "en": "Belt switch/full throttle once Push.\n\nPress 4 times to instantly become a\nsuper powerful rider Throw a kick."
+    },
+    {
+      "id": 371,
+      "ja": "マスクドアーマーを再構成し、マスクド\nフォームに変身。\n\nマスクドフォームになると、防御力が\nアップする。",
+      "en": "Reconstitute the masked armor, masked\nTransform into form.\n\nWhen in masked form, defense power\nincreases Up."
+    },
+    {
+      "id": 372,
+      "ja": "",
+      "en": ""
+    },
+    {
+      "id": 373,
+      "ja": "",
+      "en": ""
+    },
+    {
+      "id": 374,
+      "ja": "＋",
+      "en": "+"
+    },
+    {
+      "id": 375,
+      "ja": "長押し",
+      "en": " Long Press"
+    },
+    {
+      "id": 376,
+      "ja": "アバランチシュート",
+      "en": "Avalanche Shoot"
+    },
+    {
+      "id": 377,
+      "ja": "連続斬り",
+      "en": "Continuous slash"
+    },
+    {
+      "id": 378,
+      "ja": "アバランチブレイク",
+      "en": "Avalanche Break"
+    },
+    {
+      "id": 379,
+      "ja": "キャストオフ",
+      "en": "Cast Off"
+    },
+    {
+      "id": 380,
+      "ja": "正面に向かって、前進しつつ光弾を発射。\n\n追加入力で、継続して発射が可能。",
+      "en": "Fire a light bullet towards the front\nwhile moving forward.\n\nContinuous firing is possible with\nadditional input."
+    },
+    {
+      "id": 381,
+      "ja": "カブトクナイガンを振り回し、周囲の敵を\n薙ぎ払う。\n\nレベルアップすると、追加入力によって、\n最大４回まで攻撃が可能になる。",
+      "en": "Swing around the Kabutokunaigan and\nattack surrounding enemies. Scrape\naway.\n\nWhen you level up, with additional\ninput, You can attack up to 4 times."
+    },
+    {
+      "id": 382,
+      "ja": "カブトクナイガンを構え、正面に力強く振\nり下ろす。",
+      "en": "He held up his Kabutokunaigan and\nswung it forcefully in front of him.\nTake it down."
+    },
+    {
+      "id": 383,
+      "ja": "マスクドアーマーを弾き飛ばし、ライダー\nフォームに変身。\n\n同時に、飛散したパーツで周囲を攻撃する。",
+      "en": "Rider bounces off the masked armor\nTransform into form.\n\nAt the same time, attack the\nsurrounding area with scattered parts."
+    },
+    {
+      "id": 384,
+      "ja": "",
+      "en": ""
+    },
+    {
+      "id": 385,
+      "ja": "",
+      "en": ""
+    },
+    {
+      "id": 386,
+      "ja": "＋",
+      "en": "+"
+    },
+    {
+      "id": 387,
+      "ja": "",
+      "en": ""
+    },
+    {
+      "id": 388,
+      "ja": "ハイパーブレイド",
+      "en": "Hyper Blade"
+    },
+    {
+      "id": 389,
+      "ja": "ハイパーシューティング",
+      "en": "Hyper Shooting"
+    },
+    {
+      "id": 390,
+      "ja": "マキシマムハイパータイフーン",
+      "en": "Maximum Hyper Typhoon"
+    },
+    {
+      "id": 391,
+      "ja": "マキシマムハイパーサイクロン",
+      "en": "Maximum Hyper Cyclone"
+    },
+    {
+      "id": 392,
+      "ja": "パーフェクトゼクターで周囲を薙ぎ払う。\n\n追加入力で、最大３回まで攻撃が可能。",
+      "en": "Mow down the surrounding area with\nPerfect Zecter.\n\nWith additional input, you can attack\nup to 3 times."
+    },
+    {
+      "id": 393,
+      "ja": "正面に高威力の光弾を発射。\n\n光弾は、一定距離進むと拡散し、広範囲に\n広がって飛んでいく。",
+      "en": "Fires a powerful light bullet in front\nof you.\n\nWhen the light bullet travels a\ncertain distance, it spreads and\nspreads over a wide area. It spreads\nand flies away."
+    },
+    {
+      "id": 394,
+      "ja": "正面に突進し、巨大な刃で敵を一刀両断す\nる。\n\n溜め時間によって、攻撃力と範囲が増加す\nる。",
+      "en": "Rush forward and cut the enemy in half\nwith a huge blade. Ru.\n\nAttack power and range increase\ndepending on charging time. Ru."
+    },
+    {
+      "id": 395,
+      "ja": "正面に向かってパーフェクトゼクターから\n超巨大なエネルギー波を放出し、攻撃する。",
+      "en": "From the Perfect Zector towards the\nfront Attacks by releasing a gigantic\nwave of energy."
+    },
+    {
+      "id": 396,
+      "ja": "",
+      "en": ""
+    },
+    {
+      "id": 397,
+      "ja": "",
+      "en": ""
+    },
+    {
+      "id": 398,
+      "ja": "＋",
+      "en": "+"
+    },
+    {
+      "id": 399,
+      "ja": "長押し",
+      "en": " Long Press"
+    },
+    {
+      "id": 400,
+      "ja": "長押し",
+      "en": " Long Press"
+    },
+    {
+      "id": 401,
+      "ja": "俺の必殺技Ｐａｒｔ１",
+      "en": "My special move Part 1"
+    },
+    {
+      "id": 402,
+      "ja": "俺の超必殺技",
+      "en": "my Climax Finisher move"
+    },
+    {
+      "id": 403,
+      "ja": "俺の必殺技Ｐａｒｔ２",
+      "en": "My special move Part 2"
+    },
+    {
+      "id": 404,
+      "ja": "挑発",
+      "en": "Provocation"
+    },
+    {
+      "id": 405,
+      "ja": "フォームチェンジ",
+      "en": "Form Change"
+    },
+    {
+      "id": 406,
+      "ja": "デンガッシャーにエネルギーを込め、正面\nに突進して敵を斬りつける。",
+      "en": "Put energy into the den gusher and\npress the front Rush forward and slash\nthe enemy."
+    },
+    {
+      "id": 407,
+      "ja": "超強力な回し蹴りを、その場で３回連続で\n放つ。",
+      "en": "Perform a super powerful roundhouse\nkick three times in a row on the spot.\nRelease."
+    },
+    {
+      "id": 408,
+      "ja": "剣先を飛ばして、周囲の敵を薙ぎ払う３段\n技。",
+      "en": "3 steps of flying the tip of the sword\nand mowing down surrounding enemies\nTechnique."
+    },
+    {
+      "id": 409,
+      "ja": "その場で相手を挑発。\n\n挑発中に各攻撃を行うと、攻撃がヒットし\nた瞬間に、超必殺ゲージが回復する。",
+      "en": "Provoke your opponent on the spot.\n\nIf you perform each attack while\ntaunting, the attack will hit. The\nClimax Finisher gauge will recover\ninstantly."
+    },
+    {
+      "id": 410,
+      "ja": "選択したフォームに、フォームチェンジを\n行う。",
+      "en": "Apply form change to selected form\ndo"
+    },
+    {
+      "id": 411,
+      "ja": "",
+      "en": ""
+    },
+    {
+      "id": 412,
+      "ja": "",
+      "en": ""
+    },
+    {
+      "id": 413,
+      "ja": "＋",
+      "en": "+"
+    },
+    {
+      "id": 414,
+      "ja": "長押し",
+      "en": " Long Press"
+    },
+    {
+      "id": 415,
+      "ja": "長押し",
+      "en": " Long Press"
+    },
+    {
+      "id": 416,
+      "ja": "拡散弾",
+      "en": "Diffusion bullet"
+    },
+    {
+      "id": 417,
+      "ja": "釣り上げ",
+      "en": "Fishing"
+    },
+    {
+      "id": 418,
+      "ja": "ソリッドアタック",
+      "en": "Solid Attack"
+    },
+    {
+      "id": 419,
+      "ja": "挑発",
+      "en": "Provocation"
+    },
+    {
+      "id": 420,
+      "ja": "フォームチェンジ",
+      "en": "Form Change"
+    },
+    {
+      "id": 421,
+      "ja": "デンガッシャーの先端から、勢いよくエネ\nルギー弾を飛ばして前方広範囲を攻撃する。",
+      "en": "Power is released from the tip of the\nDen Gusher. Attacks a wide area in\nfront by firing Lugi bullets."
+    },
+    {
+      "id": 422,
+      "ja": "前方に向かって針を飛ばし、ヒットした敵\nを引き寄せる。\n\n追加入力で、引き寄せた敵を薙ぎ払って攻\n撃。",
+      "en": "A needle flies forward and hits an\nenemy. Attract.\n\nWith additional input, you can attack\nby mowing down the drawn enemies.\nAttack."
+    },
+    {
+      "id": 423,
+      "ja": "正面にデンガッシャーを放り投げ、ヒット\nした敵を拘束して、ライダーキックで追撃\nする。",
+      "en": "Throw Dengusher in front of you and\nhit it. Capture the enemy and follow\nup with Rider Kick I will."
+    },
+    {
+      "id": 424,
+      "ja": "その場で相手を挑発。\n\n挑発中に各攻撃を行うと、攻撃がヒットし\nた瞬間に、超必殺ゲージが回復する。",
+      "en": "Provoke your opponent on the spot.\n\nIf you perform each attack while\ntaunting, the attack will hit. The\nClimax Finisher gauge will recover\ninstantly."
+    },
+    {
+      "id": 425,
+      "ja": "選択したフォームに、フォームチェンジを\n行う。",
+      "en": "Apply form change to selected form\ndo"
+    },
+    {
+      "id": 426,
+      "ja": "",
+      "en": ""
+    },
+    {
+      "id": 427,
+      "ja": "",
+      "en": ""
+    },
+    {
+      "id": 428,
+      "ja": "＋",
+      "en": "+"
+    },
+    {
+      "id": 429,
+      "ja": "長押し",
+      "en": " Long Press"
+    },
+    {
+      "id": 430,
+      "ja": "長押し",
+      "en": " Long Press"
+    },
+    {
+      "id": 431,
+      "ja": "アックス投げ",
+      "en": "Ax Throwing"
+    },
+    {
+      "id": 432,
+      "ja": "ダイナミックチョップ（回転）",
+      "en": "Dynamic chop (rotation)"
+    },
+    {
+      "id": 433,
+      "ja": "ダイナミックチョップ",
+      "en": "Dynamic Chop"
+    },
+    {
+      "id": 434,
+      "ja": "挑発",
+      "en": "Provocation"
+    },
+    {
+      "id": 435,
+      "ja": "フォームチェンジ",
+      "en": "Form Change"
+    },
+    {
+      "id": 436,
+      "ja": "デンガッシャーをブーメランのように放り\n投げ、前方一帯の敵を攻撃。\n\n溜め時間によって、攻撃力、範囲が増加す\nる。",
+      "en": "Throw Dengusher like a boomerang Throw\nit to attack enemies in the area in\nfront of you.\n\nAttack power and range increase\ndepending on charging time. Ru."
+    },
+    {
+      "id": 437,
+      "ja": "その場で力を溜め、回転斬りで周囲の敵を\n薙ぎ払う。\n\n溜め時間によって、攻撃力、範囲が増加す\nる。",
+      "en": "Gather up your power on the spot and\nuse a rotating slash to attack\nsurrounding enemies. Scrape away.\n\nAttack power and range increase\ndepending on charging time. Ru."
+    },
+    {
+      "id": 438,
+      "ja": "デンガッシャーを空に放り投げ、上昇して\nキャッチし、急降下斬りを行う。\n\n溜め時間によって、攻撃力、範囲が増加す\nる。",
+      "en": "Throw Dengusher into the sky and rise\nCatch it and perform a dive slash.\n\nAttack power and range increase\ndepending on charging time. Ru."
+    },
+    {
+      "id": 439,
+      "ja": "その場で相手を挑発。\n\n挑発中に各攻撃を行うと、攻撃がヒットし\nた瞬間に、超必殺ゲージが回復する。",
+      "en": "Provoke your opponent on the spot.\n\nIf you perform each attack while\ntaunting, the attack will hit. The\nClimax Finisher gauge will recover\ninstantly."
+    },
+    {
+      "id": 440,
+      "ja": "選択したフォームに、フォームチェンジを\n行う。",
+      "en": "Apply form change to selected form\ndo"
+    },
+    {
+      "id": 441,
+      "ja": "",
+      "en": ""
+    },
+    {
+      "id": 442,
+      "ja": "",
+      "en": ""
+    },
+    {
+      "id": 443,
+      "ja": "＋",
+      "en": "+"
+    },
+    {
+      "id": 444,
+      "ja": "長押し",
+      "en": " Long Press"
+    },
+    {
+      "id": 445,
+      "ja": "長押し",
+      "en": " Long Press"
+    },
+    {
+      "id": 446,
+      "ja": "ブレイクダンス",
+      "en": "Break Dance"
+    },
+    {
+      "id": 447,
+      "ja": "回転ショット",
+      "en": "Rotating Shot"
+    },
+    {
+      "id": 448,
+      "ja": "ワイルドショット",
+      "en": "Wild Shot"
+    },
+    {
+      "id": 449,
+      "ja": "挑発",
+      "en": "Provocation"
+    },
+    {
+      "id": 450,
+      "ja": "フォームチェンジ",
+      "en": "Form Change"
+    },
+    {
+      "id": 451,
+      "ja": "その場でしゃがみ、正面を射撃。\n\n追加入力で、周囲を巻き込みながら射撃を\n行う。さらにボタン長押しで、射撃時間が\n延びる。",
+      "en": "Crouch on the spot and shoot in front.\n\nWith additional input, you can shoot\nwhile involving the surroundings. do\nFurthermore, by holding down the\nbutton, the shooting time will be\nincreased. Extends."
+    },
+    {
+      "id": 452,
+      "ja": "その場で回転して、銃を乱射。\n\n追加入力で、バックステップをしつつ正面\n広範囲を射撃する。",
+      "en": "He spun around on the spot and fired\nhis gun.\n\nWith additional input, step back and\nmove forward Shoot a wide range."
+    },
+    {
+      "id": 453,
+      "ja": "エネルギーを溜め、正面に巨大な光弾を\n発射する。\n\n溜め時間によって、攻撃力、攻撃範囲が\n増加する。",
+      "en": "Collect energy and fire a huge light\nbullet in front of you. fire.\n\nAttack power and attack range vary\ndepending on charging time. increase."
+    },
+    {
+      "id": 454,
+      "ja": "その場で相手を挑発。\n\n挑発中に各攻撃を行うと、攻撃がヒットし\nた瞬間に、超必殺ゲージが回復する。",
+      "en": "Provoke your opponent on the spot.\n\nIf you perform each attack while\ntaunting, the attack will hit. The\nClimax Finisher gauge will recover\ninstantly."
+    },
+    {
+      "id": 455,
+      "ja": "選択したフォームに、フォームチェンジを\n行う。",
+      "en": "Apply form change to selected form\ndo"
+    },
+    {
+      "id": 456,
+      "ja": "",
+      "en": ""
+    },
+    {
+      "id": 457,
+      "ja": "",
+      "en": ""
+    },
+    {
+      "id": 458,
+      "ja": "＋",
+      "en": "+"
+    },
+    {
+      "id": 459,
+      "ja": "長押し",
+      "en": " Long Press"
+    },
+    {
+      "id": 460,
+      "ja": "長押し",
+      "en": " Long Press"
+    },
+    {
+      "id": 461,
+      "ja": "",
+      "en": ""
+    },
+    {
+      "id": 462,
+      "ja": "突進斬り",
+      "en": "Rushing slash"
+    },
+    {
+      "id": 463,
+      "ja": "連続斬り",
+      "en": "Continuous slash"
+    },
+    {
+      "id": 464,
+      "ja": "回転斬り",
+      "en": "Rotating Slash"
+    },
+    {
+      "id": 465,
+      "ja": "挑発",
+      "en": "Provocation"
+    },
+    {
+      "id": 466,
+      "ja": "フォームチェンジ",
+      "en": "Form Change"
+    },
+    {
+      "id": 467,
+      "ja": "電車斬り",
+      "en": "Train Slash"
+    },
+    {
+      "id": 468,
+      "ja": "デンカメンソードにエネルギーを込めて、\n正面に突進し、敵を斬りつける。",
+      "en": "Put energy into the Denkamen Sword,\nRush forward and slash the enemy."
+    },
+    {
+      "id": 469,
+      "ja": "ステップを踏んで攻撃をかわし、正面の敵\nに斬撃を行う。\n\n追加入力で、最大４回まで攻撃が可能。",
+      "en": "Take steps to dodge the attacks and\nattack the enemy in front of you.\nperforms a slash attack.\n\nWith additional input, you can attack\nup to 4 times."
+    },
+    {
+      "id": 470,
+      "ja": "前進しながら回転斬りを行い、周囲の敵を\n薙ぎ払う。\n\nボタンを押し続けることで、攻撃回数が\n増加する。",
+      "en": "Perform a spinning slash while moving\nforward to attack surrounding enemies.\nScrape away.\n\nBy holding down the button, the number\nof attacks increases. increase."
+    },
+    {
+      "id": 471,
+      "ja": "その場で相手を挑発。\n\n挑発中に各攻撃を行うと、攻撃がヒットし\nた瞬間に、超必殺ゲージが回復する。",
+      "en": "Provoke your opponent on the spot.\n\nIf you perform each attack while\ntaunting, the attack will hit. The\nClimax Finisher gauge will recover\ninstantly."
+    },
+    {
+      "id": 472,
+      "ja": "選択したフォームに、フォームチェンジを\n行う。",
+      "en": "Apply form change to selected form\ndo"
+    },
+    {
+      "id": 473,
+      "ja": "レールの上を、オーラライナーをまといな\nがら突撃し、突進斬りを行う。",
+      "en": "Don't wear Aura Liner on the rail.\nCharges and performs a rushing slash."
+    },
+    {
+      "id": 474,
+      "ja": "",
+      "en": ""
+    },
+    {
+      "id": 475,
+      "ja": "",
+      "en": ""
+    },
+    {
+      "id": 476,
+      "ja": "＋",
+      "en": "+"
+    },
+    {
+      "id": 477,
+      "ja": "",
+      "en": ""
+    },
+    {
+      "id": 478,
+      "ja": "ボイスターズパンチ",
+      "en": "Voice Stars Punch"
+    },
+    {
+      "id": 479,
+      "ja": "ボイスターズシャウト",
+      "en": "Voice Stars Shout"
+    },
+    {
+      "id": 480,
+      "ja": "ボイスターズキック",
+      "en": "Voice Stars Kick"
+    },
+    {
+      "id": 481,
+      "ja": "ボイスターズスラッシュ",
+      "en": "Voice Stars Slash"
+    },
+    {
+      "id": 482,
+      "ja": "正面に小ジャンプし、強力なパンチを繰り\n出して、周囲の敵を吹き飛ばす。",
+      "en": "Jump forward and deliver a powerful\npunch. Release it and blow away the\nsurrounding enemies."
+    },
+    {
+      "id": 483,
+      "ja": "胸から大量のミサイルを発射し、前方\n広範囲の敵を攻撃する。",
+      "en": "Fires a large number of missiles from\nthe chest and attacks the front Attack\nenemies in a wide range."
+    },
+    {
+      "id": 484,
+      "ja": "その場で上昇し、急降下しつつ強力な\nライダーキックを放つ。",
+      "en": "Rising on the spot, descending rapidly\nand powerfully Performs a rider kick."
+    },
+    {
+      "id": 485,
+      "ja": "七色の光をまとったオーラソードを飛ばし、\n周囲の敵を薙ぎ払う３段技。",
+      "en": "Flying an aura sword wrapped in\nseven-colored light, A three-stage\ntechnique that mowing down surrounding\nenemies."
+    },
+    {
+      "id": 486,
+      "ja": "",
+      "en": ""
+    },
+    {
+      "id": 487,
+      "ja": "",
+      "en": ""
+    },
+    {
+      "id": 488,
+      "ja": "",
+      "en": ""
+    },
+    {
+      "id": 489,
+      "ja": "",
+      "en": ""
+    },
+    {
+      "id": 490,
+      "ja": "＋",
+      "en": "+"
+    },
+    {
+      "id": 491,
+      "ja": "",
+      "en": ""
+    },
+    {
+      "id": 492,
+      "ja": "ジャンプ中",
+      "en": "Jumping"
+    },
+    {
+      "id": 493,
+      "ja": "長押し",
+      "en": " Long Press"
+    },
+    {
+      "id": 494,
+      "ja": "スライディングコンボ",
+      "en": "Sliding Combo"
+    },
+    {
+      "id": 495,
+      "ja": "",
+      "en": ""
+    },
+    {
+      "id": 496,
+      "ja": "連打パンチコンボ",
+      "en": "Continuous Punch Combo"
+    },
+    {
+      "id": 497,
+      "ja": "",
+      "en": ""
+    },
+    {
+      "id": 498,
+      "ja": "ダークネスムーンブレイク",
+      "en": "Darkness Moonbreak"
+    },
+    {
+      "id": 499,
+      "ja": "ジャンプキャンセル",
+      "en": "Jump Cancel"
+    },
+    {
+      "id": 500,
+      "ja": "滑空",
+      "en": "Gliding"
+    },
+    {
+      "id": 501,
+      "ja": "フォームチェンジ",
+      "en": "Form Change"
+    },
+    {
+      "id": 502,
+      "ja": "スライディングして敵をよろけさせた後、\n小ジャンプして回し蹴りで追撃。\n\nレベルアップすると、ボタン長押しによっ\nて技が変化する。",
+      "en": "After sliding and staggering the\nenemy, Follow up with a small jump and\nroundhouse kick.\n\nWhen you level up, you can press and\nhold the button to The technique\nchanges."
+    },
+    {
+      "id": 503,
+      "ja": "",
+      "en": ""
+    },
+    {
+      "id": 504,
+      "ja": "前方に向かって突進してパンチを連打し、\nその後、回し蹴りで追撃。\n\nレベルアップすると、ボタン長押しによっ\nて技が変化する。",
+      "en": "Rush forward and throw a series of\npunches, Then follow up with a\nroundhouse kick.\n\nWhen you level up, you can press and\nhold the button to The technique\nchanges."
+    },
+    {
+      "id": 505,
+      "ja": "",
+      "en": ""
+    },
+    {
+      "id": 506,
+      "ja": "前方広範囲に赤い霧を発生させ、敵を拘束\nする。その後、右足の拘束を開放して上昇、\nライダーキックで追撃する。",
+      "en": "Generates a red mist in a wide area in\nfront, restraining the enemy. I will.\nAfter that, I released the restraint\non my right leg and climbed up. Follow\nup with Rider Kick."
+    },
+    {
+      "id": 507,
+      "ja": "各技の硬直時間中にジャンプをする事で、\n硬直時間をキャンセルする事ができる。",
+      "en": "By jumping during the recovery time of\neach technique, Recovery time can be\ncanceled."
+    },
+    {
+      "id": 508,
+      "ja": "ボタンを押している間、空中を滑るように、\n前方へ飛行する。",
+      "en": "As long as you hold down the button,\nyou will glide through the air. Fly\nforward."
+    },
+    {
+      "id": 509,
+      "ja": "選択したフォームに、フォームチェンジを\n行う。",
+      "en": "Apply form change to selected form\ndo"
+    },
+    {
+      "id": 510,
+      "ja": "oror＋",
+      "en": "OrOr＋"
+    },
+    {
+      "id": 511,
+      "ja": "",
+      "en": ""
+    },
+    {
+      "id": 512,
+      "ja": "長押し",
+      "en": " Long Press"
+    },
+    {
+      "id": 513,
+      "ja": "ガルルハウリングスラッシュ",
+      "en": "Garuru Howling Slash"
+    },
+    {
+      "id": 514,
+      "ja": "ジャンプキャンセル",
+      "en": "Jump Cancel"
+    },
+    {
+      "id": 515,
+      "ja": "フォームチェンジ",
+      "en": "Form Change"
+    },
+    {
+      "id": 516,
+      "ja": "前方広範囲に赤い霧を発生させ、敵を拘束\nする。その後、上昇し、強力な急降下斬り\nを行う。",
+      "en": "Generates a red mist in a wide area in\nfront, restraining the enemy. I will.\nThen rises and makes a powerful\nswooping slash do."
+    },
+    {
+      "id": 517,
+      "ja": "各技の硬直時間中にジャンプをする事で、\n硬直時間をキャンセルする事ができる。",
+      "en": "By jumping during the recovery time of\neach technique, Recovery time can be\ncanceled."
+    },
+    {
+      "id": 518,
+      "ja": "選択したフォームに、フォームチェンジを\n行う。",
+      "en": "Apply form change to selected form\ndo"
+    },
+    {
+      "id": 519,
+      "ja": "oror＋",
+      "en": "OrOr＋"
+    },
+    {
+      "id": 520,
+      "ja": "",
+      "en": ""
+    },
+    {
+      "id": 521,
+      "ja": "長押し",
+      "en": " Long Press"
+    },
+    {
+      "id": 522,
+      "ja": "バッシャーアクアトルネード",
+      "en": "Basher Aqua Tornado"
+    },
+    {
+      "id": 523,
+      "ja": "ジャンプキャンセル",
+      "en": "Jump Cancel"
+    },
+    {
+      "id": 524,
+      "ja": "フォームチェンジ",
+      "en": "Form Change"
+    },
+    {
+      "id": 525,
+      "ja": "前方広範囲に赤い霧を発生させ、敵を拘束\nする。その後、粒子で周囲を攻撃しつつ、\n正面に巨大な弾丸を放つ。",
+      "en": "Generates a red mist in a wide area in\nfront, restraining the enemy. I will.\nAfterwards, while attacking the\nsurrounding area with particles, Fires\na huge bullet in front of you."
+    },
+    {
+      "id": 526,
+      "ja": "各技の硬直時間中にジャンプをする事で、\n硬直時間をキャンセルする事ができる。",
+      "en": "By jumping during the recovery time of\neach technique, Recovery time can be\ncanceled."
+    },
+    {
+      "id": 527,
+      "ja": "選択したフォームに、フォームチェンジを\n行う。",
+      "en": "Apply form change to selected form\ndo"
+    },
+    {
+      "id": 528,
+      "ja": "oror＋",
+      "en": "OrOr＋"
+    },
+    {
+      "id": 529,
+      "ja": "",
+      "en": ""
+    },
+    {
+      "id": 530,
+      "ja": "長押し",
+      "en": " Long Press"
+    },
+    {
+      "id": 531,
+      "ja": "ドッガサンダースラップ",
+      "en": "Dogga Thunder Slap"
+    },
+    {
+      "id": 532,
+      "ja": "ジャンプキャンセル",
+      "en": "Jump Cancel"
+    },
+    {
+      "id": 533,
+      "ja": "フォームチェンジ",
+      "en": "Form Change"
+    },
+    {
+      "id": 534,
+      "ja": "前方広範囲に赤い霧を発生させ、敵を拘束\nする。その後、ハンマーを振り回し、\nハンマーから放つオーラで攻撃。",
+      "en": "Generates a red mist in a wide area in\nfront, restraining the enemy. I will.\nThen, swinging the hammer, Attack with\nthe aura emitted from the hammer."
+    },
+    {
+      "id": 535,
+      "ja": "各技の硬直時間中にジャンプをする事で、\n硬直時間をキャンセルする事ができる。",
+      "en": "By jumping during the recovery time of\neach technique, Recovery time can be\ncanceled."
+    },
+    {
+      "id": 536,
+      "ja": "選択したフォームに、フォームチェンジを\n行う。",
+      "en": "Apply form change to selected form\ndo"
+    },
+    {
+      "id": 537,
+      "ja": "",
+      "en": ""
+    },
+    {
+      "id": 538,
+      "ja": "",
+      "en": ""
+    },
+    {
+      "id": 539,
+      "ja": "＋",
+      "en": "+"
+    },
+    {
+      "id": 540,
+      "ja": "",
+      "en": ""
+    },
+    {
+      "id": 541,
+      "ja": "ジャンプ中",
+      "en": "Jumping"
+    },
+    {
+      "id": 542,
+      "ja": "",
+      "en": ""
+    },
+    {
+      "id": 543,
+      "ja": "エンペラーハウリングスラッシュ",
+      "en": "Emperor Howling Slash"
+    },
+    {
+      "id": 544,
+      "ja": "エンペラーサンダースラップ",
+      "en": "Emperor Thunderslap"
+    },
+    {
+      "id": 545,
+      "ja": "ファイナルザンバット斬",
+      "en": "Final Zanbat Zan"
+    },
+    {
+      "id": 546,
+      "ja": "ジャンプキャンセル",
+      "en": "Jump Cancel"
+    },
+    {
+      "id": 547,
+      "ja": "滑空",
+      "en": "Gliding"
+    },
+    {
+      "id": 548,
+      "ja": "エンペラームーンブレイク",
+      "en": "Emperor Moonbreak"
+    },
+    {
+      "id": 549,
+      "ja": "その場で上昇し、強力な急降下斬りを行う。\n着地時に発生させた衝撃波で、周囲の敵も\n吹き飛ばす。",
+      "en": "Rise up on the spot and perform a\npowerful swooping slash. The shock\nwave generated when landing also\ndestroys surrounding enemies. Blow\naway."
+    },
+    {
+      "id": 550,
+      "ja": "巨大なエネルギー弾を作り出し、ドッガ\nハンマーでエネルギー弾を打ち、正面に\n飛ばす。",
+      "en": "Creates a huge energy bullet and Dogga\nHit the energy bullet with the hammer\nand hit it in front. Fly."
+    },
+    {
+      "id": 551,
+      "ja": "ザンバットの牙で刀身を研ぎ、その場で\n回転して周囲を薙ぎ払う。",
+      "en": "Sharpen the blade with Zanbat's fangs,\nand then Rotate and mow down the\nsurrounding area."
+    },
+    {
+      "id": 552,
+      "ja": "各技の硬直時間中にジャンプをする事で、\n硬直時間をキャンセルする事ができる。",
+      "en": "By jumping during the recovery time of\neach technique, Recovery time can be\ncanceled."
+    },
+    {
+      "id": 553,
+      "ja": "ボタンを押している間、空中を滑るように、\n前方へ飛行する。",
+      "en": "As long as you hold down the button,\nyou will glide through the air. Fly\nforward."
+    },
+    {
+      "id": 554,
+      "ja": "その場で上昇し、両足にエネルギーをまと\nって回転し、着地するまでドリルキックを\n行う。",
+      "en": "Rise up on the spot and wrap your legs\nwith energy. Spin and do drill kicks\nuntil you land. do"
+    },
+    {
+      "id": 555,
+      "ja": "",
+      "en": ""
+    },
+    {
+      "id": 556,
+      "ja": "",
+      "en": ""
+    },
+    {
+      "id": 557,
+      "ja": "＋",
+      "en": "+"
+    },
+    {
+      "id": 558,
+      "ja": "長押し",
+      "en": " Long Press"
+    },
+    {
+      "id": 559,
+      "ja": "アタックライド　ブラスト",
+      "en": "Attack Ride Blast"
+    },
+    {
+      "id": 560,
+      "ja": "アタックライド　スラッシュ",
+      "en": "Attack Ride Slash"
+    },
+    {
+      "id": 561,
+      "ja": "ディメンションキック",
+      "en": "Dimension Kick"
+    },
+    {
+      "id": 562,
+      "ja": "カメンライド",
+      "en": "Kamen Ride"
+    },
+    {
+      "id": 563,
+      "ja": "前方に向かって、多数の光弾を連射。\n\n追加入力で、継続して発射が可能。また、\nボタン長押しで、周囲に光弾を乱射する。",
+      "en": "Fires a large number of light bullets\nforward.\n\nContinuous firing is possible with\nadditional input. Also, Press and hold\nthe button to fire light bullets\naround you."
+    },
+    {
+      "id": 564,
+      "ja": "正面に向かって、勢いよく斬りかかる突進\n技。\n\n追加入力で、最大４回まで攻撃が可能。",
+      "en": "A powerful charge towards the front.\nTechnique.\n\nWith additional input, you can attack\nup to 4 times."
+    },
+    {
+      "id": 565,
+      "ja": "前方一直線にカードを召喚。その場で上昇\nして、カードを突き抜けながら、ライダー\nキックを行う。",
+      "en": "Summons cards in a straight line in\nfront of you. rise on the spot and the\nrider while pushing through the card.\nperform a kick."
+    },
+    {
+      "id": 566,
+      "ja": "選択したライダーに、変身する。",
+      "en": "Transform into the selected rider."
+    },
+    {
+      "id": 567,
+      "ja": "",
+      "en": ""
+    },
+    {
+      "id": 568,
+      "ja": "",
+      "en": ""
+    },
+    {
+      "id": 569,
+      "ja": "＋",
+      "en": "+"
+    },
+    {
+      "id": 570,
+      "ja": "",
+      "en": ""
+    },
+    {
+      "id": 571,
+      "ja": "アタックライド　ブラスト",
+      "en": "Attack Ride Blast"
+    },
+    {
+      "id": 572,
+      "ja": "アタックライド　スラッシュ",
+      "en": "Attack Ride Slash"
+    },
+    {
+      "id": 573,
+      "ja": "ディメンションキック",
+      "en": "Dimension Kick"
+    },
+    {
+      "id": 574,
+      "ja": "ファイナルアタックライド",
+      "en": "Final Attack Ride"
+    },
+    {
+      "id": 575,
+      "ja": "前方に向かって、多数の光弾を連射。\n\n追加入力で、継続して発射が可能。また、\nボタン長押しで、周囲に光弾を乱射する。",
+      "en": "Fires a large number of light bullets\nforward.\n\nContinuous firing is possible with\nadditional input. Also, Press and hold\nthe button to fire light bullets\naround you."
+    },
+    {
+      "id": 576,
+      "ja": "正面に向かって、勢いよく斬りかかる突進\n技。\n\n追加入力で、最大４回まで攻撃が可能。",
+      "en": "A powerful charge towards the front.\nTechnique.\n\nWith additional input, you can attack\nup to 4 times."
+    },
+    {
+      "id": 577,
+      "ja": "前方一直線にカードを召喚。その場で上昇\nして、カードを突き抜けながら、ライダー\nキックを行う。",
+      "en": "Summons cards in a straight line in\nfront of you. rise on the spot and the\nrider while pushing through the card.\nperform a kick."
+    },
+    {
+      "id": 578,
+      "ja": "歴代のライダーを召喚し、ディケイドと共\nにそれぞれの必殺技を繰り出して、攻撃す\nる。",
+      "en": "Summon past Riders and join Decade\nUnleash each special move and attack.\nRu."
+    },
+    {
+      "id": 579,
+      "ja": "",
+      "en": ""
+    },
+    {
+      "id": 580,
+      "ja": "",
+      "en": ""
+    },
+    {
+      "id": 581,
+      "ja": "＋",
+      "en": "+"
+    },
+    {
+      "id": 582,
+      "ja": "",
+      "en": ""
+    },
+    {
+      "id": 583,
+      "ja": "長押し",
+      "en": " Long Press"
+    },
+    {
+      "id": 584,
+      "ja": "ジョーカーグレネード",
+      "en": "Joker Grenade"
+    },
+    {
+      "id": 585,
+      "ja": "ジョーカーストレンジ",
+      "en": "Joker Strange"
+    },
+    {
+      "id": 586,
+      "ja": "ジョーカーエクストリーム",
+      "en": "Joker Extreme"
+    },
+    {
+      "id": 587,
+      "ja": "ジャンプキャンセル",
+      "en": "Jump Cancel"
+    },
+    {
+      "id": 588,
+      "ja": "メモリチェンジ",
+      "en": "Memory Change"
+    },
+    {
+      "id": 589,
+      "ja": "両手に炎をまといながら勢い良く突進し、\n打撃コンボを叩き込む。\n\n移動中は、少しだけ方向転換が可能。",
+      "en": "With both hands covered in flames, he\ncharged forward with great force, Hit\na striking combo.\n\nWhile moving, you can change direction\nslightly."
+    },
+    {
+      "id": 590,
+      "ja": "腕を伸ばし、ムチ状にふるって前方広範囲\nを攻撃。その後、ジョーカーだけ突進し、\n手刀で薙ぎ払う。",
+      "en": "Stretch out your arms and swing them\nlike a whip to cover a wide area in\nfront of you. attack. After that, only\nJoker rushes forward, Kill it with a\nhand knife."
+    },
+    {
+      "id": 591,
+      "ja": "上昇しながら、周囲に竜巻を発生させて敵\nを攻撃。その後、２つに分かれ、ライダー\nキックで追撃を行う。",
+      "en": "While rising, create a tornado around\nyou and destroy the enemy. attack.\nAfter that, it split into two, and the\nrider Follow up with a kick."
+    },
+    {
+      "id": 592,
+      "ja": "各技の硬直時間中にジャンプをする事で、\n硬直時間をキャンセルする事ができる。",
+      "en": "By jumping during the recovery time of\neach technique, Recovery time can be\ncanceled."
+    },
+    {
+      "id": 593,
+      "ja": "選択したフォームに、フォームチェンジを\n行う。",
+      "en": "Apply form change to selected form\ndo"
+    },
+    {
+      "id": 594,
+      "ja": "",
+      "en": ""
+    },
+    {
+      "id": 595,
+      "ja": "",
+      "en": ""
+    },
+    {
+      "id": 596,
+      "ja": "＋",
+      "en": "+"
+    },
+    {
+      "id": 597,
+      "ja": "",
+      "en": ""
+    },
+    {
+      "id": 598,
+      "ja": "長押し",
+      "en": " Long Press"
+    },
+    {
+      "id": 599,
+      "ja": "メタルツイスター",
+      "en": "Metal Twister"
+    },
+    {
+      "id": 600,
+      "ja": "メタルイリュージョン",
+      "en": "Metal Illusion"
+    },
+    {
+      "id": 601,
+      "ja": "メタルブランディング",
+      "en": "Metal Branding"
+    },
+    {
+      "id": 602,
+      "ja": "ジャンプキャンセル",
+      "en": "Jump Cancel"
+    },
+    {
+      "id": 603,
+      "ja": "メモリチェンジ",
+      "en": "Memory Change"
+    },
+    {
+      "id": 604,
+      "ja": "回転しながら、連続でメタルシャフトを打\nちつける。\n\n追加入力で、攻撃回数が増加する。",
+      "en": "Hit the metal shaft continuously while\nrotating. Pitch.\n\nAdditional input increases the number\nof attacks."
+    },
+    {
+      "id": 605,
+      "ja": "円盤状のエネルギーを作り出し、前方に\n飛ばして攻撃。\n\nボタン長押しで、エネルギーの数が増加す\nる。",
+      "en": "Creates a disk-shaped energy and moves\nforward Fly and attack.\n\nPress and hold the button to increase\nthe number of energies. Ru."
+    },
+    {
+      "id": 606,
+      "ja": "メタルシャフトに炎をまとわせ、高速で\n前方へ突撃。\n\n溜め時間によって、突撃後、追加攻撃が\n発生する。",
+      "en": "The metal shaft is covered with flame,\nand it moves at high speed. Charge\nforward.\n\nDepending on the charging time,\nadditional attacks may occur after the\ncharge. occurs."
+    },
+    {
+      "id": 607,
+      "ja": "各技の硬直時間中にジャンプをする事で、\n硬直時間をキャンセルする事ができる。",
+      "en": "By jumping during the recovery time of\neach technique, Recovery time can be\ncanceled."
+    },
+    {
+      "id": 608,
+      "ja": "選択したフォームに、フォームチェンジを\n行う。",
+      "en": "Apply form change to selected form\ndo"
+    },
+    {
+      "id": 609,
+      "ja": "",
+      "en": ""
+    },
+    {
+      "id": 610,
+      "ja": "",
+      "en": ""
+    },
+    {
+      "id": 611,
+      "ja": "＋",
+      "en": "+"
+    },
+    {
+      "id": 612,
+      "ja": "",
+      "en": ""
+    },
+    {
+      "id": 613,
+      "ja": "長押し",
+      "en": " Long Press"
+    },
+    {
+      "id": 614,
+      "ja": "トリガーエアロバスター",
+      "en": "Trigger Aero Buster"
+    },
+    {
+      "id": 615,
+      "ja": "トリガーエクスプロージョン",
+      "en": "Trigger Explosion"
+    },
+    {
+      "id": 616,
+      "ja": "トリガーフルバースト",
+      "en": "Trigger Full Burst"
+    },
+    {
+      "id": 617,
+      "ja": "ジャンプキャンセル",
+      "en": "Jump Cancel"
+    },
+    {
+      "id": 618,
+      "ja": "メモリチェンジ",
+      "en": "Memory Change"
+    },
+    {
+      "id": 619,
+      "ja": "エネルギーを溜め、正面に風をまとった\n弾丸を数発連射する。",
+      "en": "I collected energy and wrapped the\nwind in front of me. Fires several\nbullets in rapid succession."
+    },
+    {
+      "id": 620,
+      "ja": "エネルギーを溜め、正面に火炎放射を発射\nする。\n\nボタン長押しで、放射時間が延長する。",
+      "en": "Stores energy and fires flame\nradiation in front of you. I will.\n\nLong press the button to extend the\nemission time."
+    },
+    {
+      "id": 621,
+      "ja": "エネルギーを溜め、前方広範囲に、大量の\n光弾を拡散射撃する。",
+      "en": "It stores energy and spreads a large\namount of energy over a wide area in\nfront. Fires a diffused light bullet."
+    },
+    {
+      "id": 622,
+      "ja": "各技の硬直時間中にジャンプをする事で、\n硬直時間をキャンセルする事ができる。",
+      "en": "By jumping during the recovery time of\neach technique, Recovery time can be\ncanceled."
+    },
+    {
+      "id": 623,
+      "ja": "選択したフォームに、フォームチェンジを\n行う。",
+      "en": "Apply form change to selected form\ndo"
+    },
+    {
+      "id": 624,
+      "ja": "",
+      "en": ""
+    },
+    {
+      "id": 625,
+      "ja": "",
+      "en": ""
+    },
+    {
+      "id": 626,
+      "ja": "＋",
+      "en": "+"
+    },
+    {
+      "id": 627,
+      "ja": "",
+      "en": ""
+    },
+    {
+      "id": 628,
+      "ja": "",
+      "en": ""
+    },
+    {
+      "id": 629,
+      "ja": "ビッカーファイナリュージョン",
+      "en": "Vicker Final Illusion"
+    },
+    {
+      "id": 630,
+      "ja": "プリズムブレイク",
+      "en": "Prism Break"
+    },
+    {
+      "id": 631,
+      "ja": "ビッカーチャージブレイク",
+      "en": "Bicker charge break"
+    },
+    {
+      "id": 632,
+      "ja": "ジャンプキャンセル",
+      "en": "Jump Cancel"
+    },
+    {
+      "id": 633,
+      "ja": "ダブルエクストリーム",
+      "en": "Double Extreme"
+    },
+    {
+      "id": 634,
+      "ja": "プリズムビッカーから七色の光線を放ち、\n前方一直線を攻撃する。",
+      "en": "Emits seven colored rays from the\nPrism Vicker, Attack in a straight\nline in front of you."
+    },
+    {
+      "id": 635,
+      "ja": "プリズムソードにエネルギーを込め、強力\nな斬撃を正面に飛ばして攻撃する。",
+      "en": "Fill the prism sword with energy and\nbecome powerful. Attacks by sending a\nsharp slash forward."
+    },
+    {
+      "id": 636,
+      "ja": "プリズムソードにエネルギーを込め、\n小ジャンプして正面の敵を一刀両断する。",
+      "en": "Fill the prism sword with energy, Make\na small jump and cut the enemy in\nfront of you in half."
+    },
+    {
+      "id": 637,
+      "ja": "各技の硬直時間中にジャンプをする事で、\n硬直時間をキャンセルする事ができる。",
+      "en": "By jumping during the recovery time of\neach technique, Recovery time can be\ncanceled."
+    },
+    {
+      "id": 638,
+      "ja": "ベルトから発生させた竜巻に包まれながら\n上昇し、両足で超強力なライダーキックを\n放つ。",
+      "en": "While being surrounded by a tornado\ngenerated from the belt Rise up and do\na super powerful rider kick with both\nfeet. Release."
+    },
+    {
+      "id": 639,
+      "ja": "",
+      "en": ""
+    },
+    {
+      "id": 640,
+      "ja": "",
+      "en": ""
+    },
+    {
+      "id": 641,
+      "ja": "＋",
+      "en": "+"
+    },
+    {
+      "id": 642,
+      "ja": "",
+      "en": ""
+    },
+    {
+      "id": 643,
+      "ja": "長押し",
+      "en": " Long Press"
+    },
+    {
+      "id": 644,
+      "ja": "",
+      "en": ""
+    },
+    {
+      "id": 645,
+      "ja": "アームファング連続斬り",
+      "en": "Armfang continuous slash"
+    },
+    {
+      "id": 646,
+      "ja": "ショルダーファング",
+      "en": "Shoulder Fang"
+    },
+    {
+      "id": 647,
+      "ja": "アームファング突進斬り",
+      "en": "Armfang lunge slash"
+    },
+    {
+      "id": 648,
+      "ja": "ジャンプキャンセル",
+      "en": "Jump Cancel"
+    },
+    {
+      "id": 649,
+      "ja": "牙の記憶",
+      "en": "Memory Of Fangs"
+    },
+    {
+      "id": 650,
+      "ja": "ファングストライザー",
+      "en": "Fangstrizer"
+    },
+    {
+      "id": 651,
+      "ja": "アームセイバーを振り回し、周囲の敵を\n薙ぎ倒す。\n\n追加入力で、最大２回まで攻撃が可能。\nさらにレベルアップすると、もう１回攻撃\nが追加される。",
+      "en": "Swing around your arm saver and attack\nsurrounding enemies. Knock it down.\n\nWith additional input, you can attack\nup to 2 times. If you level up\nfurther, you can attack again. will be\nadded."
+    },
+    {
+      "id": 652,
+      "ja": "ショルダーセイバーを投げ、前方広範囲の\n敵を攻撃する。\n\n攻撃中に、移動が可能。",
+      "en": "Throw a shoulder saber and attack in a\nwide area in front. attack the enemy.\n\nCan move while attacking."
+    },
+    {
+      "id": 653,
+      "ja": "突進しながら、アームセイバーで敵を切り \n刻む。\n\nレベルアップすると追加入力が可能になり、\n斬り上げ攻撃に派生する。",
+      "en": "Cut the enemy with the arm saver while\ncharging. Carve.\n\nAs you level up, additional input\nbecomes possible. Derived from a\nslashing attack."
+    },
+    {
+      "id": 654,
+      "ja": "各技の硬直時間中にジャンプをする事で、\n硬直時間をキャンセルする事ができる。",
+      "en": "By jumping during the recovery time of\neach technique, Recovery time can be\ncanceled."
+    },
+    {
+      "id": 655,
+      "ja": "闘争本能を呼び覚まし、防御力を犠牲にす\nる代わりに、攻撃力とスピードを一定時間\n増加させる。",
+      "en": "Awaken your fighting instinct and\nsacrifice your defense power Instead\nof increasing attack power and speed\nfor a certain period of time,\nIncrease."
+    },
+    {
+      "id": 656,
+      "ja": "足にマキシマムセイバーを発生させて上昇。\nその後回転しながら、地面に向かって突進\nし、敵を薙ぎ倒す。",
+      "en": "Generates Maximum Saber on its legs\nand ascends. Then, while spinning,\nrush towards the ground and mow down\nthe enemy."
+    },
+    {
+      "id": 657,
+      "ja": "",
+      "en": ""
+    },
+    {
+      "id": 658,
+      "ja": "",
+      "en": ""
+    },
+    {
+      "id": 659,
+      "ja": "＋",
+      "en": "+"
+    },
+    {
+      "id": 660,
+      "ja": "長押し",
+      "en": " Long Press"
+    },
+    {
+      "id": 661,
+      "ja": "トラクロー連続斬り",
+      "en": "Traclaw continuous slash"
+    },
+    {
+      "id": 662,
+      "ja": "オーズバッシュ",
+      "en": "Ooz Bash"
+    },
+    {
+      "id": 663,
+      "ja": "タトバキック",
+      "en": "Tatoba Kick"
+    },
+    {
+      "id": 664,
+      "ja": "コンボチェンジ",
+      "en": "Combo Change"
+    },
+    {
+      "id": 665,
+      "ja": "両腕のトラクローで、周囲を切り裂く。\n\n追加入力で、最大４回まで攻撃が可能。",
+      "en": "Slash the surrounding area with the\nToraklaws on both arms.\n\nWith additional input, you can attack\nup to 4 times."
+    },
+    {
+      "id": 666,
+      "ja": "メダジャリバーをスキャンし、正面に強力\nな衝撃波を飛ばして攻撃する。",
+      "en": "Scan the Medaja River and use it\npowerfully in front. Attacks by\nsending out a shock wave."
+    },
+    {
+      "id": 667,
+      "ja": "その場で上昇し、ライダーキックで急降下\nして攻撃する。",
+      "en": "Rise on the spot and descend rapidly\nwith rider kick and attack."
+    },
+    {
+      "id": 668,
+      "ja": "選択したコンボにコンボチェンジを行う。",
+      "en": "Performs a combo change on the\nselected combo."
+    },
+    {
+      "id": 669,
+      "ja": "oror＋",
+      "en": "OrOr＋"
+    },
+    {
+      "id": 670,
+      "ja": "長押し",
+      "en": " Long Press"
+    },
+    {
+      "id": 671,
+      "ja": "ガタキリバキック",
+      "en": "Gatakiriba Kick"
+    },
+    {
+      "id": 672,
+      "ja": "コンボチェンジ",
+      "en": "Combo Change"
+    },
+    {
+      "id": 673,
+      "ja": "その場で上昇し、空中で無数に分身しなが\nら、一斉にライダーキックで攻撃する。",
+      "en": "It rises on the spot and transforms\ninto countless clones in the air. They\nattack all at once with Rider Kick."
+    },
+    {
+      "id": 674,
+      "ja": "選択したコンボにコンボチェンジを行う。",
+      "en": "Performs a combo change on the\nselected combo."
+    },
+    {
+      "id": 675,
+      "ja": "oror＋",
+      "en": "OrOr＋"
+    },
+    {
+      "id": 676,
+      "ja": "長押し",
+      "en": " Long Press"
+    },
+    {
+      "id": 677,
+      "ja": "ガッシュクロス",
+      "en": "Gouache Cloth"
+    },
+    {
+      "id": 678,
+      "ja": "コンボチェンジ",
+      "en": "Combo Change"
+    },
+    {
+      "id": 679,
+      "ja": "炎をまといながら突進し、両腕のトラクロー\nでＸ字に敵を切り裂く。",
+      "en": "Charges forward while engulfed in\nflames, with both arms of Traclaw.\nCuts the enemy in an X-shape."
+    },
+    {
+      "id": 680,
+      "ja": "選択したコンボにコンボチェンジを行う。",
+      "en": "Performs a combo change on the\nselected combo."
+    },
+    {
+      "id": 681,
+      "ja": "oror＋",
+      "en": "OrOr＋"
+    },
+    {
+      "id": 682,
+      "ja": "長押し",
+      "en": " Long Press"
+    },
+    {
+      "id": 683,
+      "ja": "サゴーゾインパクト",
+      "en": "Sagozo Impact"
+    },
+    {
+      "id": 684,
+      "ja": "コンボチェンジ",
+      "en": "Combo Change"
+    },
+    {
+      "id": 685,
+      "ja": "周囲に地震を発生させ、敵を引き寄せた後、\n両手で強力なパンチを叩き込む。",
+      "en": "After creating an earthquake in the\nsurrounding area and attracting\nenemies, Throw a powerful punch with\nboth hands."
+    },
+    {
+      "id": 686,
+      "ja": "選択したコンボにコンボチェンジを行う。",
+      "en": "Performs a combo change on the\nselected combo."
+    },
+    {
+      "id": 687,
+      "ja": "oror＋",
+      "en": "OrOr＋"
+    },
+    {
+      "id": 688,
+      "ja": "長押し",
+      "en": " Long Press"
+    },
+    {
+      "id": 689,
+      "ja": "プロミネンスドロップ",
+      "en": "Prominence Drop"
+    },
+    {
+      "id": 690,
+      "ja": "コンボチェンジ",
+      "en": "Combo Change"
+    },
+    {
+      "id": 691,
+      "ja": "前方へ上昇し、クロー状に変形させた\nコンドルレッグで急降下しながら攻撃する。",
+      "en": "Rise forward and transform into a claw\nshape Attacks while swooping down with\ncondor legs."
+    },
+    {
+      "id": 692,
+      "ja": "選択したコンボにコンボチェンジを行う。",
+      "en": "Performs a combo change on the\nselected combo."
+    },
+    {
+      "id": 693,
+      "ja": "oror＋",
+      "en": "OrOr＋"
+    },
+    {
+      "id": 694,
+      "ja": "長押し",
+      "en": " Long Press"
+    },
+    {
+      "id": 695,
+      "ja": "オクトバニッシュ",
+      "en": "Octovanish"
+    },
+    {
+      "id": 696,
+      "ja": "コンボチェンジ",
+      "en": "Combo Change"
+    },
+    {
+      "id": 697,
+      "ja": "正面に向かってライダーキックで突進し、\nタコレッグで敵を貫く。",
+      "en": "Charge towards the front with a rider\nkick, Pierce the enemy with Octopus\nLegs."
+    },
+    {
+      "id": 698,
+      "ja": "選択したコンボにコンボチェンジを行う。",
+      "en": "Performs a combo change on the\nselected combo."
+    },
+    {
+      "id": 699,
+      "ja": "",
+      "en": ""
+    },
+    {
+      "id": 700,
+      "ja": "",
+      "en": ""
+    },
+    {
+      "id": 701,
+      "ja": "＋",
+      "en": "+"
+    },
+    {
+      "id": 702,
+      "ja": "",
+      "en": ""
+    },
+    {
+      "id": 703,
+      "ja": "テイルディバイダー",
+      "en": "Tail Divider"
+    },
+    {
+      "id": 704,
+      "ja": "突風",
+      "en": "Gust Of Wind"
+    },
+    {
+      "id": 705,
+      "ja": "ブラスティングフリーザ",
+      "en": "Blasting Freezer"
+    },
+    {
+      "id": 706,
+      "ja": "ストレインドゥーム",
+      "en": "Strain Doom"
+    },
+    {
+      "id": 707,
+      "ja": "テイルディバイダーを尻尾に変形させ、\n周囲を薙ぎ払う。\n\n追加入力で、最大３回まで攻撃が可能。",
+      "en": "Transform the tail divider into a\ntail, Clear the surrounding area.\n\nWith additional input, you can attack\nup to 3 times."
+    },
+    {
+      "id": 708,
+      "ja": "エクスターナルフィンを展開し、正面に\n強烈な突風を起こして敵を吹き飛ばす。",
+      "en": "Deploy the external fins and place\nthem on the front. Creates a strong\ngust of wind that blows away the\nenemy."
+    },
+    {
+      "id": 709,
+      "ja": "エクスターナルフィンを展開し、冷気を\n発生させて正面一帯を凍結させる。",
+      "en": "Deploy external fins to release cold\nair It generates and freezes the\nentire front area."
+    },
+    {
+      "id": 710,
+      "ja": "メダガブリュー・バズーカモードから、\n超強力な破壊光線を放出する。",
+      "en": "From Medagabryu Bazooka mode, Emits a\nsuper powerful destructive ray."
+    },
+    {
+      "id": 711,
+      "ja": "",
+      "en": ""
+    },
+    {
+      "id": 712,
+      "ja": "→",
+      "en": "→"
+    },
+    {
+      "id": 713,
+      "ja": "→",
+      "en": "→"
+    },
+    {
+      "id": 714,
+      "ja": "→",
+      "en": "→"
+    },
+    {
+      "id": 715,
+      "ja": "→",
+      "en": "→"
+    },
+    {
+      "id": 716,
+      "ja": "→",
+      "en": "→"
+    },
+    {
+      "id": 717,
+      "ja": "→",
+      "en": "→"
+    },
+    {
+      "id": 718,
+      "ja": "→",
+      "en": "→"
+    },
+    {
+      "id": 719,
+      "ja": "",
+      "en": ""
+    },
+    {
+      "id": 720,
+      "ja": "＋",
+      "en": "+"
+    },
+    {
+      "id": 721,
+      "ja": "ジャンプ中に",
+      "en": " During The Jump"
+    },
+    {
+      "id": 722,
+      "ja": "ジャンプ中に→",
+      "en": "→ During Jump"
+    },
+    {
+      "id": 723,
+      "ja": "長押し",
+      "en": " Long Press"
+    },
+    {
+      "id": 724,
+      "ja": "ロケットスイッチ",
+      "en": "Rocket Switch"
+    },
+    {
+      "id": 725,
+      "ja": "ハンマースイッチ",
+      "en": "Hammer Switch"
+    },
+    {
+      "id": 726,
+      "ja": "スパイクスイッチ",
+      "en": "Spike Switch"
+    },
+    {
+      "id": 727,
+      "ja": "ウォーター＆フリーズスイッチ",
+      "en": "Water & Freeze Switch"
+    },
+    {
+      "id": 728,
+      "ja": "ジャイアントフットスイッチ",
+      "en": "Giant Foot Switch"
+    },
+    {
+      "id": 729,
+      "ja": "ウインチ＆ボードスイッチ",
+      "en": "Winch & Board Switch"
+    },
+    {
+      "id": 730,
+      "ja": "チェーンソースイッチ",
+      "en": "Chainsaw Switch"
+    },
+    {
+      "id": 731,
+      "ja": "ランチャースイッチ",
+      "en": "Launcher Switch"
+    },
+    {
+      "id": 732,
+      "ja": "レーダー＆ランチャースイッチ",
+      "en": "Radar & Launcher Switch"
+    },
+    {
+      "id": 733,
+      "ja": "ロケット＆ドリル",
+      "en": "Rocket & Drill"
+    },
+    {
+      "id": 734,
+      "ja": "ジャイロスイッチ",
+      "en": "Gyro Switch"
+    },
+    {
+      "id": 735,
+      "ja": "ガトリングスイッチ＆ランチャースイッチ",
+      "en": "Gatling Switch & Launcher Switch"
+    },
+    {
+      "id": 736,
+      "ja": "ステイツチェンジ",
+      "en": "States Change"
+    },
+    {
+      "id": 737,
+      "ja": "ロケットで突撃し、前方の敵を薙ぎ倒す。\n\n溜める事で、攻撃力が増加する。",
+      "en": "Charge with a rocket and mow down the\nenemy in front of you.\n\nBy storing it, your attack power will\nincrease."
+    },
+    {
+      "id": 738,
+      "ja": "ハンマーで力強く地面を叩く。",
+      "en": "Hit the ground forcefully with a\nhammer."
+    },
+    {
+      "id": 739,
+      "ja": "スパイクモジュールで、強烈な３連キック\nを放つ。",
+      "en": "Powerful triple kick with spike module\nemit."
+    },
+    {
+      "id": 740,
+      "ja": "前方に水と冷気を噴射し、敵を氷漬けにす\nる。",
+      "en": "Sprays water and cold air in front of\nyou, freezing the enemy. Ru."
+    },
+    {
+      "id": 741,
+      "ja": "空気の圧力で、前方の敵を踏みつける。\n\n追加入力で、最大５回まで攻撃が可能。",
+      "en": "Stomps the enemy in front of you with\nair pressure.\n\nWith additional input, you can attack\nup to 5 times."
+    },
+    {
+      "id": 742,
+      "ja": "足にボードモジュールを装着し、勢いよく\n体当たりする。",
+      "en": "Attach the board module to your feet\nand move vigorously. Hit your body."
+    },
+    {
+      "id": 743,
+      "ja": "足にチェーンソーモジュールを装着し、\n３連キックで攻撃する。",
+      "en": "Attach a chainsaw module to your leg,\nAttacks with 3 consecutive kicks."
+    },
+    {
+      "id": 744,
+      "ja": "前方にミサイルを発射して攻撃する。",
+      "en": "Attack by firing a missile forward."
+    },
+    {
+      "id": 745,
+      "ja": "レーダーで敵をロックオンし、ミサイルを\n大量に発射して攻撃する。",
+      "en": "Lock on to the enemy with radar and\nfire missiles Attack by firing a large\namount of fire."
+    },
+    {
+      "id": 746,
+      "ja": "ロケットで敵を打ち上げた後、ドリルで\n空中にいる敵を追撃する。",
+      "en": "After launching an enemy with a\nrocket, use a drill to Pursue enemies\nin the air."
+    },
+    {
+      "id": 747,
+      "ja": "左腕にジャイロを装着し、ホバリング移動\nを行う。",
+      "en": "Attach a gyro to your left arm and\nmove by hovering do."
+    },
+    {
+      "id": 748,
+      "ja": "地上の敵に対し、ガトリングとミサイルを\n乱射する。",
+      "en": "Gatling and missiles against ground\nenemies Shoot randomly."
+    },
+    {
+      "id": 749,
+      "ja": "選択したステイツにステイツチェンジを行\nう。",
+      "en": "Perform a state change to the selected\nstate. Uh."
+    },
+    {
+      "id": 750,
+      "ja": "",
+      "en": ""
+    },
+    {
+      "id": 751,
+      "ja": "",
+      "en": ""
+    },
+    {
+      "id": 752,
+      "ja": "＋",
+      "en": "+"
+    },
+    {
+      "id": 753,
+      "ja": "長押し",
+      "en": " Long Press"
+    },
+    {
+      "id": 754,
+      "ja": "ライダー１００億ボルトバースト",
+      "en": "Rider 10 Billion Volt Burst"
+    },
+    {
+      "id": 755,
+      "ja": "ライダー１００億ボルトブレイク",
+      "en": "Rider 10 Billion Volt Break"
+    },
+    {
+      "id": 756,
+      "ja": "ライダー電光ドリルキック",
+      "en": "Rider Lightning Drill Kick"
+    },
+    {
+      "id": 757,
+      "ja": "ステイツチェンジ",
+      "en": "States Change"
+    },
+    {
+      "id": 758,
+      "ja": "ビリーザロッドを地面に突き刺し、電撃を\n走らせて、周囲を攻撃する。",
+      "en": "Push Billy the Rod into the ground and\nsend out an electric shock. Run and\nattack the surrounding area."
+    },
+    {
+      "id": 759,
+      "ja": "ビリーザロッドに電気をまとい、強烈な\n横薙ぎを行う。\n\nボタン長押しで、横薙ぎの前に前方へ突進\nを行う。",
+      "en": "Billy the Rod is electrified and\nintense. Perform Yokonagi.\n\nPress and hold the button to lunge\nforward before Yokonagigi. do."
+    },
+    {
+      "id": 760,
+      "ja": "ウインチ＆ボードで体当たりした後、電気\nをまとったドリルキックで追撃する。",
+      "en": "Electricity after hitting with winch &\nboard Follow up with a drill kick\ncovered in."
+    },
+    {
+      "id": 761,
+      "ja": "選択したステイツに、ステイツチェンジを\n行う。",
+      "en": "State change to selected states\ndo"
+    },
+    {
+      "id": 762,
+      "ja": "",
+      "en": ""
+    },
+    {
+      "id": 763,
+      "ja": "",
+      "en": ""
+    },
+    {
+      "id": 764,
+      "ja": "＋",
+      "en": "+"
+    },
+    {
+      "id": 765,
+      "ja": "長押し",
+      "en": " Long Press"
+    },
+    {
+      "id": 766,
+      "ja": "ハンマー＆ファイヤー",
+      "en": "Hammer & Fire"
+    },
+    {
+      "id": 767,
+      "ja": "消火モード",
+      "en": "Fire extinguishing mode"
+    },
+    {
+      "id": 768,
+      "ja": "ライダー爆熱シュート",
+      "en": "Rider explosive shoot"
+    },
+    {
+      "id": 769,
+      "ja": "ステイツチェンジ",
+      "en": "States Change"
+    },
+    {
+      "id": 770,
+      "ja": "ハンマーで横殴りをした後、正面に火炎弾\nを連射する。",
+      "en": "After a side blow with a hammer, a\nflame bomb hits the front. Fire\ncontinuously."
+    },
+    {
+      "id": 771,
+      "ja": "ドリルを地面に刺し、その場で高速回転し\nながら周囲に消火弾を放射する。",
+      "en": "Stick the drill into the ground and\nrotate it at high speed on the spot.\nFire extinguishing shells in the\nsurrounding area."
+    },
+    {
+      "id": 772,
+      "ja": "前方に、灼熱の炎を噴射して攻撃する。\n\n溜める事によって、両足にガトリングと\nランチャーを装着し、同時攻撃を行う。",
+      "en": "Attacks by spraying scorching flames\nforward.\n\nGatling on both legs by accumulating\nEquip a launcher and attack\nsimultaneously."
+    },
+    {
+      "id": 773,
+      "ja": "選択したステイツに、ステイツチェンジを\n行う。",
+      "en": "State change to selected states\ndo"
+    },
+    {
+      "id": 774,
+      "ja": "oror＋",
+      "en": "OrOr＋"
+    },
+    {
+      "id": 775,
+      "ja": "長押し",
+      "en": " Long Press"
+    },
+    {
+      "id": 776,
+      "ja": "ライダー超電磁ボンバー",
+      "en": "Rider Super Electromagnetic Bomber"
+    },
+    {
+      "id": 777,
+      "ja": "ステイツチェンジ",
+      "en": "States Change"
+    },
+    {
+      "id": 778,
+      "ja": "ＮＳマグネットキャノンに合体させ、正面\nに強力な電磁エネルギー弾を発射する。",
+      "en": "Combined with NS Magnet Cannon, front\nFires a powerful electromagnetic\nenergy bullet."
+    },
+    {
+      "id": 779,
+      "ja": "選択したステイツに、ステイツチェンジを\n行う。",
+      "en": "State change to selected states\ndo"
+    },
+    {
+      "id": 780,
+      "ja": "",
+      "en": ""
+    },
+    {
+      "id": 781,
+      "ja": "",
+      "en": ""
+    },
+    {
+      "id": 782,
+      "ja": "＋",
+      "en": "+"
+    },
+    {
+      "id": 783,
+      "ja": "",
+      "en": ""
+    },
+    {
+      "id": 784,
+      "ja": "ランチャー＆フリーズ",
+      "en": "Launcher & Freeze"
+    },
+    {
+      "id": 785,
+      "ja": "ジャイアントフット＆フリーズ",
+      "en": "Giant Foot & Freeze"
+    },
+    {
+      "id": 786,
+      "ja": "ロケット＆エレキ",
+      "en": "Rocket & Electric"
+    },
+    {
+      "id": 787,
+      "ja": "ライダー超銀河フィニッシュ",
+      "en": "Rider Super Galaxy Finish"
+    },
+    {
+      "id": 788,
+      "ja": "凍結効果のあるミサイルを前方に連射し、\n広範囲の敵を氷漬けにする。",
+      "en": "Fires missiles with a freezing effect\nforward, Freezes enemies in a wide\narea."
+    },
+    {
+      "id": 789,
+      "ja": "空気の圧力を凍結させ、前方広範囲の敵を\n押し潰す。\n\n追加入力で、最大３回まで攻撃が可能。",
+      "en": "Freezes air pressure and attacks\nenemies in a wide area in front of\nyou. crush.\n\nWith additional input, you can attack\nup to 3 times."
+    },
+    {
+      "id": 790,
+      "ja": "ロケットで突進し、電気を帯びたバリズン\nソードで連続斬り。\n\nボタン長押しで、突進する距離が延びる。",
+      "en": "Ballizun charges with a rocket and is\ncharged with electricity. Continuous\nslash with sword.\n\nIf you hold down the button, the\ndistance you charge will increase."
+    },
+    {
+      "id": 791,
+      "ja": "バリズンソードにコズミックエナジーをま\nとい、前方に斬撃を飛ばして敵を攻撃する。",
+      "en": "Put Cosmic Energy into the Barizun\nSword. Attacks the enemy by sending a\nslash forward."
+    },
+    {
+      "id": 792,
+      "ja": "",
+      "en": ""
+    },
+    {
+      "id": 793,
+      "ja": "",
+      "en": ""
+    },
+    {
+      "id": 794,
+      "ja": "＋",
+      "en": "+"
+    },
+    {
+      "id": 795,
+      "ja": "長押し",
+      "en": " Long Press"
+    },
+    {
+      "id": 796,
+      "ja": "ビッグ",
+      "en": "Big"
+    },
+    {
+      "id": 797,
+      "ja": "キックストライク",
+      "en": "Kick Strike"
+    },
+    {
+      "id": 798,
+      "ja": "ドラゴンブレス",
+      "en": "Dragon Breath"
+    },
+    {
+      "id": 799,
+      "ja": "スタイルチェンジ",
+      "en": "Style Change"
+    },
+    {
+      "id": 800,
+      "ja": "右手を巨大化させて、上から下に叩きつけ\nた後、周囲を薙ぎ払って敵を吹き飛ばす。",
+      "en": "Make your right hand huge and slam it\nfrom top to bottom After that, mow\ndown the surrounding area and blow\naway the enemies."
+    },
+    {
+      "id": 801,
+      "ja": "足に炎をまといながら、前方に突進。当た\nった敵を上空に浮かせて、ライダーキック\nを放つ。",
+      "en": "Charge forward while your legs are\ncovered in flames. I won Float the\nenemy in the sky and perform a rider\nkick. emit."
+    },
+    {
+      "id": 802,
+      "ja": "フレイムドラゴンに進化し、その場で上昇。\nドラゴンの口から、巨大な火炎を放射して\n攻撃する。",
+      "en": "Evolves into Flame Dragon and rises on\nthe spot. A huge flame emitted from\nthe dragon's mouth. attack."
+    },
+    {
+      "id": 803,
+      "ja": "選択したスタイルに、スタイルチェンジを\n行う。",
+      "en": "Style change to the selected style\ndo"
+    },
+    {
+      "id": 804,
+      "ja": "",
+      "en": ""
+    },
+    {
+      "id": 805,
+      "ja": "",
+      "en": ""
+    },
+    {
+      "id": 806,
+      "ja": "＋",
+      "en": "+"
+    },
+    {
+      "id": 807,
+      "ja": "長押し",
+      "en": " Long Press"
+    },
+    {
+      "id": 808,
+      "ja": "バインド",
+      "en": "Bind"
+    },
+    {
+      "id": 809,
+      "ja": "ライト",
+      "en": "Light"
+    },
+    {
+      "id": 810,
+      "ja": "ブリザード",
+      "en": "Blizzard"
+    },
+    {
+      "id": 811,
+      "ja": "スタイルチェンジ",
+      "en": "Style Change"
+    },
+    {
+      "id": 812,
+      "ja": "地面に魔法陣を展開し、鎖を召喚。魔法陣\nの中に入った敵を、鎖で拘束する。",
+      "en": "Deploys a magic circle on the ground\nand summons chains. magic circle\nEnemies who enter are restrained with\nchains."
+    },
+    {
+      "id": 813,
+      "ja": "まばゆい光を周囲に放ち、敵の目がくらん\nだ隙に前方へ突進して、連続斬りを行う。",
+      "en": "Emits a dazzling light around you,\nblinding your enemies. Take this\nopportunity to rush forward and\nperform a series of slashes."
+    },
+    {
+      "id": 814,
+      "ja": "ウォータードラゴンに進化し、周囲を凍結\nさせる。その後、尻尾を振り回し、凍った\n敵を薙ぎ払う。",
+      "en": "Evolves into a water dragon and\nfreezes the surroundings. let Then he\nswung his tail around and froze. mow\ndown the enemy."
+    },
+    {
+      "id": 815,
+      "ja": "選択したスタイルに、スタイルチェンジを\n行う。",
+      "en": "Style change to the selected style\ndo"
+    },
+    {
+      "id": 816,
+      "ja": "",
+      "en": ""
+    },
+    {
+      "id": 817,
+      "ja": "",
+      "en": ""
+    },
+    {
+      "id": 818,
+      "ja": "＋",
+      "en": "+"
+    },
+    {
+      "id": 819,
+      "ja": "長押し",
+      "en": " Long Press"
+    },
+    {
+      "id": 820,
+      "ja": "ディフェンド",
+      "en": "Defend"
+    },
+    {
+      "id": 821,
+      "ja": "ドリル",
+      "en": "Drill"
+    },
+    {
+      "id": 822,
+      "ja": "グラビティ",
+      "en": "Gravity"
+    },
+    {
+      "id": 823,
+      "ja": "スタイルチェンジ",
+      "en": "Style Change"
+    },
+    {
+      "id": 824,
+      "ja": "目の前に土の壁を召喚し、敵の攻撃を防御\nする。",
+      "en": "Summons a wall of earth in front of\nyou to defend against enemy attacks. I\nwill."
+    },
+    {
+      "id": 825,
+      "ja": "その場で真上に上昇。地面に向かって高速\n回転しながら、落下して衝撃波を起こし、\n周囲の敵を攻撃する。",
+      "en": "Climb straight up on the spot. fast\ntowards the ground While rotating, it\nfalls and causes a shock wave, Attack\nsurrounding enemies."
+    },
+    {
+      "id": 826,
+      "ja": "ランドドラゴンに進化し、正面に魔法陣を\n展開。魔法陣から重力場を発生させ、敵を\n地面に叩きつける。",
+      "en": "Evolves into a land dragon and has a\nmagic circle in front of it. Expand.\nGenerates a gravitational field from\nthe magic circle and destroys the\nenemy. Slam it on the ground."
+    },
+    {
+      "id": 827,
+      "ja": "選択したスタイルに、スタイルチェンジを\n行う。",
+      "en": "Style change to the selected style\ndo"
+    },
+    {
+      "id": 828,
+      "ja": "",
+      "en": ""
+    },
+    {
+      "id": 829,
+      "ja": "",
+      "en": ""
+    },
+    {
+      "id": 830,
+      "ja": "＋",
+      "en": "+"
+    },
+    {
+      "id": 831,
+      "ja": "ジャンプ中",
+      "en": "Jumping"
+    },
+    {
+      "id": 832,
+      "ja": "長押し",
+      "en": " Long Press"
+    },
+    {
+      "id": 833,
+      "ja": "エクステンド",
+      "en": "Extend"
+    },
+    {
+      "id": 834,
+      "ja": "スラッシュストライク",
+      "en": "Slash Strike"
+    },
+    {
+      "id": 835,
+      "ja": "サンダー",
+      "en": "Thunder"
+    },
+    {
+      "id": 836,
+      "ja": "滑空",
+      "en": "Gliding"
+    },
+    {
+      "id": 837,
+      "ja": "スタイルチェンジ",
+      "en": "Style Change"
+    },
+    {
+      "id": 838,
+      "ja": "右腕を伸ばし、その場で高速回転しながら\n上昇。周囲の敵を上空へ打ち上げる。",
+      "en": "Extend your right arm and rotate at\nhigh speed on the spot. Rise. Launch\nsurrounding enemies into the sky."
+    },
+    {
+      "id": 839,
+      "ja": "正面に竜巻を発生させ、当たった敵を空中\nに浮かせた後、斬撃を飛ばして敵を追撃。",
+      "en": "Creates a tornado in front of you,\nsending enemies hit into the air.\nAfter floating, it chases the enemy\nwith a slash attack."
+    },
+    {
+      "id": 840,
+      "ja": "ハリケーンドラゴンに進化し、空中に上昇。\nその後、展開した魔法陣から、雷を発生さ\nせて地上を攻撃。",
+      "en": "Evolves into Hurricane Dragon and\nrises into the air. After that,\nlightning was generated from the\ndeployed magic circle. attack on the\nground."
+    },
+    {
+      "id": 841,
+      "ja": "ボタンを押している間、空中を滑るように、\n前方へ飛行する。",
+      "en": "As long as you hold down the button,\nyou will glide through the air. Fly\nforward."
+    },
+    {
+      "id": 842,
+      "ja": "選択したスタイルに、スタイルチェンジを\n行う。",
+      "en": "Style change to the selected style\ndo"
+    },
+    {
+      "id": 843,
+      "ja": "",
+      "en": ""
+    },
+    {
+      "id": 844,
+      "ja": "",
+      "en": ""
+    },
+    {
+      "id": 845,
+      "ja": "＋",
+      "en": "+"
+    },
+    {
+      "id": 846,
+      "ja": "ジャンプ中",
+      "en": "Jumping"
+    },
+    {
+      "id": 847,
+      "ja": "",
+      "en": ""
+    },
+    {
+      "id": 848,
+      "ja": "ブリザード",
+      "en": "Blizzard"
+    },
+    {
+      "id": 849,
+      "ja": "グラビティ",
+      "en": "Gravity"
+    },
+    {
+      "id": 850,
+      "ja": "サンダー",
+      "en": "Thunder"
+    },
+    {
+      "id": 851,
+      "ja": "滑空",
+      "en": "Gliding"
+    },
+    {
+      "id": 852,
+      "ja": "ドラゴン乱舞",
+      "en": "Dragon Dance"
+    },
+    {
+      "id": 853,
+      "ja": "その場で周囲を凍結させた後、尻尾を振り\n回し、凍った敵を薙ぎ払う。",
+      "en": "After freezing the surroundings on the\nspot, it shakes its tail. Turn and mow\ndown frozen enemies."
+    },
+    {
+      "id": 854,
+      "ja": "正面に魔法陣を展開。魔法陣から重力場を\n発生させ、敵を地面に叩きつける。",
+      "en": "Deploy a magic circle in front of you.\nGravity field from magic circle\nActivate and slam the enemy to the\nground."
+    },
+    {
+      "id": 855,
+      "ja": "空中に上昇した後、展開した魔法陣から、\n雷を発生させて地上を攻撃。",
+      "en": "After rising into the air, from the\nmagic circle that unfolded, Attacks\nthe ground by generating lightning."
+    },
+    {
+      "id": 856,
+      "ja": "ボタンを押している間、空中を滑るように、\n前方へ飛行する。",
+      "en": "As long as you hold down the button,\nyou will glide through the air. Fly\nforward."
+    },
+    {
+      "id": 857,
+      "ja": "両手の爪で斬りつけながら突進し、空中へ\n打ち上げた後、ドラゴンの口から強力な\n火炎を放射し、敵を攻撃。",
+      "en": "Rush into the air while slashing with\nboth claws. After launching, a\npowerful Emit flame and attack the\nenemy."
+    },
+    {
+      "id": 858,
+      "ja": "",
+      "en": ""
+    },
+    {
+      "id": 859,
+      "ja": "",
+      "en": ""
+    },
+    {
+      "id": 860,
+      "ja": "＋",
+      "en": "+"
+    },
+    {
+      "id": 861,
+      "ja": "長押し",
+      "en": " Long Press"
+    },
+    {
+      "id": 862,
+      "ja": "長押し",
+      "en": " Long Press"
+    },
+    {
+      "id": 863,
+      "ja": "エースラッシャー",
+      "en": "Ace Rusher"
+    },
+    {
+      "id": 864,
+      "ja": "ダイナミックエース",
+      "en": "Dynamic Ace"
+    },
+    {
+      "id": 865,
+      "ja": "アクセルグランツァー",
+      "en": "Axel Granzer"
+    },
+    {
+      "id": 866,
+      "ja": "パワースロットル",
+      "en": "Power Throttle"
+    },
+    {
+      "id": 867,
+      "ja": "強化アダプター装着",
+      "en": "Attaching reinforcement adapter"
+    },
+    {
+      "id": 868,
+      "ja": "当たると爆発するＡ字型のエネルギー弾を、\n前方に発射する。",
+      "en": "An A-shaped energy bullet that\nexplodes on impact. Fire forward."
+    },
+    {
+      "id": 869,
+      "ja": "「Ａ」の字を描く様に、正面広範囲を３回\n連続で斬りつける。",
+      "en": "3 times in a wide area in front of you\nas if drawing the letter “A” Slash\ncontinuously."
+    },
+    {
+      "id": 870,
+      "ja": "パワースロットルをひねった後、勢いよく\n前方に突進。\n\n敵にヒットすると、強力な跳び回し蹴りを\n放つ。",
+      "en": "After twisting the power throttle,\nvigorously Rush forward.\n\nIf you hit an enemy, perform a\npowerful jumping roundhouse kick.\nRelease."
+    },
+    {
+      "id": 871,
+      "ja": "ベルトのパワースロットルをひねり、\nメモリの力を増幅させる。\n\n一定量溜まると、必殺技が強化される。",
+      "en": "Twist the power throttle on the belt,\nAmplify the power of memory.\n\nWhen a certain amount is accumulated,\nthe special move will be strengthened."
+    },
+    {
+      "id": 872,
+      "ja": "アクセルブースターに変身する。",
+      "en": "Transforms into an accelerator\nbooster."
+    },
+    {
+      "id": 873,
+      "ja": "",
+      "en": ""
+    },
+    {
+      "id": 874,
+      "ja": "",
+      "en": ""
+    },
+    {
+      "id": 875,
+      "ja": "＋",
+      "en": "+"
+    },
+    {
+      "id": 876,
+      "ja": "長押し",
+      "en": " Long Press"
+    },
+    {
+      "id": 877,
+      "ja": "ジャンプ中",
+      "en": "Jumping"
+    },
+    {
+      "id": 878,
+      "ja": "エースラッシャー",
+      "en": "Ace Rusher"
+    },
+    {
+      "id": 879,
+      "ja": "ダイナミックエース",
+      "en": "Dynamic Ace"
+    },
+    {
+      "id": 880,
+      "ja": "アクセルグランツァー",
+      "en": "Axel Granzer"
+    },
+    {
+      "id": 881,
+      "ja": "パワースロットル",
+      "en": "Power Throttle"
+    },
+    {
+      "id": 882,
+      "ja": "滑空",
+      "en": "Gliding"
+    },
+    {
+      "id": 883,
+      "ja": "当たると爆発するＡ字型のエネルギー弾を、\n前方に発射する。",
+      "en": "An A-shaped energy bullet that\nexplodes on impact. Fire forward."
+    },
+    {
+      "id": 884,
+      "ja": "「Ａ」の字を描く様に、正面広範囲を３回\n連続で斬りつける。",
+      "en": "3 times in a wide area in front of you\nas if drawing the letter “A” Slash\ncontinuously."
+    },
+    {
+      "id": 885,
+      "ja": "パワースロットルをひねった後、勢いよく\n前方に突進。\n\n敵にヒットすると、強力な跳び回し蹴りを\n放つ。",
+      "en": "After twisting the power throttle,\nvigorously Rush forward.\n\nIf you hit an enemy, perform a\npowerful jumping roundhouse kick.\nRelease."
+    },
+    {
+      "id": 886,
+      "ja": "ベルトのパワースロットルをひねり、メモ\nリの力を増幅させる。\n\n一定量溜まると、必殺技が強化される。",
+      "en": "Twist the power throttle on the belt\nand note Amplify the power of Ri.\n\nWhen a certain amount is accumulated,\nthe special move will be strengthened."
+    },
+    {
+      "id": 887,
+      "ja": "ボタンを押している間、空中を滑るように、\n前方へ飛行する。",
+      "en": "As long as you hold down the button,\nyou will glide through the air. Fly\nforward."
+    },
+    {
+      "id": 888,
+      "ja": "",
+      "en": ""
+    },
+    {
+      "id": 889,
+      "ja": "",
+      "en": ""
+    },
+    {
+      "id": 890,
+      "ja": "＋",
+      "en": "+"
+    },
+    {
+      "id": 891,
+      "ja": "",
+      "en": ""
+    },
+    {
+      "id": 892,
+      "ja": "高速移動キック",
+      "en": "Fast Moving Kick"
+    },
+    {
+      "id": 893,
+      "ja": "高速連続キック",
+      "en": "High Speed Continuous Kick"
+    },
+    {
+      "id": 894,
+      "ja": "マシンガンスラッシャー",
+      "en": "Machine Gun Slasher"
+    },
+    {
+      "id": 895,
+      "ja": "マシンガンスパイク",
+      "en": "Machine Gun Spike"
+    },
+    {
+      "id": 896,
+      "ja": "目にも止まらぬ速さで前方へ高速移動した\n後、強力な回し蹴りを放つ。",
+      "en": "It moved forward at a speed that was\nunnoticeable. Afterwards, unleash a\npowerful roundhouse kick."
+    },
+    {
+      "id": 897,
+      "ja": "前方に対して、無数の蹴りを連発する。\n\nボタン連打で攻撃回数が増加する。",
+      "en": "Fires countless kicks in succession\ntowards the front.\n\nThe number of attacks increases by\npressing the button repeatedly."
+    },
+    {
+      "id": 898,
+      "ja": "エンジンブレードで前方を攻撃。\n\n敵にヒットすると、その後、超高速で連続\n斬りを行う。",
+      "en": "Attack the front with the engine\nblade.\n\nWhen you hit an enemy, it will\ncontinue at super high speed. Perform\na slash."
+    },
+    {
+      "id": 899,
+      "ja": "前方に向かって連続で攻撃を繰り出し、そ\nの後、前方広範囲に無数の蹴りを叩きこむ。",
+      "en": "Continuous attacks towards the front,\nAfter that, he unleashes countless\nkicks in a wide area in front of him."
+    },
+    {
+      "id": 900,
+      "ja": "",
+      "en": ""
+    },
+    {
+      "id": 901,
+      "ja": "",
+      "en": ""
+    },
+    {
+      "id": 902,
+      "ja": "＋",
+      "en": "+"
+    },
+    {
+      "id": 903,
+      "ja": "ダッシュ中に放す",
+      "en": "Release While Dashing"
+    },
+    {
+      "id": 904,
+      "ja": "飛び膝蹴り中に放す",
+      "en": "Release during flying knee kick"
+    },
+    {
+      "id": 905,
+      "ja": "放さない",
+      "en": "Don'T Let Go"
+    },
+    {
+      "id": 906,
+      "ja": "長押し",
+      "en": " Long Press"
+    },
+    {
+      "id": 907,
+      "ja": "長押し",
+      "en": " Long Press"
+    },
+    {
+      "id": 908,
+      "ja": "長押し",
+      "en": " Long Press"
+    },
+    {
+      "id": 909,
+      "ja": "長押し",
+      "en": " Long Press"
+    },
+    {
+      "id": 910,
+      "ja": "長押し",
+      "en": " Long Press"
+    },
+    {
+      "id": 911,
+      "ja": "バースバスター",
+      "en": "Birth Buster"
+    },
+    {
+      "id": 912,
+      "ja": "三段回し蹴り",
+      "en": "Triple Roundhouse Kick"
+    },
+    {
+      "id": 913,
+      "ja": "ダッシュ",
+      "en": "Dash"
+    },
+    {
+      "id": 914,
+      "ja": "スライディング",
+      "en": "Sliding"
+    },
+    {
+      "id": 915,
+      "ja": "ドロップキック",
+      "en": "Drop Kick"
+    },
+    {
+      "id": 916,
+      "ja": "ジャーマンスープレックス",
+      "en": "German Suplex"
+    },
+    {
+      "id": 917,
+      "ja": "ドリルアーム",
+      "en": "Drill Arm"
+    },
+    {
+      "id": 918,
+      "ja": "ショベルアーム",
+      "en": "Excavator Arm"
+    },
+    {
+      "id": 919,
+      "ja": "クレーンアーム",
+      "en": "Crane Arm"
+    },
+    {
+      "id": 920,
+      "ja": "キャタピラレッグ",
+      "en": "Caterpillar Legs"
+    },
+    {
+      "id": 921,
+      "ja": "ブレストキャノン",
+      "en": "Breast Cannon"
+    },
+    {
+      "id": 922,
+      "ja": "正面にセルメダルのエネルギー弾を乱射。\n\nボタン長押しで攻撃時間が延びるが、その\n分、セルメダルを消費する。",
+      "en": "Fires Cell Medal energy bullets at the\nfront.\n\nLong-pressing the button will extend\nthe attack time, but minutes, consumes\ncell medals."
+    },
+    {
+      "id": 923,
+      "ja": "強烈な回し蹴りで、周囲の敵を薙ぎ払って\n攻撃。\n\n追加入力で、最大３回まで攻撃が可能。",
+      "en": "Mow down surrounding enemies with a\npowerful roundhouse kick. Attack.\n\nWith additional input, you can attack\nup to 3 times."
+    },
+    {
+      "id": 924,
+      "ja": "前方へ素早く突進し、敵にヒットすると、\n飛び膝蹴りを放つ。\n\nボタンを放すタイミングにより、技が派生。",
+      "en": "Rush forward quickly and hit the\nenemy, He delivers a flying knee kick.\n\nThe technique is derived depending on\nthe timing of releasing the button."
+    },
+    {
+      "id": 925,
+      "ja": "その場で素早くしゃがみ、スライディング\nをして正面の敵を転ばせる。",
+      "en": "Quickly crouch and slide on the spot\nto make the enemy in front fall."
+    },
+    {
+      "id": 926,
+      "ja": "飛び膝蹴りでのけぞった敵を、ドロップ\nキックで遠くまで吹き飛ばす。",
+      "en": "Drops the enemy who was knocked back\nby a flying knee kick. Kick it to send\nit flying far away."
+    },
+    {
+      "id": 927,
+      "ja": "敵の後ろを取り、ジャーマンスープレックス\nを叩き込む。\n\n腰が深く沈んだ時にボタンを放すと、攻撃\n力が増加する。",
+      "en": "Get behind your opponent and do a\nGerman suplex Hit it.\n\nIf you release the button when your\nhips sink deep, you can attack. Power\nincreases."
+    },
+    {
+      "id": 928,
+      "ja": "正面にいる敵を、右腕のドリルで攻撃する\n３段技。\n\nセルメダルを消費する。",
+      "en": "Attack the enemy in front of you with\nthe drill in your right arm. 3-stage\ntechnique.\n\nConsumes cell medals."
+    },
+    {
+      "id": 929,
+      "ja": "左腕に装着したショベルで正面の敵を掴み、\nその場で振り回して周囲を攻撃。\n\nセルメダルを消費する。",
+      "en": "Grab the enemy in front of you with\nthe shovel attached to your left arm.\nSwing around on the spot and attack\nthe surrounding area.\n\nConsumes cell medals."
+    },
+    {
+      "id": 930,
+      "ja": "右腕に装着したクレーンを、前方に向かっ\nて発射し、敵を掴んで引き寄せる。\n\nセルメダルを消費する。",
+      "en": "Move the crane attached to your right\narm forward. Fire it and grab the\nenemy and pull them towards you.\n\nConsumes cell medals."
+    },
+    {
+      "id": 931,
+      "ja": "両足にキャタピラを装着して突進し、敵を\n巻き込んで移動、攻撃を行う。\n\nセルメダルを消費する。",
+      "en": "Attach caterpillars to both legs and\ncharge forward, attacking the enemy.\nEngage them to move and attack.\n\nConsumes cell medals."
+    },
+    {
+      "id": 932,
+      "ja": "正面に、強力なエネルギー弾を複数連続で\n発射する。\n\nセルメダルを消費する。",
+      "en": "Fire multiple powerful energy bullets\nin a row in front of you. fire.\n\nConsumes cell medals."
+    },
+    {
+      "id": 933,
+      "ja": "",
+      "en": ""
+    },
+    {
+      "id": 934,
+      "ja": "",
+      "en": ""
+    },
+    {
+      "id": 935,
+      "ja": "＋",
+      "en": "+"
+    },
+    {
+      "id": 936,
+      "ja": "",
+      "en": ""
+    },
+    {
+      "id": 937,
+      "ja": "ショベルアーム",
+      "en": "Excavator Arm"
+    },
+    {
+      "id": 938,
+      "ja": "ブレストキャノン",
+      "en": "Breast Cannon"
+    },
+    {
+      "id": 939,
+      "ja": "ブレストキャノン（フルパワー）",
+      "en": "Breast Cannon (Full Power)"
+    },
+    {
+      "id": 940,
+      "ja": "ブレストキャノン＋ドリルアーム",
+      "en": "Breast Cannon + Drill Arm"
+    },
+    {
+      "id": 941,
+      "ja": "左腕に装着したショベルで正面の敵を掴み、\nその場で振り回して周囲を攻撃。",
+      "en": "Grab the enemy in front of you with\nthe shovel attached to your left arm.\nSwing around on the spot and attack\nthe surrounding area."
+    },
+    {
+      "id": 942,
+      "ja": "正面に、強力なエネルギー弾を複数連続で\n発射する。",
+      "en": "Fire multiple powerful energy bullets\nin a row in front of you. fire."
+    },
+    {
+      "id": 943,
+      "ja": "正面に、エネルギーを増幅させた超強力な\nレーザーを放射する。",
+      "en": "On the front, a super powerful one\nwith amplified energy. Emit laser."
+    },
+    {
+      "id": 944,
+      "ja": "前方に超強力なレーザーを放射した後、\n右腕のドリルを回転させながら突進し、\n敵を薙ぎ払う。",
+      "en": "After emitting a super powerful laser\nforward, He charges while rotating the\ndrill in his right arm, mow down the\nenemy."
+    },
+    {
+      "id": 945,
+      "ja": "",
+      "en": ""
+    },
+    {
+      "id": 946,
+      "ja": "",
+      "en": ""
+    },
+    {
+      "id": 947,
+      "ja": "＋",
+      "en": "+"
+    },
+    {
+      "id": 948,
+      "ja": "長押し",
+      "en": " Long Press"
+    },
+    {
+      "id": 949,
+      "ja": "",
+      "en": ""
+    },
+    {
+      "id": 950,
+      "ja": "長押し",
+      "en": " Long Press"
+    },
+    {
+      "id": 951,
+      "ja": "長押し",
+      "en": " Long Press"
+    },
+    {
+      "id": 952,
+      "ja": "長押し",
+      "en": " Long Press"
+    },
+    {
+      "id": 953,
+      "ja": "スターライトシャワー",
+      "en": "Starlight Shower"
+    },
+    {
+      "id": 954,
+      "ja": "スターライトシャワー・ラッシュ",
+      "en": "Starlight Shower Rush"
+    },
+    {
+      "id": 955,
+      "ja": "スターライトフィニッシュ",
+      "en": "Starlight Finish"
+    },
+    {
+      "id": 956,
+      "ja": "ジャンプキャンセル",
+      "en": "Jump Cancel"
+    },
+    {
+      "id": 957,
+      "ja": "メテオストライク",
+      "en": "Meteor Strike"
+    },
+    {
+      "id": 958,
+      "ja": "ジュピターハンマー",
+      "en": "Jupiter Hammer"
+    },
+    {
+      "id": 959,
+      "ja": "サターンソーサリー",
+      "en": "Saturn Sorcery"
+    },
+    {
+      "id": 960,
+      "ja": "マーズブレイカー",
+      "en": "Mars Breaker"
+    },
+    {
+      "id": 961,
+      "ja": "その場で正拳突きを行う。\n\n敵にヒットすると、前進し、連続突きを\n叩き込む。溜め時間によって、攻撃力と\n範囲が増加する。",
+      "en": "Perform a true fist punch on the spot.\n\nWhen you hit an enemy, move forward\nand make continuous thrusts. Hit it\nin. Depending on the charging time,\nthe attack power and Range increases."
+    },
+    {
+      "id": 962,
+      "ja": "正面に向かって、右腕からエネルギー弾を\n連続発射。\n\n溜め時間によって、攻撃力と範囲が増加す\nる。",
+      "en": "Head straight ahead and shoot an\nenergy bullet from your right arm.\nContinuous firing.\n\nAttack power and range increase\ndepending on charging time. Ru."
+    },
+    {
+      "id": 963,
+      "ja": "その場で飛び上がり、前方へライダー\nキックを行う。\n\n溜め時間によって、攻撃力と範囲が増加す\nる。",
+      "en": "Jump up on the spot and ride forward\nperform a kick.\n\nAttack power and range increase\ndepending on charging time. Ru."
+    },
+    {
+      "id": 964,
+      "ja": "ボタンを押し続けると、その場で力を溜め\n続ける。\n\nボタンを放すと、勢いよく正面に突進し、\n強力なパンチを叩き込む。",
+      "en": "If you keep pressing the button, power\nwill be accumulated on the spot.\nContinue.\n\nWhen you let go of the button, it\nrushes forward, Throw a powerful\npunch."
+    },
+    {
+      "id": 965,
+      "ja": "各技の硬直時間中にジャンプをする事で、\n硬直時間をキャンセルする事ができる。",
+      "en": "By jumping during the recovery time of\neach technique, Recovery time can be\ncanceled."
+    },
+    {
+      "id": 966,
+      "ja": "木星型エネルギーを生み出し、正面に向か\nって、ガード不能効果のある超強烈な正拳\n突きを行う。",
+      "en": "Generate Jupiter-type energy and head\ntowards the front So, a super strong\nstraight fist with an unblockable\neffect. Perform a thrust."
+    },
+    {
+      "id": 967,
+      "ja": "土星型エネルギーを生み出し、正面に向か\nって敵を切り裂くリングを飛ばす。\n\nリング飛行中は、移動が可能。",
+      "en": "Generate Saturn type energy and head\ntowards the front Throws out a ring\nthat cuts through the enemy.\n\nYou can move while flying the ring."
+    },
+    {
+      "id": 968,
+      "ja": "火星型エネルギーを生み出し、正面に突進\nして、連続でボディーブローを叩き込む。",
+      "en": "Generates Mars-type energy and rushes\nforward Then, he lands a series of\nbody blows."
+    },
+    {
+      "id": 969,
+      "ja": "",
+      "en": ""
+    },
+    {
+      "id": 970,
+      "ja": "",
+      "en": ""
+    },
+    {
+      "id": 971,
+      "ja": "＋",
+      "en": "+"
+    },
+    {
+      "id": 972,
+      "ja": "長押し",
+      "en": " Long Press"
+    },
+    {
+      "id": 973,
+      "ja": "",
+      "en": ""
+    },
+    {
+      "id": 974,
+      "ja": "",
+      "en": ""
+    },
+    {
+      "id": 975,
+      "ja": "メテオストームシャフト",
+      "en": "Meteor Storm Shaft"
+    },
+    {
+      "id": 976,
+      "ja": "メテオストームパニッシャー",
+      "en": "Meteor Storm Punisher"
+    },
+    {
+      "id": 977,
+      "ja": "メテオストライク",
+      "en": "Meteor Strike"
+    },
+    {
+      "id": 978,
+      "ja": "メテオストームシャフト",
+      "en": "Meteor Storm Shaft"
+    },
+    {
+      "id": 979,
+      "ja": "ジャンプキャンセル",
+      "en": "Jump Cancel"
+    },
+    {
+      "id": 980,
+      "ja": "メテオストームパニッシャー",
+      "en": "Meteor Storm Punisher"
+    },
+    {
+      "id": 981,
+      "ja": "その場でメテオストームシャフトを振り回\nし、周囲の敵を連続で薙ぎ払う３段技。",
+      "en": "Swing around the Meteor Storm shaft on\nthe spot. A three-stage technique that\ncontinuously mowing down surrounding\nenemies."
+    },
+    {
+      "id": 982,
+      "ja": "ストームトッパーを前方に射出。\n\n敵にヒットすると、一定時間周囲を飛び回\nりながら、敵を斬り刻む。",
+      "en": "Fires Storm Topper forward.\n\nWhen you hit an enemy, you will fly\naround for a certain period of time.\nSlash the enemy while slashing."
+    },
+    {
+      "id": 983,
+      "ja": "その場で飛び上がり、前方へライダーキッ\nクを行う。\n\n溜め時間によって、攻撃力と範囲が増加す\nる。",
+      "en": "Jump up on the spot and kick the rider\nforward. Do the following.\n\nAttack power and range increase\ndepending on charging time. Ru."
+    },
+    {
+      "id": 984,
+      "ja": "ボタンを押し続けると、その場で力を溜め\n続ける。\n\nボタンを放すと、勢いよく正面に突進し、\n強力な突きを叩き込む。",
+      "en": "If you keep pressing the button, power\nwill be accumulated on the spot.\nContinue.\n\nWhen you let go of the button, it\nrushes forward, Hit with a powerful\nthrust."
+    },
+    {
+      "id": 985,
+      "ja": "各技の硬直時間中にジャンプをする事で、\n硬直時間をキャンセルする事ができる。",
+      "en": "By jumping during the recovery time of\neach technique, Recovery time can be\ncanceled."
+    },
+    {
+      "id": 986,
+      "ja": "高速回転するストームトッパーを射出して、\n周囲の敵を一定時間切り刻む。",
+      "en": "Inject a storm topper that rotates at\nhigh speed, Chop surrounding enemies\nfor a certain amount of time."
+    },
+    {
+      "id": 987,
+      "ja": "",
+      "en": ""
+    },
+    {
+      "id": 988,
+      "ja": "",
+      "en": ""
+    },
+    {
+      "id": 989,
+      "ja": "＋",
+      "en": "+"
+    },
+    {
+      "id": 990,
+      "ja": "",
+      "en": ""
+    },
+    {
+      "id": 991,
+      "ja": "カメレオ",
+      "en": "Chameleon"
+    },
+    {
+      "id": 992,
+      "ja": "ドルフィ",
+      "en": "Dolphy"
+    },
+    {
+      "id": 993,
+      "ja": "バッファ",
+      "en": "Buffer"
+    },
+    {
+      "id": 994,
+      "ja": "ダイスサーベルラッシュ",
+      "en": "Dice Saber Rush"
+    },
+    {
+      "id": 995,
+      "ja": "正面に発生させた魔法陣からカメレオンの\n舌を召喚し、ヒットした敵を拘束する。\n\nレベルアップすると、追加入力によって、\n最大２回まで消えながら攻撃を繰り出す事\nが可能になる。",
+      "en": "A chameleon appears from the magic\ncircle generated in front of it.\nSummons a tongue and restrains the\nenemy it hits.\n\nWhen you level up, with additional\ninput, Perform attacks while\ndisappearing up to 2 times becomes\npossible."
+    },
+    {
+      "id": 996,
+      "ja": "地面に魔法陣を発生させ、そこから大量の\n水を召喚し、水圧で周囲の敵を吹き飛ばす。\n\nレベルアップすると、超必殺ゲージを消費\nして、自動的に体力が回復する効果が付与\nされる。",
+      "en": "A magic circle is generated on the\nground, and a large amount of Summons\nwater and uses water pressure to blow\naway nearby enemies.\n\nWhen you level up, the Climax Finisher\ngauge is consumed. gives the effect of\nautomatically recovering physical\nstrength. be done."
+    },
+    {
+      "id": 997,
+      "ja": "力を溜めて、正面にショルダータックルを\n繰り出す。\n\n溜め時間によって、攻撃力と範囲と速度が\n増加する。また、レベルアップすると、\n攻撃力が増加する効果が付与される。",
+      "en": "Gather up your strength and do a\nshoulder tackle to the front. Bring it\nout.\n\nDepending on the charging time, the\nattack power, range, and speed will\nchange. increase. Also, when you level\nup, Adds an effect that increases\nattack power."
+    },
+    {
+      "id": 998,
+      "ja": "前方に突進して敵をまとめた後、黄金の\n斬撃を連続で発射。最後に巨大な斬撃を\n発射してトドメをさす。",
+      "en": "Rush forward and collect the enemies,\nthen use the golden Fires a series of\nslashes. A huge slash at the end Fire\nit and deal the final blow."
+    }
+  ]
+}

@@ -1,0 +1,46 @@
+{
+  "version": 538051347,
+  "unknown": 0,
+  "entries": [
+    {
+      "id": 0,
+      "ja": "<COLOR=0xE60014FF>ダークキバ</COLOR>を倒せ！",
+      "en": "Defeat <COLOR=0xE60014FF> Dark Kiva </COLOR>!"
+    },
+    {
+      "id": 1,
+      "ja": "<COLOR=0x78A0FAFF>ダークキバ</COLOR>と協力して周囲の敵をすべて倒せ！",
+      "en": "<COLOR=0x78A0FAFF> Dark Kiva Cooperate with </COLOR> to defeat\nall surrounding enemies!"
+    },
+    {
+      "id": 2,
+      "ja": "<COLOR=0xE60014FF>バットファンガイア</COLOR>を追って山頂へ向かえ！",
+      "en": "<COLOR=0xE60014FF> Batfan Gaia Follow </COLOR> to the\nmountaintop!"
+    },
+    {
+      "id": 3,
+      "ja": "<COLOR=0xE60014FF>壁</COLOR>は<COLOR=0xE60014FF>バリアジェネレーター</COLOR>を破壊することで\n消滅させることができる。\n\n邪魔な<COLOR=0xE60014FF>壁</COLOR>を突破し、先へ進め！",
+      "en": "<COLOR=0xE60014FF> wall </COLOR> by destroying <COLOR=0xE60014FF> barrier\ngenerator </COLOR> It can be made to\ndisappear.\n\nBreak through the obstructive <COLOR=0xE60014FF> wall </COLOR>\nand move forward!"
+    },
+    {
+      "id": 4,
+      "ja": "<COLOR=0xE60014FF>壁</COLOR>を破壊して先へ進め！",
+      "en": "Destroy the <COLOR=0xE60014FF> wall </COLOR> and move forward!"
+    },
+    {
+      "id": 5,
+      "ja": "<COLOR=0xE60014FF>バットファンガイア</COLOR>を追って山頂へ向かえ！",
+      "en": "<COLOR=0xE60014FF> Batfan Gaia Follow </COLOR> to the\nmountaintop!"
+    },
+    {
+      "id": 6,
+      "ja": "<COLOR=0xE60014FF>バットファンガイア</COLOR>を倒せ！",
+      "en": "<COLOR=0xE60014FF> Batfan Gaia Defeat </COLOR>!"
+    },
+    {
+      "id": 7,
+      "ja": "<COLOR=0xE60014FF>バットファンガイア</COLOR>を追いかけろ！",
+      "en": "<COLOR=0xE60014FF> Batfan Gaia Chase </COLOR>!"
+    }
+  ]
+}

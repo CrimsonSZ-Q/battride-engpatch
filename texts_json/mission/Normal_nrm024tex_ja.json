@@ -1,0 +1,286 @@
+{
+  "version": 538051347,
+  "unknown": 0,
+  "entries": [
+    {
+      "id": 0,
+      "ja": "俺が欲しかった力、こうすれば手に入ったんだ。",
+      "en": "This is how I got the power I\nwanted."
+    },
+    {
+      "id": 1,
+      "ja": "<COLOR=0xE60014FF>オーズ</COLOR>は記憶の檻にとらわれ、\nライダーとしての記憶を失っているわ。",
+      "en": "<COLOR=0xE60014FF> Oz </COLOR> is caught in a cage of memory,\nI've lost my memory as a rider."
+    },
+    {
+      "id": 2,
+      "ja": "<COLOR=0xE60014FF>オーズ</COLOR>の記憶の奥底へ潜り、\n偽の記憶を打ち破って目覚めさせましょう！",
+      "en": "<COLOR=0xE60014FF> Dive deep into the memories of </COLOR>,\nBreak through your false memories\nand wake up!"
+    },
+    {
+      "id": 3,
+      "ja": "04　ミッション開始（汎用）",
+      "en": "04 Mission start (general purpose)"
+    },
+    {
+      "id": 4,
+      "ja": "敵が<COLOR=0xE60014FF>メモリーポッド</COLOR>を設置して、\n<COLOR=0xE60014FF>オーズ</COLOR>に戦いを強要しているわ。",
+      "en": "The enemy installed <COLOR=0xE60014FF> memory pod </COLOR>,\n<COLOR=0xE60014FF> is forcing </COLOR> to fight."
+    },
+    {
+      "id": 5,
+      "ja": "マップを確認しながら、\n<COLOR=0xE60014FF>メモリーポッド</COLOR>をすべて破壊しましょう。",
+      "en": "While checking the map,\nDestroy all <COLOR=0xE60014FF> memory pods </COLOR>."
+    },
+    {
+      "id": 6,
+      "ja": "あああ、アンクに何て言われるか…。",
+      "en": "Ah, I wonder what Ankh will say..."
+    },
+    {
+      "id": 7,
+      "ja": "記憶の檻に反応があったわ。\nこの調子でがんばりましょう！",
+      "en": "There was a reaction in the memory\ncage. Let's do our best at this\npace!"
+    },
+    {
+      "id": 8,
+      "ja": "敵が現れたわ。\n戦って、<COLOR=0xE60014FF>オーズ</COLOR>の記憶に呼びかけるのよ！",
+      "en": "An enemy has appeared. Fight and\ncall upon the memories of <COLOR=0xE60014FF> Oars </COLOR>!"
+    },
+    {
+      "id": 9,
+      "ja": "気をつけて！\n敵が<COLOR=0xE60014FF>オーズ</COLOR>の目覚めを妨害してくるわ。",
+      "en": "Be careful! Enemies will interfere\nwith the awakening of <COLOR=0xE60014FF> and </COLOR>."
+    },
+    {
+      "id": 10,
+      "ja": "05 敵軍増援 （汎用）",
+      "en": "05 Enemy reinforcements (general\npurpose)"
+    },
+    {
+      "id": 11,
+      "ja": "全部倒してここを切り抜けましょう！",
+      "en": "Let's defeat them all and get\nthrough this!"
+    },
+    {
+      "id": 12,
+      "ja": "24 対決汎用（汎用）",
+      "en": "24 Confrontation general purpose\n(general purpose)"
+    },
+    {
+      "id": 13,
+      "ja": "08　催事開始（汎用）",
+      "en": "08 Start of event (general purpose)"
+    },
+    {
+      "id": 14,
+      "ja": "<COLOR=0xE60014FF>オーズ</COLOR>の記憶から<COLOR=0xE60014FF>バース</COLOR>が生み出されたようね。",
+      "en": "It seems that <COLOR=0xE60014FF> Birth </COLOR> was created\nfrom the memory of <COLOR=0xE60014FF>Os </COLOR>."
+    },
+    {
+      "id": 15,
+      "ja": "<COLOR=0xE60014FF>バース</COLOR>を倒して、<COLOR=0xE60014FF>オーズ</COLOR>を目覚めさせないと…。",
+      "en": "<COLOR=0xE60014FF> Birth </COLOR> must be defeated and <COLOR=0xE60014FF> Oz </COLOR>\nmust be awakened..."
+    },
+    {
+      "id": 16,
+      "ja": "皆のために負けるわけにはいかないんだ！",
+      "en": "I can't afford to lose for\neveryone's sake!"
+    },
+    {
+      "id": 17,
+      "ja": "記憶の檻の扉が、完全に開いたみたいね。\nさあ、<COLOR=0xE60014FF>オーズ</COLOR>のもとへ向かいましょう！",
+      "en": "It seems like the door to the cage\nof memory has opened completely.\nNow, let's head to <COLOR=0xE60014FF> and </COLOR>!"
+    },
+    {
+      "id": 18,
+      "ja": "大切な人は俺が守る！絶対に！！",
+      "en": "I will protect the important people!\nabsolutely! !"
+    },
+    {
+      "id": 19,
+      "ja": "<COLOR=0xE60014FF>オーズ</COLOR>を倒しましょう！\n偽の記憶を打ち破って目覚めさせるのよ！",
+      "en": "<COLOR=0xE60014FF> Let's defeat </COLOR>! Break through the\nfalse memories and wake up!"
+    },
+    {
+      "id": 20,
+      "ja": "03　作戦終盤（汎用）",
+      "en": "03 Final stage of the operation\n(general purpose)"
+    },
+    {
+      "id": 21,
+      "ja": "大変！\n記憶の扉が閉まるわ！！",
+      "en": "It’s hard!\nThe door of memory will close! !"
+    },
+    {
+      "id": 22,
+      "ja": "閉じきる前に<COLOR=0x6EDC00FF>アクセスポイント</COLOR>へ向かいましょう！\n…マップを確認してみて。",
+      "en": "Let's head to <COLOR=0x6EDC00FF> access point </COLOR> before\nit closes! ...Check the map."
+    },
+    {
+      "id": 23,
+      "ja": "そんな…、間に合わなかったなんて…。",
+      "en": "It's like... I didn't make it in\ntime..."
+    },
+    {
+      "id": 24,
+      "ja": "27　自分死亡（汎用）",
+      "en": "27 Self-death (general purpose)"
+    },
+    {
+      "id": 25,
+      "ja": "そうだ…。\n俺はこの人を倒さなきゃいけないんだ…！",
+      "en": "That's right...\nI have to defeat this person...!"
+    },
+    {
+      "id": 26,
+      "ja": "君もいいヤツっぽいね。\nだから、余計倒される訳にはいかないかな。",
+      "en": "You seem like a nice guy too. So I\nguess I can't afford to be defeated\nany more."
+    },
+    {
+      "id": 27,
+      "ja": "君とは、何となく気が合いそうな気がするんだ。\nだから必ずこの手で目覚めさせてみせる！",
+      "en": "I feel like we kind of get along\nwell with you. That's why I'll\ndefinitely use my hands to wake you\nup!"
+    },
+    {
+      "id": 28,
+      "ja": "よく考えろよ！\nお前が戦うべき相手は、本当に俺だったか？",
+      "en": "Think carefully! Was I really the\nperson you should be fighting?"
+    },
+    {
+      "id": 29,
+      "ja": "人に恨まれるのは慣れてるけどよ…。",
+      "en": "I'm used to being hated by people..."
+    },
+    {
+      "id": 30,
+      "ja": "こういう人の良さそうなヤツに、何の理由もなく\n敵視されるのは、けっこう傷つくよな…。",
+      "en": "This kind of person seems nice, but\nfor no reason. It hurts a lot to be\nviewed as an enemy..."
+    },
+    {
+      "id": 31,
+      "ja": "よく考えろよ！\nお前が戦うべき相手は、本当に俺だったか？",
+      "en": "Think carefully! Was I really the\nperson you should be fighting?"
+    },
+    {
+      "id": 32,
+      "ja": "悪いが倒されてやる訳にはいかないな。",
+      "en": "I'm sorry, but I can't afford to be\ndefeated."
+    },
+    {
+      "id": 33,
+      "ja": "俺にもやるべきことがあるように、\n君にもやり残したことがあるだろうからな。",
+      "en": "Like I have something to do, I'm\nsure you have some unfinished\nbusiness too."
+    },
+    {
+      "id": 34,
+      "ja": "俺にはわかる。お前の意識の底には、\n少し迷いがあるな。だからお前に俺は倒せない。",
+      "en": "I understand. At the bottom of your\nconsciousness, I'm a little\nconfused. That's why you can't\ndefeat me."
+    },
+    {
+      "id": 35,
+      "ja": "どいつもこいつも人を目の敵にしやがって！\nうっとうしい！！",
+      "en": "All these people are turning people\ninto their enemies! Annoying! !"
+    },
+    {
+      "id": 36,
+      "ja": "倒される訳にはいかない。\n僕が今まで奪ってきた命のためにも…。",
+      "en": "I can't afford to be defeated.\nFor the lives I have taken so far..."
+    },
+    {
+      "id": 37,
+      "ja": "僕を今まで守ってくれた人達のためにも…！",
+      "en": "For the people who have protected me\nuntil now...!"
+    },
+    {
+      "id": 38,
+      "ja": "言っておくが、俺は他のライダー達のように\n優しくはないぞ。",
+      "en": "Let me tell you, I'm just like the\nother riders. It's not kind."
+    },
+    {
+      "id": 39,
+      "ja": "なんせ“破壊者”と呼ばれた男だからな。",
+      "en": "After all, he was a man known as the\n\"Destroyer.\""
+    },
+    {
+      "id": 40,
+      "ja": "違うだろ。最初に会った時、お前はこう言ったんだぜ？\n「ライダーは助け合いでしょ」ってな。",
+      "en": "That's not right. Is this what you\nsaid when we first met? \"Riders help\neach other, right?\""
+    },
+    {
+      "id": 41,
+      "ja": "だから、今度は俺達がお前を助ける！\nいくぞ、<COLOR=0x78A0FAFF>フィリップ</COLOR>！！",
+      "en": "So, this time we will help you!\nLet's go, <COLOR=0x78A0FAFF> Philip </COLOR>! !"
+    },
+    {
+      "id": 42,
+      "ja": "いこう、<COLOR=0x78A0FAFF>翔太郎</COLOR>！",
+      "en": "Let’s go, <COLOR=0x78A0FAFF> Shotaro </COLOR>!"
+    },
+    {
+      "id": 43,
+      "ja": "<COLOR=0xE60014FF>オーズ</COLOR>、お前を救ってみせるぜ！",
+      "en": "<COLOR=0xE60014FF> Oz </COLOR>, I'll save you!"
+    },
+    {
+      "id": 44,
+      "ja": "倒さなきゃいけないと言われて\n簡単に倒されてやる程、俺はお人好しじゃない。",
+      "en": "I was told that I had to defeat it.\nI'm not good-natured enough to let\nyou be defeated easily."
+    },
+    {
+      "id": 45,
+      "ja": "悪いが…、全力で振り切らせてもらうぞ！！",
+      "en": "I'm sorry...but I'll do my best to\nshake it off! !"
+    },
+    {
+      "id": 46,
+      "ja": "「この人」って、そりゃないんじゃないの？\n余りにも他人行儀でしょ、<COLOR=0xE60014FF>火野</COLOR>…。",
+      "en": "Isn't that what \"this person\" is?\nYou're acting like a stranger, <COLOR=0xE60014FF> Hino\n</COLOR>..."
+    },
+    {
+      "id": 47,
+      "ja": "同じ釜の飯…、いや、同じ鍋のおでんを\n食った男として…！目を覚まさせてやらねえとな！",
+      "en": "Rice from the same pot...or no, oden\nfrom the same pot. As the man who\nate it...! I have to wake you up!"
+    },
+    {
+      "id": 48,
+      "ja": "あんたと共に戦ったこと、\n俺は忘れないぜ、<COLOR=0xE60014FF>オーズ先輩</COLOR>！",
+      "en": "That I fought alongside you,\nI'll never forget, <COLOR=0xE60014FF> Oars-senpai </COLOR>!"
+    },
+    {
+      "id": 49,
+      "ja": "だから、ダチとして\nこの俺の手で必ず目を覚まさせてみせる！！",
+      "en": "So as a friend I'll definitely wake\nyou up with my hands! !"
+    },
+    {
+      "id": 50,
+      "ja": "<COLOR=0x78A0FAFF>仮面ライダーフォーゼ</COLOR>！\nタイマン張らせてもらうぜ！！",
+      "en": "<COLOR=0x78A0FAFF> Kamen Rider Fourze </COLOR>!\nLet me put a tieman on you! !"
+    },
+    {
+      "id": 51,
+      "ja": "倒されはしない…。\n俺にはあいつを守る運命があるからな！",
+      "en": "I won't be defeated...\nIt's my destiny to protect you!"
+    },
+    {
+      "id": 52,
+      "ja": "<COLOR=0x78A0FAFF>仮面ライダーメテオ</COLOR>…、お前の運命は、俺が決める！",
+      "en": "<COLOR=0x78A0FAFF> Kamen Rider Meteor </COLOR>...I decide your\nfate!"
+    },
+    {
+      "id": 53,
+      "ja": "あんたも、俺達の『希望』なんだ…！\nだから、必ず救ってみせる！！",
+      "en": "You are our \"hope\" too...!\nTherefore, I will definitely save\nyou! !"
+    },
+    {
+      "id": 54,
+      "ja": "この人…？俺は魔法使い、<COLOR=0x78A0FAFF>ビースト</COLOR>だ。\nそんな曖昧な覚悟じゃ、この俺は倒せないぜ！",
+      "en": "This person...? I'm a magician, <COLOR=0x78A0FAFF>\nBeast </COLOR>. You can't defeat me with\nsuch vague determination!"
+    },
+    {
+      "id": 55,
+      "ja": "<COLOR=0xE60014FF>オーズ</COLOR>を倒しましょう！\n偽の記憶を打ち破って目覚めさせるのよ！",
+      "en": "<COLOR=0xE60014FF> Let's defeat </COLOR>! Break through the\nfalse memories and wake up!"
+    }
+  ]
+}

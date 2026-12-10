@@ -1,0 +1,1406 @@
+{
+  "version": 538051347,
+  "unknown": 0,
+  "entries": [
+    {
+      "id": 0,
+      "ja": "?????",
+      "en": "?????"
+    },
+    {
+      "id": 1,
+      "ja": "体力アップ・小",
+      "en": "HP Up (S)"
+    },
+    {
+      "id": 2,
+      "ja": "通常技範囲アップ・小",
+      "en": "Normal range Up (S)"
+    },
+    {
+      "id": 3,
+      "ja": "必殺技範囲アップ・小",
+      "en": "Special range Up (S)"
+    },
+    {
+      "id": 4,
+      "ja": "ガード耐久力アップ・小",
+      "en": "Guard Up (S)"
+    },
+    {
+      "id": 5,
+      "ja": "体力アップ・中",
+      "en": "HP Up (M)"
+    },
+    {
+      "id": 6,
+      "ja": "通常技範囲アップ・中",
+      "en": "Normal range Up (M)"
+    },
+    {
+      "id": 7,
+      "ja": "必殺技範囲アップ・中",
+      "en": "Special range Up (M)"
+    },
+    {
+      "id": 8,
+      "ja": "ガード耐久力アップ・中",
+      "en": "Guard Up (M)"
+    },
+    {
+      "id": 9,
+      "ja": "必殺技威力アップ・中",
+      "en": "Special power Up (M)"
+    },
+    {
+      "id": 10,
+      "ja": "体力アップ・大",
+      "en": "HP Up (L)"
+    },
+    {
+      "id": 11,
+      "ja": "体力アップ・小",
+      "en": "HP Up (S)"
+    },
+    {
+      "id": 12,
+      "ja": "通常技威力アップ・小",
+      "en": "Normal power Up (S)"
+    },
+    {
+      "id": 13,
+      "ja": "必殺技威力アップ・小",
+      "en": "Special power Up (S)"
+    },
+    {
+      "id": 14,
+      "ja": "攻撃力アップ・小",
+      "en": "Attack power up/Small"
+    },
+    {
+      "id": 15,
+      "ja": "攻撃力アップ・大",
+      "en": "Attack power up large"
+    },
+    {
+      "id": 16,
+      "ja": "超必殺回復アイテム効果アップ・中",
+      "en": "Climax recovery item effect Up (M)"
+    },
+    {
+      "id": 17,
+      "ja": "味方攻撃力アップ・中",
+      "en": "Ally ATK up medium"
+    },
+    {
+      "id": 18,
+      "ja": "通常技範囲アップ・大",
+      "en": "Normal range up (L)"
+    },
+    {
+      "id": 19,
+      "ja": "超必殺ゲージ回復量アップ・中",
+      "en": "Climax Gauge Recov (M)"
+    },
+    {
+      "id": 20,
+      "ja": "コンボカウントアップ・小",
+      "en": "Combo count up/Small"
+    },
+    {
+      "id": 21,
+      "ja": "必殺技範囲アップ・大",
+      "en": "Special range Up (L)"
+    },
+    {
+      "id": 22,
+      "ja": "味方体力アップ・中",
+      "en": "Ally health up/medium"
+    },
+    {
+      "id": 23,
+      "ja": "空中技威力アップ・中",
+      "en": "Aerial skill power Up (M)"
+    },
+    {
+      "id": 24,
+      "ja": "最強フォーム継続時間アップ・大",
+      "en": "Strongest form duration time up (L)"
+    },
+    {
+      "id": 25,
+      "ja": "体力回復アイテム効果アップ・小",
+      "en": "HP recovery item effect Up (S)"
+    },
+    {
+      "id": 26,
+      "ja": "通常技威力アップ・中",
+      "en": "Normal power Up (M)"
+    },
+    {
+      "id": 27,
+      "ja": "ガードキャンセル付与",
+      "en": "Grants guard cancel"
+    },
+    {
+      "id": 28,
+      "ja": "オートガード耐久力アップ・小",
+      "en": "AutoGuard Up (S)"
+    },
+    {
+      "id": 29,
+      "ja": "コンボカウントアップ・中",
+      "en": "Combo count up/medium"
+    },
+    {
+      "id": 30,
+      "ja": "最強フォーム継続時間アップ・大",
+      "en": "Strongest form duration Up (L)"
+    },
+    {
+      "id": 31,
+      "ja": "必殺技威力アップ・小",
+      "en": "Special power Up (S)"
+    },
+    {
+      "id": 32,
+      "ja": "必殺技範囲アップ・中",
+      "en": "Special range Up (M)"
+    },
+    {
+      "id": 33,
+      "ja": "防御力アップ・小",
+      "en": "Defense power up/Small"
+    },
+    {
+      "id": 34,
+      "ja": "超必殺回復アイテム効果アップ・小",
+      "en": "Climax recovery item effect Up (S)"
+    },
+    {
+      "id": 35,
+      "ja": "ガード弾き攻撃発生",
+      "en": "Guard repelling attack occurs"
+    },
+    {
+      "id": 36,
+      "ja": "攻撃範囲アップ・大",
+      "en": "Attack range up/large"
+    },
+    {
+      "id": 37,
+      "ja": "空中技攻撃範囲アップ・中",
+      "en": "Aerial attack range Up (M)"
+    },
+    {
+      "id": 38,
+      "ja": "超必殺ゲージ小回復",
+      "en": "Climax gauge small recovery"
+    },
+    {
+      "id": 39,
+      "ja": "必殺技範囲アップ・小",
+      "en": "Special range Up (S)"
+    },
+    {
+      "id": 40,
+      "ja": "必殺技威力アップ・中",
+      "en": "Special power Up (M)"
+    },
+    {
+      "id": 41,
+      "ja": "最強フォーム継続時間アップ・小",
+      "en": "Strongest form duration Up (S)"
+    },
+    {
+      "id": 42,
+      "ja": "攻撃範囲アップ・中",
+      "en": "Attack range up/medium"
+    },
+    {
+      "id": 43,
+      "ja": "攻撃力アップ・中",
+      "en": "Attack power up/medium"
+    },
+    {
+      "id": 44,
+      "ja": "コンバート",
+      "en": "Convert"
+    },
+    {
+      "id": 45,
+      "ja": "コンボ判定時間小延長",
+      "en": "Combo judgment time slightly extended"
+    },
+    {
+      "id": 46,
+      "ja": "通常技威力アップ・小",
+      "en": "Normal power Up (S)"
+    },
+    {
+      "id": 47,
+      "ja": "攻撃範囲アップ・小",
+      "en": "Attack range up/small"
+    },
+    {
+      "id": 48,
+      "ja": "最強フォーム継続時間アップ・中",
+      "en": "Strongest form duration Up (M)"
+    },
+    {
+      "id": 49,
+      "ja": "ジャンプキャンセル付与",
+      "en": "Gives jump cancel"
+    },
+    {
+      "id": 50,
+      "ja": "体力アップ・中",
+      "en": "HP Up (M)"
+    },
+    {
+      "id": 51,
+      "ja": "コンボカウントアップ・中",
+      "en": "Combo count up/medium"
+    },
+    {
+      "id": 52,
+      "ja": "回避スピードアップ",
+      "en": "Evasion speed up"
+    },
+    {
+      "id": 53,
+      "ja": "ガードバック量減少",
+      "en": "Guard back Downd"
+    },
+    {
+      "id": 54,
+      "ja": "空中技攻撃範囲アップ・中",
+      "en": "Aerial attack range Up (M)"
+    },
+    {
+      "id": 55,
+      "ja": "コンボカウントアップ・小",
+      "en": "Combo count up/Small"
+    },
+    {
+      "id": 56,
+      "ja": "コンバート改",
+      "en": "Conversion Kai"
+    },
+    {
+      "id": 57,
+      "ja": "体力中回復",
+      "en": "Medium stamina recovery"
+    },
+    {
+      "id": 58,
+      "ja": "スタン攻撃",
+      "en": "Stun Attack"
+    },
+    {
+      "id": 59,
+      "ja": "超必殺ゲージ回復量アップ・中",
+      "en": "Climax Gauge Recov (M)"
+    },
+    {
+      "id": 60,
+      "ja": "浮かせ効果アップ",
+      "en": "Enhanced floating effect"
+    },
+    {
+      "id": 61,
+      "ja": "通常技威力アップ・大",
+      "en": "Normal power up (L)"
+    },
+    {
+      "id": 62,
+      "ja": "超必殺ゲージ中回復",
+      "en": "Climax Gauge Recovery"
+    },
+    {
+      "id": 63,
+      "ja": "体力大回復",
+      "en": "Great recovery of HP"
+    },
+    {
+      "id": 64,
+      "ja": "空中ダッシュ付与",
+      "en": "Gives air dash"
+    },
+    {
+      "id": 65,
+      "ja": "防御力アップ・中",
+      "en": "Defense power up/medium"
+    },
+    {
+      "id": 66,
+      "ja": "獲得経験値アップ・小",
+      "en": "Up EXP gained (S)"
+    },
+    {
+      "id": 67,
+      "ja": "体力回復アイテム効果アップ・小",
+      "en": "HP recovery item effect Up (S)"
+    },
+    {
+      "id": 68,
+      "ja": "超必殺回復アイテム効果アップ・小",
+      "en": "Climax recovery item effect Up (S)"
+    },
+    {
+      "id": 69,
+      "ja": "開幕超必殺ゲージＭＡＸ",
+      "en": "Opening Climax gauge MAX"
+    },
+    {
+      "id": 70,
+      "ja": "体力回復アイテム効果アップ・中",
+      "en": "HP recovery item effect Up (M)"
+    },
+    {
+      "id": 71,
+      "ja": "通常技威力範囲アップ・中",
+      "en": "Normal power range Up (M)"
+    },
+    {
+      "id": 72,
+      "ja": "敵ガード耐久力ダウン",
+      "en": "Enemy Guard down"
+    },
+    {
+      "id": 73,
+      "ja": "ライダーグライドコストダウン",
+      "en": "Rider Glide Cost Reduction"
+    },
+    {
+      "id": 74,
+      "ja": "オートガード耐久力アップ・中",
+      "en": "Auto Guard Durability Up (M)"
+    },
+    {
+      "id": 75,
+      "ja": "敵撃破時体力回復",
+      "en": "Recovers health when defeating an enemy"
+    },
+    {
+      "id": 76,
+      "ja": "ショップポイントアップ・大",
+      "en": "Shop point up large"
+    },
+    {
+      "id": 77,
+      "ja": "必殺技威力アップ・大",
+      "en": "Special power up (L)"
+    },
+    {
+      "id": 78,
+      "ja": "空中技威力アップ・大",
+      "en": "Aerial technique power up (L)"
+    },
+    {
+      "id": 79,
+      "ja": "硬直時間半減",
+      "en": "Stiffness time halved"
+    },
+    {
+      "id": 80,
+      "ja": "瀕死時超必殺ゲージ回復",
+      "en": "Near-Death Climax Recov"
+    },
+    {
+      "id": 81,
+      "ja": "回避無敵時間付与",
+      "en": "Evasion invincibility time added"
+    },
+    {
+      "id": 82,
+      "ja": "ショップポイントアップ・中",
+      "en": "Shop points up/medium"
+    },
+    {
+      "id": 83,
+      "ja": "ガード耐久力回復量アップ",
+      "en": "Guard Recov Up"
+    },
+    {
+      "id": 84,
+      "ja": "コンボカウントアップ・小",
+      "en": "Combo count up/Small"
+    },
+    {
+      "id": 85,
+      "ja": "コンボ判定時間延長",
+      "en": "Combo judgment time extended"
+    },
+    {
+      "id": 86,
+      "ja": "体力＋超必殺ゲージ小回復",
+      "en": "HP + Climax gauge small recovery"
+    },
+    {
+      "id": 87,
+      "ja": "与ダメージで体力小回復",
+      "en": "Recovers a small of HP from damage dealt"
+    },
+    {
+      "id": 88,
+      "ja": "空中技威力アップ・小",
+      "en": "Aerial skill power Up (S)"
+    },
+    {
+      "id": 89,
+      "ja": "空中技攻撃範囲アップ・小",
+      "en": "Aerial attack range Up (S)"
+    },
+    {
+      "id": 90,
+      "ja": "味方体力アップ・小",
+      "en": "Ally HP Up (S)"
+    },
+    {
+      "id": 91,
+      "ja": "味方体力アップ・小",
+      "en": "Ally HP Up (S)"
+    },
+    {
+      "id": 92,
+      "ja": "味方体力アップ・小",
+      "en": "Ally HP Up (S)"
+    },
+    {
+      "id": 93,
+      "ja": "スタン攻撃",
+      "en": "Stun Attack"
+    },
+    {
+      "id": 94,
+      "ja": "側転移動量アップ",
+      "en": "Cartwheel movement Up"
+    },
+    {
+      "id": 95,
+      "ja": "体力アップ・小",
+      "en": "HP Up (S)"
+    },
+    {
+      "id": 96,
+      "ja": "味方攻撃力アップ・小",
+      "en": "Ally ATK Up (S)"
+    },
+    {
+      "id": 97,
+      "ja": "ガード耐久力アップ・小",
+      "en": "Guard Up (S)"
+    },
+    {
+      "id": 98,
+      "ja": "獲得経験値アップ・小",
+      "en": "Up EXP gained (S)"
+    },
+    {
+      "id": 99,
+      "ja": "獲得経験値アップ・小",
+      "en": "Up EXP gained (S)"
+    },
+    {
+      "id": 100,
+      "ja": "獲得経験値アップ・小",
+      "en": "Up EXP gained (S)"
+    },
+    {
+      "id": 101,
+      "ja": "味方攻撃力アップ・小",
+      "en": "Ally ATK Up (S)"
+    },
+    {
+      "id": 102,
+      "ja": "ショップポイントアップ・小",
+      "en": "Shop point up/Small"
+    },
+    {
+      "id": 103,
+      "ja": "浮かせ効果ダウン",
+      "en": "Floating effect down"
+    },
+    {
+      "id": 104,
+      "ja": "通常技範囲アップ・小",
+      "en": "Normal range Up (S)"
+    },
+    {
+      "id": 105,
+      "ja": "つばぜり合い力アップ",
+      "en": "Increases the strength of brim contact"
+    },
+    {
+      "id": 106,
+      "ja": "超必殺回復アイテム効果アップ・大",
+      "en": "Climax recovery item effect UP/Large"
+    },
+    {
+      "id": 107,
+      "ja": "回避無敵時間付与＋移動量アップ",
+      "en": "Evasion invincibility time added + movement Up"
+    },
+    {
+      "id": 108,
+      "ja": "ダッシュキャンセル付与",
+      "en": "Grant dash cancel"
+    },
+    {
+      "id": 109,
+      "ja": "通常技威力アップ・大",
+      "en": "Normal power up (L)"
+    },
+    {
+      "id": 110,
+      "ja": "敵攻撃範囲減少",
+      "en": "Enemy attack range Downd"
+    },
+    {
+      "id": 111,
+      "ja": "与ダメージで体力大回復",
+      "en": "Greatly recovers health from damage dealt"
+    },
+    {
+      "id": 112,
+      "ja": "コンボ判定時間延長",
+      "en": "Combo judgment time extended"
+    },
+    {
+      "id": 113,
+      "ja": "スーパーアーマー付与",
+      "en": "Grant super armor"
+    },
+    {
+      "id": 114,
+      "ja": "超必殺ゲージ大回復",
+      "en": "Climax Gauge Recovery"
+    },
+    {
+      "id": 115,
+      "ja": "ガード耐久力アップ・大",
+      "en": "Guard up (L)"
+    },
+    {
+      "id": 116,
+      "ja": "超必殺ゲージ回復量アップ・大",
+      "en": "Climax Gauge Recov (L)"
+    },
+    {
+      "id": 117,
+      "ja": "常時体力回復",
+      "en": "Constant physical recovery"
+    },
+    {
+      "id": 118,
+      "ja": "攻撃範囲アップ・大",
+      "en": "Attack range up/large"
+    },
+    {
+      "id": 119,
+      "ja": "コンボカウントアップ・大",
+      "en": "Combo count up large"
+    },
+    {
+      "id": 120,
+      "ja": "いつでも最強フォーム",
+      "en": "Always the best form"
+    },
+    {
+      "id": 121,
+      "ja": "バイク加速度中アップ／速度小ダウン",
+      "en": "Bike Accel medium up/speed small down"
+    },
+    {
+      "id": 122,
+      "ja": "バイク速度中アップ／加速度小ダウン",
+      "en": "Medium bike speed up/slight Accel down"
+    },
+    {
+      "id": 123,
+      "ja": "バイク耐久値中アップ／カーブ小ダウン",
+      "en": "Bike durability moderately Up/curve slightly Downd"
+    },
+    {
+      "id": 124,
+      "ja": "バイク速度中アップ／カーブ小ダウン",
+      "en": "Bike speed medium up/curve small down"
+    },
+    {
+      "id": 125,
+      "ja": "バイク加速度小アップ／カーブ小アップ",
+      "en": "Slightly increase bike Accel/Slightly increase curve"
+    },
+    {
+      "id": 126,
+      "ja": "バイクカーブ小アップ／速度小アップ",
+      "en": "Bike curve small increase/Speed small increase"
+    },
+    {
+      "id": 127,
+      "ja": "バイク耐久値中アップ／加速度小ダウン",
+      "en": "Medium increase in bike durability/Small Down in Accel"
+    },
+    {
+      "id": 128,
+      "ja": "バイク速度小アップ／耐久値小アップ",
+      "en": "Slight increase in bike speed/Slight increase in durability"
+    },
+    {
+      "id": 129,
+      "ja": "バイクカーブ大アップ／耐久値中ダウン",
+      "en": "Bike curve ++ Up/durability value moderately Downd"
+    },
+    {
+      "id": 130,
+      "ja": "バイク耐久値中アップ／カーブ小ダウン",
+      "en": "Bike durability moderately Up/curve slightly Downd"
+    },
+    {
+      "id": 131,
+      "ja": "バイク耐久値小アップ／加速度小アップ",
+      "en": "Bike durability value Up slightly/Accel Up slightly"
+    },
+    {
+      "id": 132,
+      "ja": "バイク速度中アップ／カーブ小ダウン",
+      "en": "Bike speed medium up/curve small down"
+    },
+    {
+      "id": 133,
+      "ja": "バイク耐久値大アップ／速度中ダウン",
+      "en": "Greatly increases bike durability/medium speed Down"
+    },
+    {
+      "id": 134,
+      "ja": "バイク加速度中アップ／耐久値小ダウン",
+      "en": "Bike Accel moderately Up/durability value slightly Downd"
+    },
+    {
+      "id": 135,
+      "ja": "バイク速度大アップ／加速度中ダウン",
+      "en": "Large increase in bike speed/medium Down in Accel"
+    },
+    {
+      "id": 136,
+      "ja": "バイクカーブ中アップ／速度小ダウン",
+      "en": "Bike curve up/slight speed down"
+    },
+    {
+      "id": 137,
+      "ja": "バイク加速度大アップ／カーブ中ダウン",
+      "en": "Bike Accel ++ Up/Downd during curves"
+    },
+    {
+      "id": 138,
+      "ja": "バイクカーブ中アップ／加速度小ダウン",
+      "en": "Bike curve Up (S) Accel down"
+    },
+    {
+      "id": 139,
+      "ja": "獲得経験値アップ・大",
+      "en": "Gained EXP Up (L)"
+    },
+    {
+      "id": 140,
+      "ja": "?????",
+      "en": "?????"
+    },
+    {
+      "id": 141,
+      "ja": "体力の最大値が少し上昇する。",
+      "en": "Maximum physical strength\nincreases slightly."
+    },
+    {
+      "id": 142,
+      "ja": "「通常技」の攻撃範囲が少し広がる。",
+      "en": "The attack range of \"normal\nskills\" is slightly expanded."
+    },
+    {
+      "id": 143,
+      "ja": "「必殺技」の攻撃範囲が少し広がる。",
+      "en": "The attack range of \"Special\nMoves\" is slightly expanded."
+    },
+    {
+      "id": 144,
+      "ja": "ガードの耐久力が少し上昇する。",
+      "en": "Guard's durability increases\nslightly."
+    },
+    {
+      "id": 145,
+      "ja": "体力の最大値が上昇する。",
+      "en": "Maximum physical strength\nincreases."
+    },
+    {
+      "id": 146,
+      "ja": "「通常技」の攻撃範囲が広がる。",
+      "en": "The attack range of \"normal\nskills\" is expanded."
+    },
+    {
+      "id": 147,
+      "ja": "「必殺技」の攻撃範囲が広がる。",
+      "en": "The attack range of \"Special\nMoves\" is expanded."
+    },
+    {
+      "id": 148,
+      "ja": "ガードの耐久力が上昇する。",
+      "en": "Guard's durability increases."
+    },
+    {
+      "id": 149,
+      "ja": "「必殺技」の威力が上昇する。",
+      "en": "The power of \"Special Move\"\nincreases."
+    },
+    {
+      "id": 150,
+      "ja": "体力の最大値が大きく上昇する。",
+      "en": "Maximum physical strength\nincreases significantly."
+    },
+    {
+      "id": 151,
+      "ja": "体力の最大値が少し上昇する。",
+      "en": "Maximum physical strength\nincreases slightly."
+    },
+    {
+      "id": 152,
+      "ja": "「通常技」の威力が少し上昇する。",
+      "en": "The power of \"normal skills\"\nincreases slightly."
+    },
+    {
+      "id": 153,
+      "ja": "「必殺技」の威力が少し上昇する。",
+      "en": "The power of \"Special Move\"\nincreases slightly."
+    },
+    {
+      "id": 154,
+      "ja": "「全技」の威力が少し上昇する。",
+      "en": "The power of \"all skills\"\nincreases slightly."
+    },
+    {
+      "id": 155,
+      "ja": "「全技」の威力が大きく上昇する。",
+      "en": "The power of \"all skills\"\nincreases greatly."
+    },
+    {
+      "id": 156,
+      "ja": "超必殺ゲージ回復アイテムの回復量が\n上昇する。",
+      "en": "The recovery amount of the Climax\nFinisher gauge recovery item is\nrise."
+    },
+    {
+      "id": 157,
+      "ja": "味方の「全技」の威力が上昇する。",
+      "en": "Increases the power of allies'\n\"all skills\"."
+    },
+    {
+      "id": 158,
+      "ja": "「通常技」の攻撃範囲が大きく広がる。",
+      "en": "The attack range of \"normal\nskills\" is greatly expanded."
+    },
+    {
+      "id": 159,
+      "ja": "体力５０％未満で超必殺ゲージの回復量が\n上昇する。",
+      "en": "The amount of recovery of the\nClimax Finisher gauge when the\nphysical strength is less than 50%\nrise."
+    },
+    {
+      "id": 160,
+      "ja": "コンボのカウント量が少し上昇する。",
+      "en": "Combo count increases slightly."
+    },
+    {
+      "id": 161,
+      "ja": "「必殺技」の攻撃範囲が大きく広がる。",
+      "en": "The attack range of \"Special\nMoves\" is greatly expanded."
+    },
+    {
+      "id": 162,
+      "ja": "味方の体力の最大値が上昇する。",
+      "en": "Increases the maximum health of\nallies."
+    },
+    {
+      "id": 163,
+      "ja": "空中攻撃全ての威力が上昇する。",
+      "en": "Increases the power of all air\nattacks."
+    },
+    {
+      "id": 164,
+      "ja": "移動スピードが減少するが、最強フォームで\nいられる時間が大きく上昇する。",
+      "en": "Movement speed decreases, but in\nthe strongest form The amount of\ntime you can spend will increase\nsignificantly."
+    },
+    {
+      "id": 165,
+      "ja": "体力ゲージ回復アイテムの回復量が少し\n上昇する。",
+      "en": "The recovery amount of health\ngauge recovery items is small.\nrise."
+    },
+    {
+      "id": 166,
+      "ja": "「通常技」の威力が上昇する。",
+      "en": "The power of \"normal skills\"\nincreases."
+    },
+    {
+      "id": 167,
+      "ja": "攻撃中にガードをすると、超必殺ゲージを\n消費して、攻撃の隙をキャンセル出来る。",
+      "en": "If you guard during an attack, the\nClimax Finisher gauge will fill\nup. Can be consumed to cancel gaps\nin attacks."
+    },
+    {
+      "id": 168,
+      "ja": "オートガードの耐久力が少し上昇する。",
+      "en": "Autoguard's durability increases\nslightly."
+    },
+    {
+      "id": 169,
+      "ja": "ガード耐久力が常時減少するが、\nコンボのカウント量が上昇する。",
+      "en": "Guard durability is constantly\nreduced, Combo count increases."
+    },
+    {
+      "id": 170,
+      "ja": "受けるダメージが大きく増加するが、最強\nフォームでいられる時間が大きく上昇する。",
+      "en": "The damage received increases\ngreatly, but it is the strongest\nThe time you can stay in form will\ngreatly increase."
+    },
+    {
+      "id": 171,
+      "ja": "「必殺技」の威力が少し上昇する。",
+      "en": "The power of \"Special Move\"\nincreases slightly."
+    },
+    {
+      "id": 172,
+      "ja": "コンボ数が３０コンボ以上の時、「必殺技」\nの攻撃範囲が広がる。",
+      "en": "When the number of combos is 30 or\nmore, \"Special Move\" 's attack\nrange expands."
+    },
+    {
+      "id": 173,
+      "ja": "受けるダメージが少し減少する。",
+      "en": "Damage received is slightly\nreduced."
+    },
+    {
+      "id": 174,
+      "ja": "超必殺ゲージ回復アイテムの回復量が少し\n上昇する。",
+      "en": "The amount of recovery from Climax\nFinisher gauge recovery items is\nsmall. rise."
+    },
+    {
+      "id": 175,
+      "ja": "ガード耐久力が減少するが、ガード直後に\n攻撃を受けると、ガード弾き攻撃を行う。",
+      "en": "Guard durability decreases, but\nimmediately after guarding When\nattacked, performs a guard flip\nattack."
+    },
+    {
+      "id": 176,
+      "ja": "超必殺ゲージが最大の時、「全技」の攻撃\n範囲が大きく広がる。",
+      "en": "When the Climax Finisher gauge is\nat maximum, \"all techniques\"\nattack The range expands greatly."
+    },
+    {
+      "id": 177,
+      "ja": "空中攻撃全ての攻撃範囲が広がる。",
+      "en": "The attack range of all aerial\nattacks is expanded."
+    },
+    {
+      "id": 178,
+      "ja": "撃破数が１０の倍数で、超必殺ゲージが\n少し回復する。",
+      "en": "The number of defeats is a\nmultiple of 10, and the Climax\nFinisher gauge is Recover a\nlittle."
+    },
+    {
+      "id": 179,
+      "ja": "「必殺技」の攻撃範囲が少し広がる。",
+      "en": "The attack range of \"Special\nMoves\" is slightly expanded."
+    },
+    {
+      "id": 180,
+      "ja": "「必殺技」の威力が上昇する。",
+      "en": "The power of \"Special Move\"\nincreases."
+    },
+    {
+      "id": 181,
+      "ja": "最強フォーム状態でいられる時間が少し\n上昇する。",
+      "en": "There is only a short amount of\ntime that you can stay in your\nbest form. rise."
+    },
+    {
+      "id": 182,
+      "ja": "「全技」の攻撃範囲が広がる。",
+      "en": "The attack range of \"all\ntechniques\" is expanded."
+    },
+    {
+      "id": 183,
+      "ja": "アイテムによる体力ゲージ回復が無効に\nなるが、「全技」の攻撃力が上昇する。",
+      "en": "Health gauge recovery from items\nis disabled. However, the attack\npower of \"all techniques\"\nincreases."
+    },
+    {
+      "id": 184,
+      "ja": "体力の最大値が減少するが、体力ゲージ\n回復量を、超必殺ゲージ回復量に変換する。",
+      "en": "The maximum value of physical\nstrength decreases, but the\nphysical strength gauge Converts\nthe recovery amount to the Climax\nFinisher gauge recovery amount."
+    },
+    {
+      "id": 185,
+      "ja": "連続コンボが成立する時間が少し延長される。",
+      "en": "The time it takes for consecutive\ncombos to complete is slightly\nextended."
+    },
+    {
+      "id": 186,
+      "ja": "「通常技」の威力が少し上昇する。",
+      "en": "The power of \"normal skills\"\nincreases slightly."
+    },
+    {
+      "id": 187,
+      "ja": "「全技」の攻撃範囲が少し広がる。",
+      "en": "The attack range of \"all\ntechniques\" is slightly expanded."
+    },
+    {
+      "id": 188,
+      "ja": "最強フォーム状態でいられる時間が上昇する。",
+      "en": "Increases the time you can stay in\nyour strongest form."
+    },
+    {
+      "id": 189,
+      "ja": "攻撃中にジャンプをすると、超必殺ゲージを\n消費して、攻撃の隙をキャンセル出来る。",
+      "en": "If you jump during an attack, the\nClimax Finisher gauge will fill\nup. Can be consumed to cancel gaps\nin attacks."
+    },
+    {
+      "id": 190,
+      "ja": "体力の最大値が上昇する。",
+      "en": "Maximum physical strength\nincreases."
+    },
+    {
+      "id": 191,
+      "ja": "コンボ数が３０コンボ以上の時、コンボの\nカウント量が上昇する。",
+      "en": "When the number of combos is 30 or\nmore, the number of combos The\ncount amount increases."
+    },
+    {
+      "id": 192,
+      "ja": "ステップ、側転、バックステップの\nスピードが上昇する。",
+      "en": "Step, Cartwheel, Backstep\nSpeed increases."
+    },
+    {
+      "id": 193,
+      "ja": "ガードバック量が減少する。",
+      "en": "Guard back amount decreases."
+    },
+    {
+      "id": 194,
+      "ja": "空中攻撃全ての攻撃範囲が広がる。",
+      "en": "The attack range of all aerial\nattacks is expanded."
+    },
+    {
+      "id": 195,
+      "ja": "コンボのカウント量が少し上昇する。",
+      "en": "Combo count increases slightly."
+    },
+    {
+      "id": 196,
+      "ja": "超必殺ゲージ回復量を、体力回復量に変換\nする。",
+      "en": "Converts Climax Finisher gauge\nrecovery amount to physical\nstrength recovery amount I will."
+    },
+    {
+      "id": 197,
+      "ja": "３０体倒す毎に、体力ゲージが回復する。",
+      "en": "Every time you defeat 30 enemies,\nyour health gauge will recover."
+    },
+    {
+      "id": 198,
+      "ja": "ランダムで攻撃にスタン効果が付与される。",
+      "en": "A random stun effect is applied to\nattacks."
+    },
+    {
+      "id": 199,
+      "ja": "守備力が常時少し減少するが、\n超必殺ゲージの回復量が上昇する。",
+      "en": "Defense power always decreases a\nlittle, but The amount of recovery\nof the Climax Finisher gauge\nincreases."
+    },
+    {
+      "id": 200,
+      "ja": "通常よりも、敵を高く浮かせられるように\nなる。",
+      "en": "Enemies can now be made to float\nhigher than normal It will be."
+    },
+    {
+      "id": 201,
+      "ja": "コンボ数が５０コンボ以上の時、「通常技」\nの威力が大きく上昇する。",
+      "en": "When the number of combos is 50 or\nmore, \"normal skill\" 's power\nincreases significantly."
+    },
+    {
+      "id": 202,
+      "ja": "５０体倒す毎に、超必殺ゲージが回復する。",
+      "en": "Every time you defeat 50 enemies,\nthe Climax Finisher gauge\nrecovers."
+    },
+    {
+      "id": 203,
+      "ja": "５０体倒す毎に、体力ゲージが大きく回復\nする。",
+      "en": "Every time you defeat 50 enemies,\nyour health gauge will recover\ngreatly. I will."
+    },
+    {
+      "id": 204,
+      "ja": "空中ダッシュが出来るようになる。",
+      "en": "You will be able to dash in the\nair."
+    },
+    {
+      "id": 205,
+      "ja": "移動速度は減少するが、\n受けるダメージが減少する。",
+      "en": "Movement speed decreases, but\nDamage received is reduced."
+    },
+    {
+      "id": 206,
+      "ja": "獲得経験値が少し増加する。",
+      "en": "Experience points gained will\nincrease slightly."
+    },
+    {
+      "id": 207,
+      "ja": "体力ゲージ回復アイテムの回復量が少し\n上昇する。",
+      "en": "The recovery amount of health\ngauge recovery items is small.\nrise."
+    },
+    {
+      "id": 208,
+      "ja": "体力が５０％未満の時、超必殺ゲージ\n回復アイテムの回復量が少し上昇する。",
+      "en": "When physical strength is less\nthan 50%, Climax Finisher gauge\nThe amount recovered by recovery\nitems will be slightly increased."
+    },
+    {
+      "id": 209,
+      "ja": "ミッションスタート時、超必殺ゲージが\n最大になる。",
+      "en": "At the start of the mission, the\nClimax Finisher gauge is become\nmaximum."
+    },
+    {
+      "id": 210,
+      "ja": "体力ゲージ回復アイテムの回復量が上昇する。",
+      "en": "Increases the recovery amount of\nhealth gauge recovery items."
+    },
+    {
+      "id": 211,
+      "ja": "超必殺ゲージの回復量が減少するが、\n「通常技」の威力と攻撃範囲が上昇する。",
+      "en": "The amount of recovery of the\nClimax Finisher gauge will\ndecrease, The power and attack\nrange of \"normal skills\" will\nincrease."
+    },
+    {
+      "id": 212,
+      "ja": "敵のガード耐久力が減少する。",
+      "en": "Enemy's guard durability is\nreduced."
+    },
+    {
+      "id": 213,
+      "ja": "ガード耐久力が減少するが、ライダーグライド\nの、超必殺ゲージ消費量が減少する。",
+      "en": "Guard durability decreases, but\nRider Glide , Climax Finisher\ngauge consumption is reduced."
+    },
+    {
+      "id": 214,
+      "ja": "体力５０％未満で、オートガードの耐久力が\n上昇する。",
+      "en": "When your health is less than 50%,\nthe durability of auto guard is\nreduced. rise."
+    },
+    {
+      "id": 215,
+      "ja": "敵を倒す毎に、体力ゲージが回復する。",
+      "en": "Each time you defeat an enemy,\nyour health gauge recovers."
+    },
+    {
+      "id": 216,
+      "ja": "体力の最大値が大きく減少するが、獲得\nできるショップポイントが大きく増加する。",
+      "en": "The maximum physical strength will\nbe greatly reduced, but it will be\ngained. The number of shop points\nyou can earn will greatly\nincrease."
+    },
+    {
+      "id": 217,
+      "ja": "守備力が常時減少するが、「必殺技」の\n威力が大きく上昇する。",
+      "en": "Defense power is constantly\nreduced, but the \"special move\"\nPower increases greatly."
+    },
+    {
+      "id": 218,
+      "ja": "守備力が常時減少するが、空中攻撃全ての\n威力が大きく上昇する。",
+      "en": "Defense power is constantly\nreduced, but all aerial attacks\nPower increases greatly."
+    },
+    {
+      "id": 219,
+      "ja": "守備力が常時大きく減少するが、動作の\n硬直時間が半減する。",
+      "en": "Defense power is always greatly\nreduced, but movement Stiffness\ntime is halved."
+    },
+    {
+      "id": 220,
+      "ja": "体力３０％未満で、超必殺ゲージが徐々に\n回復する。",
+      "en": "When your physical strength is\nless than 30%, the Climax Finisher\ngauge gradually fills up. Recover."
+    },
+    {
+      "id": 221,
+      "ja": "ステップ、側転、バックステップに、\n無敵時間が付与される。",
+      "en": "For steps, cartwheels, and\nbacksteps, Grants invincibility\ntime."
+    },
+    {
+      "id": 222,
+      "ja": "獲得出来るショップポイントが増加する。",
+      "en": "The number of shop points you can\nearn will increase."
+    },
+    {
+      "id": 223,
+      "ja": "ガード耐久力の回復量が上昇する。",
+      "en": "Increases the amount of guard\ndurability recovered."
+    },
+    {
+      "id": 224,
+      "ja": "コンボのカウント量が少し上昇する。",
+      "en": "Combo count increases slightly."
+    },
+    {
+      "id": 225,
+      "ja": "連続コンボが成立する時間が延長される。",
+      "en": "The time it takes for consecutive\ncombos to complete is extended."
+    },
+    {
+      "id": 226,
+      "ja": "３０体倒す毎に、体力ゲージと超必殺ゲージ\nが少し回復する。",
+      "en": "Every time you defeat 30 enemies,\nthe physical strength gauge and\nClimax Finisher gauge will recover\na little."
+    },
+    {
+      "id": 227,
+      "ja": "ダメージを与える毎に、体力が少し回復する。",
+      "en": "Every time you deal damage, you\nrecover a small amount of health."
+    },
+    {
+      "id": 228,
+      "ja": "空中攻撃全ての威力が少し上昇する。",
+      "en": "The power of all aerial attacks\nincreases slightly."
+    },
+    {
+      "id": 229,
+      "ja": "空中攻撃全ての攻撃範囲が少し広がる。",
+      "en": "The attack range of all aerial\nattacks is slightly expanded."
+    },
+    {
+      "id": 230,
+      "ja": "味方の体力の最大値が少し上昇する。",
+      "en": "The maximum health of allies\nincreases slightly."
+    },
+    {
+      "id": 231,
+      "ja": "味方の体力の最大値が少し上昇する。",
+      "en": "The maximum health of allies\nincreases slightly."
+    },
+    {
+      "id": 232,
+      "ja": "味方の体力の最大値が少し上昇する。",
+      "en": "The maximum health of allies\nincreases slightly."
+    },
+    {
+      "id": 233,
+      "ja": "小さい確率で攻撃にスタン効果が付与される。",
+      "en": "There is a small chance that the\nattack will have a stun effect."
+    },
+    {
+      "id": 234,
+      "ja": "側転の移動量がアップする。",
+      "en": "Increases the amount of cartwheel\nmovement."
+    },
+    {
+      "id": 235,
+      "ja": "体力の最大値が少し上昇する。",
+      "en": "Maximum physical strength\nincreases slightly."
+    },
+    {
+      "id": 236,
+      "ja": "味方の「全技」の威力が少し上昇する。",
+      "en": "The power of allies' \"all skills\"\nincreases slightly."
+    },
+    {
+      "id": 237,
+      "ja": "ガードの耐久力が少し上昇する。",
+      "en": "Guard's durability increases\nslightly."
+    },
+    {
+      "id": 238,
+      "ja": "体力の最大値が少し減少するが、\n獲得出来る経験値が少し増加する。",
+      "en": "Maximum physical strength will\ndecrease slightly, but The\nexperience points you can get will\nincrease slightly."
+    },
+    {
+      "id": 239,
+      "ja": "体力の最大値が少し減少するが、\n獲得出来る経験値が少し増加する。",
+      "en": "Maximum physical strength will\ndecrease slightly, but The\nexperience points you can get will\nincrease slightly."
+    },
+    {
+      "id": 240,
+      "ja": "ガード耐久力が少し減少するが、\n獲得出来る経験値が少し増加する。",
+      "en": "Guard durability will decrease\nslightly, but The experience\npoints you can get will increase\nslightly."
+    },
+    {
+      "id": 241,
+      "ja": "味方の「全技」の威力が少し上昇する。",
+      "en": "The power of allies' \"all skills\"\nincreases slightly."
+    },
+    {
+      "id": 242,
+      "ja": "獲得出来るショップポイントが増加する。",
+      "en": "The number of shop points you can\nearn will increase."
+    },
+    {
+      "id": 243,
+      "ja": "攻撃で敵を吹き飛ばした時、通常よりも\n吹き飛ばす高さが低くなる。",
+      "en": "When an enemy is blown away by an\nattack, it is more powerful than\nnormal. The height of the blow is\nlower."
+    },
+    {
+      "id": 244,
+      "ja": "「通常技」の攻撃範囲が少し広がる。",
+      "en": "The attack range of \"normal\nskills\" is slightly expanded."
+    },
+    {
+      "id": 245,
+      "ja": "つばぜり合いの押し返す力が上昇する。",
+      "en": "The force of pushing back against\neach other increases."
+    },
+    {
+      "id": 246,
+      "ja": "超必殺ゲージ回復アイテムの回復量が大きく\n上昇する。",
+      "en": "The recovery amount of Climax\nFinisher gauge recovery items is\nlarge. rise."
+    },
+    {
+      "id": 247,
+      "ja": "ガードが常時出来なくなるが、回避に\n無敵時間が付与され、移動量も上昇する。",
+      "en": "You will not be able to guard all\nthe time, but you can avoid it.\nGrants invincibility time and\nincreases movement distance."
+    },
+    {
+      "id": 248,
+      "ja": "攻撃中にダッシュをすると、超必殺ゲージを\n消費して、攻撃の隙をキャンセル出来る。",
+      "en": "If you dash during an attack, the\nClimax Finisher gauge will fill\nup. Can be consumed to cancel gaps\nin attacks."
+    },
+    {
+      "id": 249,
+      "ja": "体力の最大値が大きく減少するが、\n「通常技」の威力が大きく上昇する。",
+      "en": "Maximum physical strength will be\ngreatly reduced, but The power of\n\"normal skills\" increases greatly."
+    },
+    {
+      "id": 250,
+      "ja": "敵の攻撃範囲が狭くなる。",
+      "en": "The enemy's attack range becomes\nnarrower."
+    },
+    {
+      "id": 251,
+      "ja": "ダメージを与える毎に、体力ゲージが大きく\n回復する。",
+      "en": "Each time you deal damage, your\nhealth gauge increases. Recover."
+    },
+    {
+      "id": 252,
+      "ja": "体力の最大値が大きく減少するが、連続\nコンボが成立する時間が大きく延長される。",
+      "en": "The maximum value of physical\nstrength will be greatly reduced,\nbut it will continue The time it\ntakes for a combo to complete is\ngreatly extended."
+    },
+    {
+      "id": 253,
+      "ja": "ダッシュ中、スーパーアーマーが付与される。",
+      "en": "Grants super armor while dashing."
+    },
+    {
+      "id": 254,
+      "ja": "１００体倒す毎に、超必殺ゲージが大きく\n回復する。",
+      "en": "Every time you defeat 100 enemies,\nthe Climax Finisher gauge\nincreases. Recover."
+    },
+    {
+      "id": 255,
+      "ja": "オートガード機能がなくなるが、\nガード耐久力が大きく上昇する。",
+      "en": "The auto guard function will\ndisappear, but Guard durability\nincreases greatly."
+    },
+    {
+      "id": 256,
+      "ja": "コンボ数が５０コンボ以上の時、超必殺ゲージ\nの回復量が大きく増加する。",
+      "en": "When the number of combos is 50 or\nmore, the Climax Finisher gauge\nThe amount of recovery will be\ngreatly increased."
+    },
+    {
+      "id": 257,
+      "ja": "超必殺ゲージが０の時、体力ゲージが徐々\nに回復し続ける。",
+      "en": "When the Climax Finisher gauge is\n0, the physical strength gauge\ngradually increases. continues to\nrecover."
+    },
+    {
+      "id": 258,
+      "ja": "体力が最大の状態で、「全技」の攻撃範囲\nが大きく広がる。",
+      "en": "Attack range of \"all techniques\"\nwhen physical strength is maximum\nexpands greatly."
+    },
+    {
+      "id": 259,
+      "ja": "ガードが常時出来なくなるが、コンボの\nカウント量が大きく上昇する。",
+      "en": "You won't be able to guard all the\ntime, but your combo The count\namount increases significantly."
+    },
+    {
+      "id": 260,
+      "ja": "取得したアイテムの効果が無効になるが、\nいつでも最強フォームになる事ができる。",
+      "en": "The effect of the acquired item\nwill be nullified, but You can\nalways be in your best form."
+    },
+    {
+      "id": 261,
+      "ja": "バイクの速度が少し減少するが\n加速度が上昇する。",
+      "en": "The speed of the bike will\ndecrease slightly Acceleration\nincreases."
+    },
+    {
+      "id": 262,
+      "ja": "バイク加速度が少し減少するが\n速度が上昇する。",
+      "en": "Bike acceleration will decrease\nslightly Speed increases."
+    },
+    {
+      "id": 263,
+      "ja": "バイクのカーブ量が少し減少するが\n耐久値が上昇する。",
+      "en": "Although the amount of curve of\nthe bike will decrease slightly.\nDurability value increases."
+    },
+    {
+      "id": 264,
+      "ja": "バイクのカーブ量が少し減少するが\n速度が上昇する。",
+      "en": "Although the amount of curve of\nthe bike will decrease slightly.\nSpeed increases."
+    },
+    {
+      "id": 265,
+      "ja": "バイクの加速度、カーブ量が\n少し上昇する。",
+      "en": "The acceleration and curve amount\nof the bike rises a little."
+    },
+    {
+      "id": 266,
+      "ja": "バイクのカーブ量、速度が少し上昇する。",
+      "en": "The amount of curve and speed of\nthe bike will increase slightly."
+    },
+    {
+      "id": 267,
+      "ja": "バイクの加速度が少し減少するが\n耐久値が上昇する。",
+      "en": "The acceleration of the bike will\ndecrease slightly, but Durability\nvalue increases."
+    },
+    {
+      "id": 268,
+      "ja": "バイクの速度、耐久値が少し上昇する。",
+      "en": "The speed and durability of the\nbike will increase slightly."
+    },
+    {
+      "id": 269,
+      "ja": "バイクの耐久値が減少するが\nカーブ量が大きく上昇する。",
+      "en": "The durability of the bike\ndecreases. The amount of curve\nincreases significantly."
+    },
+    {
+      "id": 270,
+      "ja": "バイクのカーブ量が少し減少するが\n耐久値が上昇する。",
+      "en": "Although the amount of curve of\nthe bike will decrease slightly.\nDurability value increases."
+    },
+    {
+      "id": 271,
+      "ja": "バイクの加速度、耐久値が\n少し上昇する。",
+      "en": "The acceleration and durability of\nthe bike are rises a little."
+    },
+    {
+      "id": 272,
+      "ja": "バイクのカーブ量が少し減少するが\n速度が上昇する。",
+      "en": "Although the amount of curve of\nthe bike will decrease slightly.\nSpeed increases."
+    },
+    {
+      "id": 273,
+      "ja": "バイクの速度が減少するが\n耐久値が大きく上昇する。",
+      "en": "Although the speed of the bike\ndecreases Durability value\nincreases greatly."
+    },
+    {
+      "id": 274,
+      "ja": "バイクの耐久値が少し減少するが\n加速度が上昇する。",
+      "en": "The durability of the bike will\ndecrease slightly. Acceleration\nincreases."
+    },
+    {
+      "id": 275,
+      "ja": "バイクの加速度が減少するが\n速度が大きく上昇する。",
+      "en": "Although the acceleration of the\nbike decreases Speed increases\nsignificantly."
+    },
+    {
+      "id": 276,
+      "ja": "バイクの速度が少し減少するが\nカーブ量が上昇する。",
+      "en": "The speed of the bike will\ndecrease slightly The amount of\ncurve increases."
+    },
+    {
+      "id": 277,
+      "ja": "バイクのカーブ量が減少するが\n加速度が大きく上昇する。",
+      "en": "Although the amount of curve of\nthe bike decreases Acceleration\nincreases significantly."
+    },
+    {
+      "id": 278,
+      "ja": "バイクの加速度が少し減少するが\nカーブ量が上昇する。",
+      "en": "The acceleration of the bike will\ndecrease slightly, but The amount\nof curve increases."
+    },
+    {
+      "id": 279,
+      "ja": "獲得経験値が大きく増加する。",
+      "en": "The experience points gained will\ngreatly increase."
+    }
+  ]
+}

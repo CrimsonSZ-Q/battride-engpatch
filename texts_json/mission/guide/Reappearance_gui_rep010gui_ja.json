@@ -1,0 +1,56 @@
+{
+  "version": 538051347,
+  "unknown": 0,
+  "entries": [
+    {
+      "id": 0,
+      "ja": "先に進んで<COLOR=0xE60014FF>スーパーアポロガイスト</COLOR>を倒せ！",
+      "en": "Go ahead and defeat <COLOR=0xE60014FF> Super\nApollogeist </COLOR>!"
+    },
+    {
+      "id": 1,
+      "ja": "<COLOR=0xE60014FF>ホースオルフェノク</COLOR>と<COLOR=0xE60014FF>乱れ童子</COLOR>を倒せ！",
+      "en": "Defeat <COLOR=0xE60014FF> Horse Orphnoch </COLOR> and <COLOR=0xE60014FF> Random\nDouji </COLOR>!"
+    },
+    {
+      "id": 2,
+      "ja": "<COLOR=0xE60014FF>スーパーアポロガイスト</COLOR>により\n上空からの爆弾攻撃が開始された。\n\n爆撃の予兆を察知し、避けながら戦え！",
+      "en": "<COLOR=0xE60014FF> Super Apollo Geist By </COLOR> A bomb\nattack was launched from the sky.\n\nDetect the signs of bombing and\nfight while avoiding them!"
+    },
+    {
+      "id": 3,
+      "ja": "<COLOR=0xE60014FF>ホースオルフェノク</COLOR>と<COLOR=0xE60014FF>乱れ童子</COLOR>を倒せ！",
+      "en": "Defeat <COLOR=0xE60014FF> Horse Orphnoch </COLOR> and <COLOR=0xE60014FF> Random\nDouji </COLOR>!"
+    },
+    {
+      "id": 4,
+      "ja": "爆弾を指揮している敵を倒せ！",
+      "en": "Defeat the enemy commanding the\nbomb!"
+    },
+    {
+      "id": 5,
+      "ja": "<COLOR=0xE60014FF>カッシスワーム</COLOR>を倒し、爆弾攻撃を止めろ！",
+      "en": "Defeat <COLOR=0xE60014FF> Cassis Swarm </COLOR> and stop the\nbomb attack!"
+    },
+    {
+      "id": 6,
+      "ja": "<COLOR=0xE60014FF>カッシスワーム</COLOR>を探し出せ！",
+      "en": "Find <COLOR=0xE60014FF> Cassis Swarm </COLOR>!"
+    },
+    {
+      "id": 7,
+      "ja": "<COLOR=0xE60014FF>カッシスワーム</COLOR>を倒し、爆弾攻撃を止めろ！",
+      "en": "Defeat <COLOR=0xE60014FF> Cassis Swarm </COLOR> and stop the\nbomb attack!"
+    },
+    {
+      "id": 8,
+      "ja": "山頂の<COLOR=0xE60014FF>スーパーアポロガイスト</COLOR>のもとへ向かえ！",
+      "en": "Head to <COLOR=0xE60014FF> Super Apollo Geist </COLOR> on the\nmountaintop!"
+    },
+    {
+      "id": 9,
+      "ja": "<COLOR=0xE60014FF>スーパーアポロガイスト</COLOR>を倒せ！",
+      "en": "Defeat <COLOR=0xE60014FF> Super Apollo Geist </COLOR>!"
+    }
+  ]
+}

@@ -1,0 +1,281 @@
+{
+  "version": 538051347,
+  "unknown": 0,
+  "entries": [
+    {
+      "id": 0,
+      "ja": "<COLOR=0xE60014FF>ムネモシュネ</COLOR>を破壊すれば、すべてが終わるわ。\nお願い、破壊して！",
+      "en": "<COLOR=0xE60014FF> Mnemosyne If you destroy </COLOR>,\neverything will be over. Please,\ndestroy it!"
+    },
+    {
+      "id": 1,
+      "ja": "俺に戦いを挑もうなんてな。",
+      "en": "Don't try to challenge me to a\nfight."
+    },
+    {
+      "id": 2,
+      "ja": "04　作戦開始（汎用）",
+      "en": "04 Operation start (general purpose)"
+    },
+    {
+      "id": 3,
+      "ja": "08 催事発生（汎用）",
+      "en": "08 Event occurrence (general\npurpose)"
+    },
+    {
+      "id": 4,
+      "ja": "<COLOR=0xE60014FF>ムネモシュネ</COLOR>はバリアで守られているの。\n攻撃できるのは羽が消えたときだけだわ。",
+      "en": "<COLOR=0xE60014FF> Mnemosyne </COLOR> is protected by a\nbarrier. You can only attack when\nthe wings disappear."
+    },
+    {
+      "id": 5,
+      "ja": "いつかチャンスが訪れるはずよ。\nまずは目の前の敵に専念して。",
+      "en": "I'm sure I'll get a chance someday.\nFocus on the enemy in front of you\nfirst."
+    },
+    {
+      "id": 6,
+      "ja": "この程度、たいしたことはない。",
+      "en": "At this point, it's not a big deal."
+    },
+    {
+      "id": 7,
+      "ja": "まあ、それくらいはやってもらわないとな。",
+      "en": "Well, I guess that's all I have to\ndo."
+    },
+    {
+      "id": 8,
+      "ja": "姿を変えた…！？\nいったい何を考えているの！？",
+      "en": "He changed his appearance...! ?\nWhat on earth are you thinking? ?"
+    },
+    {
+      "id": 9,
+      "ja": "24 対決汎用 （汎用）",
+      "en": "24 Confrontation general purpose\n(general purpose)"
+    },
+    {
+      "id": 10,
+      "ja": "00 戦況変化（汎用）",
+      "en": "00 Battle situation change (general\npurpose)"
+    },
+    {
+      "id": 11,
+      "ja": "ぐああああっ！",
+      "en": "Guaaaaaaaaaaaaaaaa!"
+    },
+    {
+      "id": 12,
+      "ja": "！？<COLOR=0xE60014FF>ムネモシュネ</COLOR>の羽が消えたわ。\n今が<COLOR=0x6EDC00FF>チャンス</COLOR>よ。攻撃を集中して！",
+      "en": "! ? <COLOR=0xE60014FF> Mnemosyne </COLOR>'s wings have\ndisappeared. Now is <COLOR=0x6EDC00FF>'s chance </COLOR>.\nConcentrate your attacks!"
+    },
+    {
+      "id": 13,
+      "ja": "16 事態好転（汎用）",
+      "en": "16 Improved situation (general\npurpose)"
+    },
+    {
+      "id": 14,
+      "ja": "くっ…、羽が元にもどってしまったみたいね。\n戦いながらチャンスを窺うしかなさそうだわ…。",
+      "en": "Sigh... it looks like the feathers\nhave grown back. Looks like we'll\njust have to fight and wait for the\nchance..."
+    },
+    {
+      "id": 15,
+      "ja": "17 事態悪化（汎用）",
+      "en": "17 Situation worsens (general\npurpose)"
+    },
+    {
+      "id": 16,
+      "ja": "やるな。",
+      "en": "Don't do it."
+    },
+    {
+      "id": 17,
+      "ja": "また、姿を変えた…！？\nひょっとして遊んでいるつもりだとでも言うの！？",
+      "en": "He has also changed his\nappearance...! ? It's like he's just\ntrying to play with me! ?"
+    },
+    {
+      "id": 18,
+      "ja": "24 対決汎用 （汎用）",
+      "en": "24 Confrontation general purpose\n(general purpose)"
+    },
+    {
+      "id": 19,
+      "ja": "05 敵軍増援（汎用）",
+      "en": "05 Enemy reinforcements (general\npurpose)"
+    },
+    {
+      "id": 20,
+      "ja": "クッ…、このままでは…。",
+      "en": "Damn... At this rate..."
+    },
+    {
+      "id": 21,
+      "ja": "<COLOR=0xE60014FF>ムネモシュネ</COLOR>の羽が消えたわ。\nもしかして…。いえ、今は攻撃に集中するべきね。",
+      "en": "<COLOR=0xE60014FF> Mnemosyne </COLOR>'s wings have\ndisappeared. Maybe... No, we should\nconcentrate on attacking now."
+    },
+    {
+      "id": 22,
+      "ja": "16 事態好転（汎用）",
+      "en": "16 Improved situation (general\npurpose)"
+    },
+    {
+      "id": 23,
+      "ja": "こんな、ところで…。",
+      "en": "By the way..."
+    },
+    {
+      "id": 24,
+      "ja": "またね…、やはり彼は遊んでいるんだわ…。\n神にでもなったつもりというの！？",
+      "en": "Again...he's playing after all...\nI thought I was becoming a god! ?"
+    },
+    {
+      "id": 25,
+      "ja": "24 対決汎用 （汎用）",
+      "en": "24 Confrontation general purpose\n(general purpose)"
+    },
+    {
+      "id": 26,
+      "ja": "24 対決汎用（汎用）",
+      "en": "24 Confrontation general purpose\n(general purpose)"
+    },
+    {
+      "id": 27,
+      "ja": "しょせん俺は死人ってことか。",
+      "en": "Does that mean I'm dead?"
+    },
+    {
+      "id": 28,
+      "ja": "<COLOR=0xE60014FF>ムネモシュネ</COLOR>の羽が消えたわ。やはり<COLOR=0xE60014FF>カラス</COLOR>が\n操っているライダーと連動しているようね。",
+      "en": "<COLOR=0xE60014FF> Mnemosyne </COLOR>'s wings have\ndisappeared. After all <COLOR=0xE60014FF> crow </COLOR> It\nseems to be linked to the rider who\nis controlling it."
+    },
+    {
+      "id": 29,
+      "ja": "16 事態好転（汎用）",
+      "en": "16 Improved situation (general\npurpose)"
+    },
+    {
+      "id": 30,
+      "ja": "そうか、これが…。\nこれが死か…。",
+      "en": "I see, this is it...\nIs this death?"
+    },
+    {
+      "id": 31,
+      "ja": "ひねりつぶしてやる。",
+      "en": "I'll crush it."
+    },
+    {
+      "id": 32,
+      "ja": "どうやらここからが本番ってところみたいね…。\n気を引き締めていきましょう！",
+      "en": "It looks like this is where the real\nthing begins... Let's tighten our\nminds!"
+    },
+    {
+      "id": 33,
+      "ja": "04　作戦開始（汎用）",
+      "en": "04 Operation start (general purpose)"
+    },
+    {
+      "id": 34,
+      "ja": "24 対決汎用 （汎用）",
+      "en": "24 Confrontation general purpose\n(general purpose)"
+    },
+    {
+      "id": 35,
+      "ja": "<COLOR=0xE60014FF>スカル</COLOR>！？まさか複数のライダーを\n同時に操れるというの？",
+      "en": "<COLOR=0xE60014FF> Skull </COLOR>! ? I never expected to have\nmultiple riders. Can you control\nthem at the same time?"
+    },
+    {
+      "id": 36,
+      "ja": "もし、ライダーを同時に操れるというのなら…。\nまずいわ！先に<COLOR=0xE60014FF>スカル</COLOR>を倒して！",
+      "en": "If you can control riders at the\nsame time... That's bad! Defeat <COLOR=0xE60014FF>\nSkull </COLOR> first!"
+    },
+    {
+      "id": 37,
+      "ja": "00 戦況変化（汎用）",
+      "en": "00 Battle situation change (general\npurpose)"
+    },
+    {
+      "id": 38,
+      "ja": "24 対決汎用 （汎用）",
+      "en": "24 Confrontation general purpose\n(general purpose)"
+    },
+    {
+      "id": 39,
+      "ja": "<COLOR=0xE60014FF>ＮＥＷ電王</COLOR>…。やはり複数のライダーを…。\nまずいわ…。彼らの動きを止めないと…。",
+      "en": "<COLOR=0xE60014FF>NEW Den-O </COLOR>…. As expected, multiple\nriders... That's bad... If we don't\nstop their movements..."
+    },
+    {
+      "id": 40,
+      "ja": "05 敵軍増援（汎用）",
+      "en": "05 Enemy reinforcements (general\npurpose)"
+    },
+    {
+      "id": 41,
+      "ja": "24 対決汎用 （汎用）",
+      "en": "24 Confrontation general purpose\n(general purpose)"
+    },
+    {
+      "id": 42,
+      "ja": "とうとう<COLOR=0xE60014FF>エターナル</COLOR>まで来てしまったわね…。\nどうにか１人ずつでも倒さないと…。",
+      "en": "We have finally reached <COLOR=0xE60014FF> Eternal </COLOR>...\nI have to defeat them one by one\nsomehow..."
+    },
+    {
+      "id": 43,
+      "ja": "15 自分瀕死（汎用）",
+      "en": "15 Dying (general purpose)"
+    },
+    {
+      "id": 44,
+      "ja": "しまっ……た！",
+      "en": "Damn...it was!"
+    },
+    {
+      "id": 45,
+      "ja": "<COLOR=0xE60014FF>ムネモシュネ</COLOR>の羽が消えたわ。\n今よ、一気にたたみかけて！",
+      "en": "<COLOR=0xE60014FF> Mnemosyne </COLOR>'s wings have\ndisappeared. Now, fold it all at\nonce!"
+    },
+    {
+      "id": 46,
+      "ja": "13 首領撃破（汎用）",
+      "en": "13 Defeat the leader (general\npurpose)"
+    },
+    {
+      "id": 47,
+      "ja": "ぐああああっ！",
+      "en": "Guaaaaaaaaaaaaaaaa!"
+    },
+    {
+      "id": 48,
+      "ja": "その調子よ。敵を確実に減らしながら、\nチャンスを窺いましょう。",
+      "en": "That's how it is. While steadily\nreducing the number of enemies, Look\nfor opportunities."
+    },
+    {
+      "id": 49,
+      "ja": "こんな、ところで…",
+      "en": "By the way..."
+    },
+    {
+      "id": 50,
+      "ja": "その調子よ。敵を確実に減らしながら、\nチャンスを窺いましょう。",
+      "en": "That's how it is. While steadily\nreducing the number of enemies, Look\nfor opportunities."
+    },
+    {
+      "id": 51,
+      "ja": "そうか、これが。これが死か…。",
+      "en": "Yes, this is it. Is this death?"
+    },
+    {
+      "id": 52,
+      "ja": "その調子よ。敵を確実に減らしながら、\nチャンスを窺いましょう。",
+      "en": "That's how it is. While steadily\nreducing the number of enemies, Look\nfor opportunities."
+    },
+    {
+      "id": 53,
+      "ja": "くっ…、ライダー達が復活したわ…。\n<COLOR=0xE60014FF>ムネモシュネ</COLOR>のエネルギーに限界はないの！？",
+      "en": "Damn... the Riders are back... <COLOR=0xE60014FF>\nMnemosyne </COLOR>'s energy has no limits! ?"
+    },
+    {
+      "id": 54,
+      "ja": "03 作戦終盤（汎用）",
+      "en": "03 Final stage of the operation\n(general purpose)"
+    }
+  ]
+}

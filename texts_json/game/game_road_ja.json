@@ -1,0 +1,146 @@
+{
+  "version": 538051347,
+  "unknown": 0,
+  "entries": [
+    {
+      "id": 0,
+      "ja": "サバイバルロード（１）",
+      "en": "Survival Road (1)"
+    },
+    {
+      "id": 1,
+      "ja": "サバイバルロード（２）",
+      "en": "Survival Road (2)"
+    },
+    {
+      "id": 2,
+      "ja": "ポイズンロード（１）",
+      "en": "Poison Road (1)"
+    },
+    {
+      "id": 3,
+      "ja": "フレンドシップロード",
+      "en": "Friendship Road"
+    },
+    {
+      "id": 4,
+      "ja": "サバイバルロード（３）",
+      "en": "Survival Road (3)"
+    },
+    {
+      "id": 5,
+      "ja": "サバイバルロード（４）",
+      "en": "Survival Road (4)"
+    },
+    {
+      "id": 6,
+      "ja": "ポイズンロード（２）",
+      "en": "Poison Road (2)"
+    },
+    {
+      "id": 7,
+      "ja": "レベル１ロード（１）",
+      "en": "Level 1 load (1)"
+    },
+    {
+      "id": 8,
+      "ja": "サバイバルロード（５）",
+      "en": "Survival Road (5)"
+    },
+    {
+      "id": 9,
+      "ja": "サバイバルロード（６）",
+      "en": "Survival Road (6)"
+    },
+    {
+      "id": 10,
+      "ja": "レベル１ロード（２）",
+      "en": "Level 1 load (2)"
+    },
+    {
+      "id": 11,
+      "ja": "デスロード",
+      "en": "Death Road"
+    },
+    {
+      "id": 12,
+      "ja": "レベル１ロード（３）",
+      "en": "Level 1 load (3)"
+    },
+    {
+      "id": 13,
+      "ja": "ファイナルロード",
+      "en": "Final Road"
+    },
+    {
+      "id": 14,
+      "ja": "回復が出来ない状態で複数のミッションをプレイします。\nミッションをクリアしても体力が回復しません。",
+      "en": "Play multiple missions without being able to heal.\nMy health does not recover even after completing a mission."
+    },
+    {
+      "id": 15,
+      "ja": "回復が出来ない状態で複数のミッションをプレイします。\nミッションをクリアしても体力が回復しません。",
+      "en": "Play multiple missions without being able to heal.\nMy health does not recover even after completing a mission."
+    },
+    {
+      "id": 16,
+      "ja": "ミッション中徐々に体力が減少します。",
+      "en": "Your health will gradually decrease during the mission."
+    },
+    {
+      "id": 17,
+      "ja": "サブライダーとの共闘ミッションを楽しめます。",
+      "en": "You can enjoy cooperative missions with subriders."
+    },
+    {
+      "id": 18,
+      "ja": "回復が出来ない状態で複数のミッションをプレイします。\nミッションをクリアしても体力が回復しません。",
+      "en": "Play multiple missions without being able to heal.\nMy health does not recover even after completing a mission."
+    },
+    {
+      "id": 19,
+      "ja": "回復が出来ない状態で複数のミッションをプレイします。\nミッションをクリアしても体力が回復しません。",
+      "en": "Play multiple missions without being able to heal.\nMy health does not recover even after completing a mission."
+    },
+    {
+      "id": 20,
+      "ja": "ミッション中徐々に体力が減少します。",
+      "en": "Your health will gradually decrease during the mission."
+    },
+    {
+      "id": 21,
+      "ja": "レベルが１の状態で攻略します。",
+      "en": "Conquer the game at level 1."
+    },
+    {
+      "id": 22,
+      "ja": "回復が出来ない状態で複数のミッションをプレイします。\nミッションをクリアしても体力が回復しません。",
+      "en": "Play multiple missions without being able to heal.\nMy health does not recover even after completing a mission."
+    },
+    {
+      "id": 23,
+      "ja": "回復が出来ない状態で複数のミッションをプレイします。\nミッションをクリアしても体力が回復しません。",
+      "en": "Play multiple missions without being able to heal.\nMy health does not recover even after completing a mission."
+    },
+    {
+      "id": 24,
+      "ja": "レベルが１の状態で攻略します。",
+      "en": "Conquer the game at level 1."
+    },
+    {
+      "id": 25,
+      "ja": "敵の攻撃力が非常に強力なロードです。",
+      "en": "This is a load that has very strong enemy attack power."
+    },
+    {
+      "id": 26,
+      "ja": "レベルが１の状態で攻略します。",
+      "en": "Conquer the game at level 1."
+    },
+    {
+      "id": 27,
+      "ja": "サバイバルとデスロードが融合した最恐のロードです。",
+      "en": "This is the most terrifying road that combines survival and death road."
+    }
+  ]
+}

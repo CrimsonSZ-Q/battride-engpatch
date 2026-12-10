@@ -1,0 +1,31 @@
+{
+  "version": 538051347,
+  "unknown": 0,
+  "entries": [
+    {
+      "id": 0,
+      "ja": "逃げられたのか！？",
+      "en": "Did you manage to escape? ?"
+    },
+    {
+      "id": 1,
+      "ja": "惜しいところで逃げられちゃったわね。",
+      "en": "Unfortunately, I was able to escape."
+    },
+    {
+      "id": 2,
+      "ja": "ふぅ、いったん休戦ってわけだね。",
+      "en": "Phew, there's a truce for now."
+    },
+    {
+      "id": 3,
+      "ja": "やあ！",
+      "en": "Hi!"
+    },
+    {
+      "id": 4,
+      "ja": "ブア！",
+      "en": "Bua!"
+    }
+  ]
+}

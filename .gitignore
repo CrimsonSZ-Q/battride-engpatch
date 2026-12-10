@@ -1,0 +1,18 @@
+# Allowlist-based .gitignore to prevent committing copyrighted game assets or build outputs
+
+# Ignore everything by default
+*
+
+# Allow repository metadata
+!.gitignore
+!README.md
+
+# Allow Python translation & build scripts only (no binaries/previews/cache)
+!tools/
+!tools/*.py
+
+# Allow translation JSON files (exclude any raw PS3_GAME dumps)
+!texts_json/
+!texts_json/**/
+!texts_json/**/*.json
+texts_json/common/PS3_GAME/

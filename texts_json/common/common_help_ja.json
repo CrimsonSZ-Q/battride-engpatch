@@ -1,0 +1,361 @@
+{
+  "version": 538051347,
+  "unknown": 0,
+  "entries": [
+    {
+      "id": 0,
+      "ja": "ストーリーに沿ってミッションをプレイします。",
+      "en": "Play missions following the story."
+    },
+    {
+      "id": 1,
+      "ja": "様々な条件が設定されたミッションをプレイします。",
+      "en": "Play missions with various special\nconditions."
+    },
+    {
+      "id": 2,
+      "ja": "好きなライダーを選択し、好きなミッションをプレイします。",
+      "en": "Select your favorite Rider and play any\nmission."
+    },
+    {
+      "id": 3,
+      "ja": "収集したフィギュアやこれまでの戦績の閲覧を行います。",
+      "en": "View collected figures and battle records."
+    },
+    {
+      "id": 4,
+      "ja": "操作設定など、ゲームの設定を行います。",
+      "en": "Configure controls and game settings."
+    },
+    {
+      "id": 5,
+      "ja": "遊びたいシナリオを選んでください。",
+      "en": "Choose the scenario you want to play."
+    },
+    {
+      "id": 6,
+      "ja": "遊びたいミッションを選んでください。",
+      "en": "Choose the mission you want to play."
+    },
+    {
+      "id": 7,
+      "ja": "ミッションの準備を行います。",
+      "en": "Prepare for the mission."
+    },
+    {
+      "id": 8,
+      "ja": "使用するカードをセットしてください。",
+      "en": "Equip the cards you want to use."
+    },
+    {
+      "id": 9,
+      "ja": "使用するモジュールをセットしてください。",
+      "en": "Equip the modules you want to use."
+    },
+    {
+      "id": 10,
+      "ja": "必殺技の確認を行います。",
+      "en": "Check special attack moves."
+    },
+    {
+      "id": 11,
+      "ja": "使用するスキルをセットしてください。",
+      "en": "Equip the skills you want to use."
+    },
+    {
+      "id": 12,
+      "ja": "スキルの確認を行います。",
+      "en": "Check skill details."
+    },
+    {
+      "id": 13,
+      "ja": "プレイするミッションを選択してください。",
+      "en": "Select a mission to play."
+    },
+    {
+      "id": 14,
+      "ja": "キャラクターを選択します。",
+      "en": "Select a character."
+    },
+    {
+      "id": 15,
+      "ja": "獲得したフィギュアの鑑賞が行えます。",
+      "en": "View collected figures."
+    },
+    {
+      "id": 16,
+      "ja": "ショップで各種要素の獲得が行えます。",
+      "en": "Purchase items and unlockables at the\nShop."
+    },
+    {
+      "id": 17,
+      "ja": "獲得したサウンドを鑑賞する事ができます。",
+      "en": "Listen to unlocked music and sounds."
+    },
+    {
+      "id": 18,
+      "ja": "プレイヤーの戦績を表示します。",
+      "en": "Display player battle records."
+    },
+    {
+      "id": 19,
+      "ja": "閲覧したいフィギュアを選択してください。　:選択 :詳細切り替え :戻る :初期化 :ソート :回転 :拡大 :縮小",
+      "en": "Select a figure to view. :Select\n:Details :Back :Reset :Sort\n:Rotate :Zoom In :Zoom Out"
+    },
+    {
+      "id": 20,
+      "ja": "購入する商品を選択してください。",
+      "en": "Select an item to purchase."
+    },
+    {
+      "id": 21,
+      "ja": "再生する項目を選択してください。",
+      "en": "Select a track to play."
+    },
+    {
+      "id": 22,
+      "ja": "これまでの戦績の閲覧を行います。",
+      "en": "View your past battle records."
+    },
+    {
+      "id": 23,
+      "ja": "設定項目を選択します。",
+      "en": "Select a setting item."
+    },
+    {
+      "id": 24,
+      "ja": "設定項目を選択します。",
+      "en": "Select a setting item."
+    },
+    {
+      "id": 25,
+      "ja": "設定項目を選択します。",
+      "en": "Select a setting item."
+    },
+    {
+      "id": 26,
+      "ja": "設定項目を選択します。",
+      "en": "Select a setting item."
+    },
+    {
+      "id": 27,
+      "ja": "設定項目を選択します。",
+      "en": "Select a setting item."
+    },
+    {
+      "id": 28,
+      "ja": "セーブデータのロード／セーブと設定を行います。",
+      "en": "Manage save data and auto-save settings."
+    },
+    {
+      "id": 29,
+      "ja": "プレイリストを選択してください。",
+      "en": "Select a playlist."
+    },
+    {
+      "id": 30,
+      "ja": "ミッション中のシチュエーションに合わせてＢＧＭを再生します。",
+      "en": "Play BGM according to in-mission battle\nsituations."
+    },
+    {
+      "id": 31,
+      "ja": "シチュエーションに関わらず設定順にＢＧＭを再生します。",
+      "en": "Play BGM in order regardless of the battle\nsituation."
+    },
+    {
+      "id": 32,
+      "ja": "設定する曲を選択します。",
+      "en": "Select a song to assign."
+    },
+    {
+      "id": 33,
+      "ja": "ゲーム内の音楽から選択します。",
+      "en": "Select from in-game music tracks."
+    },
+    {
+      "id": 34,
+      "ja": "ＨＤＤに保存している音楽ファイルから選択します。",
+      "en": "Select from music files stored on system\nstorage (HDD)."
+    },
+    {
+      "id": 35,
+      "ja": "一人プレイ用のミッションを遊ぶことができます。",
+      "en": "Play single-player missions."
+    },
+    {
+      "id": 36,
+      "ja": "二人プレイ用のミッションを遊ぶことができます。",
+      "en": "Play two-player cooperative missions."
+    },
+    {
+      "id": 37,
+      "ja": "ゲームの設定を行います。",
+      "en": "Configure game settings."
+    },
+    {
+      "id": 38,
+      "ja": "セーブ／ロードの設定を行います。",
+      "en": "Configure Save / Load settings."
+    },
+    {
+      "id": 39,
+      "ja": "カスタムサウンドトラックの設定を行います。",
+      "en": "Configure Custom Soundtrack settings."
+    },
+    {
+      "id": 40,
+      "ja": "操作設定を行います。",
+      "en": "Configure controller settings."
+    },
+    {
+      "id": 41,
+      "ja": "カメラ設定を行います。",
+      "en": "Configure camera settings."
+    },
+    {
+      "id": 42,
+      "ja": "サウンド設定を行います。",
+      "en": "Configure sound settings."
+    },
+    {
+      "id": 43,
+      "ja": "カメラの上下移動の設定を行います。",
+      "en": "Configure camera vertical movement."
+    },
+    {
+      "id": 44,
+      "ja": "カメラの左右移動の設定を行います。",
+      "en": "Configure camera horizontal movement."
+    },
+    {
+      "id": 45,
+      "ja": "カメラの高さをリセットするか設定を行います。",
+      "en": "Configure camera height auto-reset."
+    },
+    {
+      "id": 46,
+      "ja": "BGM音量の設定を行います。",
+      "en": "Adjust BGM volume."
+    },
+    {
+      "id": 47,
+      "ja": "SE音量の設定を行います。",
+      "en": "Adjust SFX volume."
+    },
+    {
+      "id": 48,
+      "ja": "ボイス音量の設定を行います。",
+      "en": "Adjust Voice volume."
+    },
+    {
+      "id": 49,
+      "ja": ":選択 :決定 :戻る",
+      "en": ":Select :Confirm :Back"
+    },
+    {
+      "id": 50,
+      "ja": ":選択 :決定 :戻る :ヒストリー",
+      "en": ":Select :Confirm :Back :History"
+    },
+    {
+      "id": 51,
+      "ja": ":次へ :スキップ",
+      "en": ":Next :Skip"
+    },
+    {
+      "id": 52,
+      "ja": ":選択 :決定 :戻る :ランダム",
+      "en": ":Select :Confirm :Back :Random"
+    },
+    {
+      "id": 53,
+      "ja": ":選択 :詳細切り替え :戻る :初期化 :ソート :回転 :拡大 :縮小",
+      "en": ":Select :Details :Back :Reset\n:Sort :Rotate :Zoom In :Zoom Out"
+    },
+    {
+      "id": 54,
+      "ja": "/:ランキング変更 :戻る",
+      "en": "/:Change Ranking :Back"
+    },
+    {
+      "id": 55,
+      "ja": ":選択 :戻る :デフォルト",
+      "en": ":Select :Back :Default"
+    },
+    {
+      "id": 56,
+      "ja": ":選択 :戻る",
+      "en": ":Select :Back"
+    },
+    {
+      "id": 57,
+      "ja": ":選択 :編集 :戻る :決定",
+      "en": ":Select :Edit :Back :Confirm"
+    },
+    {
+      "id": 58,
+      "ja": ":選択 :決定 :戻る :再生／停止 :設定ＯＮ／ＯＦＦ",
+      "en": ":Select :Confirm :Back :Play/Stop\n:ON/OFF"
+    },
+    {
+      "id": 59,
+      "ja": ":選択 :決定 :戻る :再生／停止 /:曲移動",
+      "en": ":Select :Confirm :Back :Play/Stop\n/:Change Track"
+    },
+    {
+      "id": 60,
+      "ja": ":選択 :決定 :戻る :ランダム",
+      "en": ":Select :Confirm :Back :Random"
+    },
+    {
+      "id": 61,
+      "ja": ":選択 :決定 :戻る :効果表示/非表示",
+      "en": ":Select :Confirm :Back :Toggle\nEffects"
+    },
+    {
+      "id": 62,
+      "ja": ":選択 :決定 /:戻る",
+      "en": ":Select :Confirm /:Back"
+    },
+    {
+      "id": 63,
+      "ja": ":スキップ",
+      "en": ":Skip"
+    },
+    {
+      "id": 64,
+      "ja": ":戻る",
+      "en": ":Back"
+    },
+    {
+      "id": 65,
+      "ja": ":次へ",
+      "en": ":Next"
+    },
+    {
+      "id": 66,
+      "ja": "閲覧したいフィギュアを選択してください。　:選択 :詳細切り替え :戻る :初期化 :名前ソート :回転 :拡大 :縮小",
+      "en": "Select a figure to view. :Select\n:Details :Back :Reset :Sort by\nName :Rotate :Zoom In :Zoom Out"
+    },
+    {
+      "id": 67,
+      "ja": "閲覧したいフィギュアを選択してください。　:選択 :詳細切り替え :戻る :初期化 :ランクソート :回転 :拡大 :縮小",
+      "en": "Select a figure to view. :Select\n:Details :Back :Reset :Sort by\nRank :Rotate :Zoom In :Zoom Out"
+    },
+    {
+      "id": 68,
+      "ja": "閲覧したいフィギュアを選択してください。　:選択 :詳細切り替え :戻る :初期化 :デフォルト順 :回転 :拡大 :縮小",
+      "en": "Select a figure to view. :Select\n:Details :Back :Reset :Default\nOrder :Rotate :Zoom In :Zoom Out"
+    },
+    {
+      "id": 69,
+      "ja": ":選択 :決定 :戻る :再生／停止",
+      "en": ":Select :Confirm :Back :Play/Stop"
+    },
+    {
+      "id": 70,
+      "ja": ":選択 :再生／停止 :戻る",
+      "en": ":Select :Play/Stop :Back"
+    }
+  ]
+}

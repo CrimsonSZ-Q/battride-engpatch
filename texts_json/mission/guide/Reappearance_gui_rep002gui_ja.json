@@ -1,0 +1,81 @@
+{
+  "version": 538051347,
+  "unknown": 0,
+  "entries": [
+    {
+      "id": 0,
+      "ja": "先に進んで<COLOR=0xE60014FF>水のエル</COLOR>を倒せ！",
+      "en": "Go ahead and defeat <COLOR=0xE60014FF> Water El </COLOR>!"
+    },
+    {
+      "id": 1,
+      "ja": "マップを確認しながら<COLOR=0xE60014FF>水のエル</COLOR>を探せ！",
+      "en": "Look for <COLOR=0xE60014FF> water El </COLOR> while checking\nthe map!"
+    },
+    {
+      "id": 2,
+      "ja": "<COLOR=0xE60014FF>水のエル</COLOR>が遠くから攻撃を仕掛けてきた。\n\n攻撃の予兆を察知し、避けながら進め！",
+      "en": "<COLOR=0xE60014FF>Water El </COLOR> attacked from a distance.\n\nDetect the signs of attack and\nproceed while avoiding them!"
+    },
+    {
+      "id": 3,
+      "ja": "敵をすべて倒して先へ進め！",
+      "en": "Defeat all enemies and advance!"
+    },
+    {
+      "id": 4,
+      "ja": "マップを確認して先へ進め！",
+      "en": "Check the map and proceed!"
+    },
+    {
+      "id": 5,
+      "ja": "敵をすべて倒して先へ進め！",
+      "en": "Defeat all enemies and advance!"
+    },
+    {
+      "id": 6,
+      "ja": "マップを確認して先へ進め！",
+      "en": "Check the map and proceed!"
+    },
+    {
+      "id": 7,
+      "ja": "<COLOR=0xE60014FF>水のエル</COLOR>を倒せ！",
+      "en": "Defeat <COLOR=0xE60014FF> Water El </COLOR>!"
+    },
+    {
+      "id": 8,
+      "ja": "マップを確認しながら<COLOR=0xE60014FF>水のエル</COLOR>を探せ！",
+      "en": "Look for <COLOR=0xE60014FF> water El </COLOR> while checking\nthe map!"
+    },
+    {
+      "id": 9,
+      "ja": "敵をすべて倒して先へ進め！",
+      "en": "Defeat all enemies and advance!"
+    },
+    {
+      "id": 10,
+      "ja": "<COLOR=0x78A0FAFF>Ｇ３－Ｘ</COLOR>が<COLOR=0xE60014FF>水のエル</COLOR>と交戦しているが苦戦している。\n\n<COLOR=0x78A0FAFF>Ｇ３－Ｘ</COLOR>の体力が尽きる前に、援護に向かえ！",
+      "en": "<COLOR=0x78A0FAFF>G3-X</COLOR> is fighting against <COLOR=0xE60014FF> Mizu's El\n</COLOR>, but they are having a tough time.\n\n<COLOR=0x78A0FAFF>G3-X Go to support before </COLOR>'s stamina\nruns out!"
+    },
+    {
+      "id": 11,
+      "ja": "<COLOR=0xE60014FF>水のエル</COLOR>が現れた。\n\n<COLOR=0xE60014FF>水のエル</COLOR>のもとへと向かえ！",
+      "en": "<COLOR=0xE60014FF> Water El </COLOR> has appeared.\n\n<COLOR=0xE60014FF> Head to El </COLOR> of water!"
+    },
+    {
+      "id": 12,
+      "ja": "<COLOR=0x78A0FAFF>Ｇ３－Ｘ</COLOR>の体力がなくなる前に、<COLOR=0xE60014FF>水のエル</COLOR>のもとへ急げ！",
+      "en": "<COLOR=0x78A0FAFF>G3-X Hurry to <COLOR=0xE60014FF> Water El </COLOR> before </COLOR>\nruns out of stamina!"
+    },
+    {
+      "id": 13,
+      "ja": "マップを確認しながら、<COLOR=0xE60014FF>水のエル</COLOR>のもとへ辿り着け！",
+      "en": "While checking the map, get to El </COLOR>\nof <COLOR=0xE60014FF> water!"
+    },
+    {
+      "id": 14,
+      "ja": "<COLOR=0xE60014FF>水のエル</COLOR>を倒せ！",
+      "en": "Defeat <COLOR=0xE60014FF> Water El </COLOR>!"
+    }
+  ]
+}

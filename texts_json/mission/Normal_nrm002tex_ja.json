@@ -1,0 +1,221 @@
+{
+  "version": 538051347,
+  "unknown": 0,
+  "entries": [
+    {
+      "id": 0,
+      "ja": "このあたりに<COLOR=0x6EDC00FF>アクセスポイント</COLOR>が\nあるはずなのだけど…、反応がつかめないわ。",
+      "en": "There is a <COLOR=0x6EDC00FF> access point </COLOR> around\nhere. There should be one, but...I\ncan't seem to get a reaction."
+    },
+    {
+      "id": 1,
+      "ja": "先へ進むしかないけど、敵の反応があるみたい…。\n東から進むか、西から進むか、迷うところね。",
+      "en": "I have no choice but to move\nforward, but it looks like the enemy\nwill react... I'm having trouble\ndeciding whether to proceed from the\neast or from the west."
+    },
+    {
+      "id": 2,
+      "ja": "04　作戦開始（汎用）",
+      "en": "04 Operation start (general purpose)"
+    },
+    {
+      "id": 3,
+      "ja": "やはり敵が現れたわね。\nすべて倒して先へ進みましょう。",
+      "en": "The enemy has appeared after all.\nDefeat them all and move on."
+    },
+    {
+      "id": 4,
+      "ja": "08 催事発生（汎用）",
+      "en": "08 Event occurrence (general\npurpose)"
+    },
+    {
+      "id": 5,
+      "ja": "00 戦況変化（汎用）",
+      "en": "00 Battle situation change (general\npurpose)"
+    },
+    {
+      "id": 6,
+      "ja": "<COLOR=0xE60014FF>水のエル</COLOR>の遠隔攻撃！？切り抜けて早く\n<COLOR=0xE60014FF>水のエル</COLOR>のもとに向かわないと…。",
+      "en": "<COLOR=0xE60014FF> Water El </COLOR>'s ranged attack! ? get\nthrough it quickly <COLOR=0xE60014FF>I have to head to\nMizu no El </COLOR>..."
+    },
+    {
+      "id": 7,
+      "ja": "いつまでもこの攻撃の中で戦うのは危険だわ。",
+      "en": "It's dangerous to fight under this\nattack forever."
+    },
+    {
+      "id": 8,
+      "ja": "道が開けたわね。\n早く<COLOR=0xE60014FF>水のエル</COLOR>のもとへ向かいましょう。",
+      "en": "The path has opened.\nLet's quickly head to El </COLOR> in <COLOR=0xE60014FF> water."
+    },
+    {
+      "id": 9,
+      "ja": "やはり敵が現れたわね。\nすべて倒して先へ進みましょう。",
+      "en": "The enemy has appeared after all.\nDefeat them all and move on."
+    },
+    {
+      "id": 10,
+      "ja": "08 催事発生（汎用）",
+      "en": "08 Event occurrence (general\npurpose)"
+    },
+    {
+      "id": 11,
+      "ja": "00 戦況変化（汎用）",
+      "en": "00 Battle situation change (general\npurpose)"
+    },
+    {
+      "id": 12,
+      "ja": "<COLOR=0xE60014FF>水のエル</COLOR>の遠隔攻撃！？切り抜けて早く\n<COLOR=0xE60014FF>水のエル</COLOR>のもとに向かわないと…。",
+      "en": "<COLOR=0xE60014FF> Water El </COLOR>'s ranged attack! ? get\nthrough it quickly <COLOR=0xE60014FF>I have to head to\nMizu no El </COLOR>..."
+    },
+    {
+      "id": 13,
+      "ja": "いつまでもこの攻撃の中で戦うのは危険だわ。",
+      "en": "It's dangerous to fight under this\nattack forever."
+    },
+    {
+      "id": 14,
+      "ja": "道が開けたわね。\n早く<COLOR=0xE60014FF>水のエル</COLOR>のもとへ向かいましょう。",
+      "en": "The path has opened.\nLet's quickly head to El </COLOR> in <COLOR=0xE60014FF> water."
+    },
+    {
+      "id": 15,
+      "ja": "また敵…、思ったより厚く戦力を用意してるわね。\nすべて倒して先へ進みましょう。",
+      "en": "The enemy...they have more troops\nthan I expected. Defeat them all and\nmove on."
+    },
+    {
+      "id": 16,
+      "ja": "05 敵軍増援（汎用）",
+      "en": "05 Enemy reinforcements (general\npurpose)"
+    },
+    {
+      "id": 17,
+      "ja": "立ち止まる暇はないわ。\n早く<COLOR=0xE60014FF>水のエル</COLOR>のもとへ向かいましょう。",
+      "en": "There's no time to stop.\nLet's quickly head to El </COLOR> in <COLOR=0xE60014FF> water."
+    },
+    {
+      "id": 18,
+      "ja": "また敵…、思ったより厚く戦力を用意してるわね。\nすべて倒して先へ進みましょう。",
+      "en": "The enemy...they have more troops\nthan I expected. Defeat them all and\nmove on."
+    },
+    {
+      "id": 19,
+      "ja": "05 敵軍増援（汎用）",
+      "en": "05 Enemy reinforcements (general\npurpose)"
+    },
+    {
+      "id": 20,
+      "ja": "立ち止まる暇はないわ。\n早く<COLOR=0xE60014FF>水のエル</COLOR>のもとへ向かいましょう。",
+      "en": "There's no time to stop.\nLet's quickly head to El </COLOR> in <COLOR=0xE60014FF> water."
+    },
+    {
+      "id": 21,
+      "ja": "裏道に入るなんて、機転が利いてるわね。\n…けど、ここの敵、なんだか凶暴そうだわ。",
+      "en": "It's very clever of you to take a\nback road. ...But the enemies here\nseem to be rather ferocious."
+    },
+    {
+      "id": 22,
+      "ja": "17 事態悪化（汎用）",
+      "en": "17 Situation worsens (general\npurpose)"
+    },
+    {
+      "id": 23,
+      "ja": "ともかく、倒して先に進むしかないわね。\n気合い入れて、すべて倒していきましょう。",
+      "en": "In any case, I have no choice but to\ndefeat it and move on. Let's keep\nour spirits up and defeat them all."
+    },
+    {
+      "id": 24,
+      "ja": "このまま下っていけばショートカットになりそうよ。\n苦労した甲斐があったというものね。",
+      "en": "If you keep going down like this, it\nwill probably be a shortcut. It was\nworth all the hard work."
+    },
+    {
+      "id": 25,
+      "ja": "くっ…、いい加減しつこいわね。\nでも、もうすぐ<COLOR=0xE60014FF>水のエル</COLOR>にたどりつけそうだわ。",
+      "en": "Damn...you're being too persistent.\nBut it looks like we'll be able to\nreach El </COLOR> in <COLOR=0xE60014FF> soon."
+    },
+    {
+      "id": 26,
+      "ja": "18 作戦終了（汎用）",
+      "en": "18 Operation end (general purpose)"
+    },
+    {
+      "id": 27,
+      "ja": "もうひと踏ん張りよ。\n気合いいれて、敵を倒しましょう。",
+      "en": "Let's take another step.\nBe brave and defeat the enemy."
+    },
+    {
+      "id": 28,
+      "ja": "道が開いたわ。\n<COLOR=0xE60014FF>水のエル</COLOR>もすぐそこにいるみたい。",
+      "en": "The road has opened. <COLOR=0xE60014FF>Water El </COLOR> seems\nto be right there as well."
+    },
+    {
+      "id": 29,
+      "ja": "くっ…、いい加減しつこいわね。\nでも、もうすぐ<COLOR=0xE60014FF>水のエル</COLOR>にたどりつけそうだわ。",
+      "en": "Damn...you're being too persistent.\nBut it looks like we'll be able to\nreach El </COLOR> in <COLOR=0xE60014FF> soon."
+    },
+    {
+      "id": 30,
+      "ja": "18 作戦終了（汎用）",
+      "en": "18 Operation end (general purpose)"
+    },
+    {
+      "id": 31,
+      "ja": "もうひと踏ん張りよ。\n気合いいれて、敵を倒しましょう。",
+      "en": "Let's take another step.\nBe brave and defeat the enemy."
+    },
+    {
+      "id": 32,
+      "ja": "道が開いたわ。\n<COLOR=0xE60014FF>水のエル</COLOR>もすぐそこにいるみたい。",
+      "en": "The road has opened. <COLOR=0xE60014FF>Water El </COLOR> seems\nto be right there as well."
+    },
+    {
+      "id": 33,
+      "ja": "24 対決汎用 （汎用）",
+      "en": "24 Confrontation general purpose\n(general purpose)"
+    },
+    {
+      "id": 34,
+      "ja": "24 対決汎用 （汎用）",
+      "en": "24 Confrontation general purpose\n(general purpose)"
+    },
+    {
+      "id": 35,
+      "ja": "よくも遠くからネチネチと攻撃してくれたわね。\nこれまでの借りを返してあげましょう！",
+      "en": "They attacked me from far away.\nLet's repay our debt!"
+    },
+    {
+      "id": 36,
+      "ja": "<COLOR=0x6EDC00FF>アクセスポイント</COLOR>が開いたわ。\n閉じ切る前に<COLOR=0x6EDC00FF>アクセスポイント</COLOR>へ向かいましょう。",
+      "en": "<COLOR=0x6EDC00FF> access point </COLOR> has opened. Let's\nhead to <COLOR=0x6EDC00FF> access point </COLOR> before it\ncloses."
+    },
+    {
+      "id": 37,
+      "ja": "そんな…、間に合わなかったなんて…。",
+      "en": "It's like... I didn't make it in\ntime..."
+    },
+    {
+      "id": 38,
+      "ja": "27　自分死亡（汎用）",
+      "en": "27 Self-death (general purpose)"
+    },
+    {
+      "id": 39,
+      "ja": "こんなところに大ショッカー？\n何か大事そうに抱えてるわね…。",
+      "en": "Is this a big shocker? It looks like\nyou're holding something\nimportant..."
+    },
+    {
+      "id": 40,
+      "ja": "見つけてしまった以上、放置はできないわね。\n倒しましょう。",
+      "en": "Now that I've found it, I can't\nleave it alone. Let's defeat it."
+    },
+    {
+      "id": 41,
+      "ja": "逃げた…！？いったい何だったのかしら？\nでも、思いがけず稼げちゃったわね。",
+      "en": "I ran away...! ? What on earth was\nthat? But I ended up making a lot of\nmoney unexpectedly."
+    },
+    {
+      "id": 42,
+      "ja": "22 褒賞後逸（汎用）",
+      "en": "22 Reward Retirement (General\nPurpose)"
+    }
+  ]
+}

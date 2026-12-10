@@ -1,0 +1,146 @@
+{
+  "version": 538051347,
+  "unknown": 0,
+  "entries": [
+    {
+      "id": 0,
+      "ja": "このあたりに<COLOR=0x78A0FAFF>エターナル</COLOR>がいるはずなんだけど…。\nマップに反応があるみたいね、確認してみて。",
+      "en": "There should be <COLOR=0x78A0FAFF> Eternal </COLOR> around\nhere... Looks like the map is\nresponding, check it out."
+    },
+    {
+      "id": 1,
+      "ja": "04　作戦開始（汎用）",
+      "en": "04 Operation start (general purpose)"
+    },
+    {
+      "id": 2,
+      "ja": "市民諸君、朗報だ。\nこれからお前達は不死身の怪物に変わる。",
+      "en": "Good news, citizens. From now on,\nyou will turn into immortal\nmonsters."
+    },
+    {
+      "id": 3,
+      "ja": "さあ、地獄を楽しみな！",
+      "en": "Now, enjoy hell!"
+    },
+    {
+      "id": 4,
+      "ja": "ちょ、ちょっと、どういうこと…！？\n…とにかく会って、話を聞いてみましょう。",
+      "en": "Wait a minute, what do you mean...!\n? ...Anyway, let's meet and listen."
+    },
+    {
+      "id": 5,
+      "ja": "24 対決汎用 （汎用）",
+      "en": "24 Confrontation general purpose\n(general purpose)"
+    },
+    {
+      "id": 6,
+      "ja": "00 戦況変化（汎用）",
+      "en": "00 Battle situation change (general\npurpose)"
+    },
+    {
+      "id": 7,
+      "ja": "くっ…、どうやら戦う気のようね…。\n仕方ないわ。迎え撃ちましょう。",
+      "en": "Hey, it looks like he wants to\nfight... I can't help it. Let's meet\nand shoot."
+    },
+    {
+      "id": 8,
+      "ja": "ハハハハ…やるな<COLOR=0x6EDC00FF>仮面ライダー</COLOR>！",
+      "en": "Hahahaha...don't do it <COLOR=0x6EDC00FF> Kamen Rider\n</COLOR>!"
+    },
+    {
+      "id": 9,
+      "ja": "<COLOR=0x78A0FAFF>エターナル</COLOR>は逃げたみたいね…。",
+      "en": "<COLOR=0x78A0FAFF> Eternal </COLOR> seems to have escaped..."
+    },
+    {
+      "id": 10,
+      "ja": "！？いつの間にか<COLOR=0xE60014FF>メモリーポッド</COLOR>が\n配置されているわ…。",
+      "en": "! ? Before I knew it, <COLOR=0xE60014FF> memory pod </COLOR>\nIt's placed..."
+    },
+    {
+      "id": 11,
+      "ja": "破壊しないと敵に取り囲まれてしまうわ。\n全部破壊しましょう。",
+      "en": "If you don't destroy it, you'll be\nsurrounded by enemies. Let's destroy\neverything."
+    },
+    {
+      "id": 12,
+      "ja": "17 事態悪化（汎用）",
+      "en": "17 Situation worsens (general\npurpose)"
+    },
+    {
+      "id": 13,
+      "ja": "やったわ。<COLOR=0xE60014FF>メモリーポッド</COLOR>、破壊成功よ。\nあと３つ、手早く破壊しましょう。",
+      "en": "I did it. <COLOR=0xE60014FF> Memory pod </COLOR>, successfully\ndestroyed. Let's quickly destroy the\nother three."
+    },
+    {
+      "id": 14,
+      "ja": "やったわ。<COLOR=0xE60014FF>メモリーポッド</COLOR>、破壊成功よ。\nあと２つ、焦らず、でも素早くいきましょう。",
+      "en": "I did it. <COLOR=0xE60014FF> Memory pod </COLOR>, successfully\ndestroyed. Two more things, don't\nrush, but let's go quickly."
+    },
+    {
+      "id": 15,
+      "ja": "それにしても、<COLOR=0xE60014FF>メモリーポッド</COLOR>が設置された\nということは、まさか敵もここに…？",
+      "en": "Anyway, <COLOR=0xE60014FF> memory pod </COLOR> was installed\nDoes that mean the enemy is also\nhere...?"
+    },
+    {
+      "id": 16,
+      "ja": "やったわ。<COLOR=0xE60014FF>メモリーポッド</COLOR>の破壊に成功よ。\n残り１つね。",
+      "en": "I did it. Successfully destroyed <COLOR=0xE60014FF>\nmemory pod </COLOR>. There's only one left."
+    },
+    {
+      "id": 17,
+      "ja": "…敵の狙いはいったい何なのかしら。\nここに重要なものがあるとは思えないのだけど…。",
+      "en": "...I wonder what the enemy's goal\nis. I don't think there's anything\nimportant here..."
+    },
+    {
+      "id": 18,
+      "ja": "やったわ。\nすべての<COLOR=0xE60014FF>メモリーポッド</COLOR>の破壊に成功したわ。",
+      "en": "I did it. I have successfully\ndestroyed all <COLOR=0xE60014FF> memory pods </COLOR>."
+    },
+    {
+      "id": 19,
+      "ja": "！！　マップを見て、<COLOR=0x78A0FAFF>エターナル</COLOR>の反応よ。\n行ってみましょう。",
+      "en": "! ! Look at the map and see the\nreaction of <COLOR=0x78A0FAFF> Eternal </COLOR>. Let's go."
+    },
+    {
+      "id": 20,
+      "ja": "くっ…　罠ね。\n敵を全部倒してここを切り抜けましょう。",
+      "en": "Damn... it's a trap. Let's defeat\nall the enemies and get through\nhere."
+    },
+    {
+      "id": 21,
+      "ja": "05 敵軍増援（汎用）",
+      "en": "05 Enemy reinforcements (general\npurpose)"
+    },
+    {
+      "id": 22,
+      "ja": "道が開けたわ。\nマップを確認して先へ進みましょう。",
+      "en": "The path has opened.\nCheck the map and proceed."
+    },
+    {
+      "id": 23,
+      "ja": "24 対決汎用 （汎用）",
+      "en": "24 Confrontation general purpose\n(general purpose)"
+    },
+    {
+      "id": 24,
+      "ja": "24 対決汎用 （汎用）",
+      "en": "24 Confrontation general purpose\n(general purpose)"
+    },
+    {
+      "id": 25,
+      "ja": "一度倒さないと話もできなさそうね。\n<COLOR=0xE60014FF>エターナル</COLOR>を倒して。",
+      "en": "I don't think we can talk until we\ndefeat him once. Defeat <COLOR=0xE60014FF> Eternal </COLOR>."
+    },
+    {
+      "id": 26,
+      "ja": "これで…終わりか。",
+      "en": "Is this... the end?"
+    },
+    {
+      "id": 27,
+      "ja": "終わりじゃないわ、<COLOR=0x78A0FAFF>エターナル</COLOR>。\n私たちの話を聞いて…。",
+      "en": "It's not over, <COLOR=0x78A0FAFF> Eternal </COLOR>.\nListen to our story..."
+    }
+  ]
+}

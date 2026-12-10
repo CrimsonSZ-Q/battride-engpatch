@@ -1,0 +1,311 @@
+{
+  "version": 538051347,
+  "unknown": 0,
+  "entries": [
+    {
+      "id": 0,
+      "ja": "いったい、何がどうなっているの？",
+      "en": "What on earth is going on?"
+    },
+    {
+      "id": 1,
+      "ja": "<COLOR=0xE60014FF>アギト</COLOR>の記憶にはアクセスできたけど、\nすでに記憶の扉を閉じようとしているわ。",
+      "en": "<COLOR=0xE60014FF> Agito I was able to access </COLOR>'s\nmemories, but I'm already trying to\nclose the door to my memory."
+    },
+    {
+      "id": 2,
+      "ja": "閉じきる前に<COLOR=0x6EDC00FF>アクセスポイント</COLOR>へ向かいましょう！\n…マップを確認してみて。",
+      "en": "Let's head to <COLOR=0x6EDC00FF> access point </COLOR> before\nit closes! ...Check the map."
+    },
+    {
+      "id": 3,
+      "ja": "<COLOR=0xE60014FF>アギト</COLOR>は記憶の檻にとらわれ、\nライダーとしての記憶を失っているわ。",
+      "en": "<COLOR=0xE60014FF> Agito </COLOR> is caught in a cage of\nmemory, I've lost my memory as a\nrider."
+    },
+    {
+      "id": 4,
+      "ja": "<COLOR=0xE60014FF>アギト</COLOR>の記憶の奥底へ潜り、\n偽の記憶を打ち破って目覚めさせましょう！",
+      "en": "<COLOR=0xE60014FF> Agito Dive into the depths of </COLOR>'s\nmemories, Break through your false\nmemories and wake up!"
+    },
+    {
+      "id": 5,
+      "ja": "04　ミッション開始（汎用）",
+      "en": "04 Mission start (general purpose)"
+    },
+    {
+      "id": 6,
+      "ja": "何とか間に合ったわね。\nさあ、<COLOR=0xE60014FF>アギト</COLOR>を目覚めさせるわよ！",
+      "en": "Somehow I made it in time.\nNow, let's wake up <COLOR=0xE60014FF> Agito </COLOR>!"
+    },
+    {
+      "id": 7,
+      "ja": "敵が<COLOR=0xE60014FF>メモリーポッド</COLOR>を設置して、\n<COLOR=0xE60014FF>アギト</COLOR>に戦いを強要しているわ。",
+      "en": "The enemy installed <COLOR=0xE60014FF> memory pod </COLOR>,\n<COLOR=0xE60014FF> Agito is forcing </COLOR> to fight."
+    },
+    {
+      "id": 8,
+      "ja": "マップを確認しながら、\n<COLOR=0xE60014FF>メモリーポッド</COLOR>をすべて破壊しましょう。",
+      "en": "While checking the map,\nDestroy all <COLOR=0xE60014FF> memory pods </COLOR>."
+    },
+    {
+      "id": 9,
+      "ja": "俺が不甲斐ないばかりに…。",
+      "en": "It's just that I'm worthless..."
+    },
+    {
+      "id": 10,
+      "ja": "記憶の檻に反応があったわ。\nこの調子でがんばりましょう！",
+      "en": "There was a reaction in the memory\ncage. Let's do our best at this\npace!"
+    },
+    {
+      "id": 11,
+      "ja": "敵が現れたわ。\n戦って、<COLOR=0xE60014FF>アギト</COLOR>の記憶に呼びかけるのよ！",
+      "en": "An enemy has appeared. Fight and\ncall upon the memories of <COLOR=0xE60014FF> Agito and\n</COLOR>!"
+    },
+    {
+      "id": 12,
+      "ja": "気をつけて！\n敵が<COLOR=0xE60014FF>アギト</COLOR>の目覚めを妨害してくるわ。",
+      "en": "Be careful! Enemies will prevent <COLOR=0xE60014FF>\nAgito and </COLOR> from awakening."
+    },
+    {
+      "id": 13,
+      "ja": "05 敵軍増援 （汎用）",
+      "en": "05 Enemy reinforcements (general\npurpose)"
+    },
+    {
+      "id": 14,
+      "ja": "全部倒してここを切り抜けましょう！",
+      "en": "Let's defeat them all and get\nthrough this!"
+    },
+    {
+      "id": 15,
+      "ja": "みんなのために戦えば、\n俺の居場所、そこにあるんだ！",
+      "en": "If we fight for everyone,\nThat's where I belong!"
+    },
+    {
+      "id": 16,
+      "ja": "記憶の檻が開きそうよ。\nあとひと押しだわ。",
+      "en": "The cage of memory is about to open.\nJust one more push."
+    },
+    {
+      "id": 17,
+      "ja": "敵が現れたわ。\n戦って、<COLOR=0xE60014FF>アギト</COLOR>の記憶に呼びかけるのよ！",
+      "en": "An enemy has appeared. Fight and\ncall upon the memories of <COLOR=0xE60014FF> Agito and\n</COLOR>!"
+    },
+    {
+      "id": 18,
+      "ja": "気をつけて！\n敵が<COLOR=0xE60014FF>アギト</COLOR>の目覚めを妨害してくるわ。",
+      "en": "Be careful! Enemies will prevent <COLOR=0xE60014FF>\nAgito and </COLOR> from awakening."
+    },
+    {
+      "id": 19,
+      "ja": "05 敵軍増援 （汎用）",
+      "en": "05 Enemy reinforcements (general\npurpose)"
+    },
+    {
+      "id": 20,
+      "ja": "全部倒してここを切り抜けましょう！",
+      "en": "Let's defeat them all and get\nthrough this!"
+    },
+    {
+      "id": 21,
+      "ja": "24 対決汎用（汎用）",
+      "en": "24 Confrontation general purpose\n(general purpose)"
+    },
+    {
+      "id": 22,
+      "ja": "08　催事開始（汎用）",
+      "en": "08 Start of event (general purpose)"
+    },
+    {
+      "id": 23,
+      "ja": "<COLOR=0xE60014FF>アギト</COLOR>の記憶から<COLOR=0xE60014FF>Ｇ３－Ｘ</COLOR>が生み出されたようね。",
+      "en": "It seems that <COLOR=0xE60014FF>G3-X</COLOR> was created from\nthe memory of <COLOR=0xE60014FF> Agito </COLOR>."
+    },
+    {
+      "id": 24,
+      "ja": "<COLOR=0xE60014FF>Ｇ３－Ｘ</COLOR>を倒して、<COLOR=0xE60014FF>アギト</COLOR>を目覚めさせないと…。",
+      "en": "<COLOR=0xE60014FF>G3-X I have to defeat </COLOR> and wake up <COLOR=0xE60014FF>\nAgito </COLOR>..."
+    },
+    {
+      "id": 25,
+      "ja": "誰も人の未来を奪うことはできない！",
+      "en": "No one can take away someone's\nfuture!"
+    },
+    {
+      "id": 26,
+      "ja": "記憶の檻の扉が、完全に開いたみたいね。\nさあ、<COLOR=0xE60014FF>アギト</COLOR>のもとへ向かいましょう！",
+      "en": "It seems like the door to the cage\nof memory has opened completely.\nNow, let's head to <COLOR=0xE60014FF> Agito </COLOR>!"
+    },
+    {
+      "id": 27,
+      "ja": "みんなの居場所は俺が守る！",
+      "en": "I will protect everyone's\nwhereabouts!"
+    },
+    {
+      "id": 28,
+      "ja": "<COLOR=0xE60014FF>アギト</COLOR>を倒しましょう！\n偽の記憶を打ち破って目覚めさせるのよ！",
+      "en": "Let's defeat <COLOR=0xE60014FF> Agito </COLOR>! Break through\nthe false memories and wake up!"
+    },
+    {
+      "id": 29,
+      "ja": "03　作戦終盤（汎用）",
+      "en": "03 Final stage of the operation\n(general purpose)"
+    },
+    {
+      "id": 30,
+      "ja": "そんな…、間に合わなかったなんて…。",
+      "en": "It's like... I didn't make it in\ntime..."
+    },
+    {
+      "id": 31,
+      "ja": "27　自分死亡（汎用）",
+      "en": "27 Self-death (general purpose)"
+    },
+    {
+      "id": 32,
+      "ja": "あんたか…！\n俺の戦うべき敵ってヤツは…！！",
+      "en": "Are you...!\nThe enemy I should fight is...! !"
+    },
+    {
+      "id": 33,
+      "ja": "う～ん…、「戦うべき」ってとこはあってるけど、\n「敵」っていうのとは違うかな。",
+      "en": "Hmm... there is something about \"we\nshould fight\", but... I guess it's\ndifferent from \"enemy\"."
+    },
+    {
+      "id": 34,
+      "ja": "…って、そんなこと言っても通じないんだっけ？",
+      "en": "...So, even if I say something like\nthat, it won't work?"
+    },
+    {
+      "id": 35,
+      "ja": "違うって言っても、戦わなきゃいけないんだろ？\nあんたを目覚めさせるには…。",
+      "en": "Even if you say it's different, you\nstill have to fight, right? To wake\nyou up..."
+    },
+    {
+      "id": 36,
+      "ja": "「敵じゃない」って言っても無駄なんだろ？、\n俺はただ、あんたを目覚めさせるだけだ。",
+      "en": "There's no point in saying \"we're\nnot the enemy\", right? , I'm just\nwaking you up."
+    },
+    {
+      "id": 37,
+      "ja": "違うって言っても、戦わなきゃいけないんだろ？\nあんたを目覚めさせるには…。",
+      "en": "Even if you say it's different, you\nstill have to fight, right? To wake\nyou up..."
+    },
+    {
+      "id": 38,
+      "ja": "今はそう思ってもらって構わないぜ。\n目覚めてもらうには、その方が早そうだ。",
+      "en": "I don't mind you thinking that way\nnow. It seems like it would be\nfaster to wake up."
+    },
+    {
+      "id": 39,
+      "ja": "敵かどうかは戦って判断すればいい。\nどちらにしろ俺は負けはしない。",
+      "en": "You just have to fight to decide if\nit's an enemy or not. Either way, I\nwon't lose."
+    },
+    {
+      "id": 40,
+      "ja": "敵じゃねえって言ったところで、\nどうせ戦わなきゃなんねえんだろ？",
+      "en": "Even if I say we're not the enemy,\nWe have to fight anyway, right?"
+    },
+    {
+      "id": 41,
+      "ja": "だったら、敵だと思ってかかってきやがれ！！",
+      "en": "If so, attack me as if I were your\nenemy! !"
+    },
+    {
+      "id": 42,
+      "ja": "僕は敵じゃありません。でも、たたかわなきゃ\nならないんです。あなたに目を覚ましてもらうために！",
+      "en": "I'm not your enemy. But I have to\nfight It doesn't happen. To wake you\nup!"
+    },
+    {
+      "id": 43,
+      "ja": "お前、手紙を届けてやった\n恩人の俺を忘れたというのか？",
+      "en": "You delivered the letter. Have you\nforgotten me, your benefactor?"
+    },
+    {
+      "id": 44,
+      "ja": "…って、あれは別の世界の話だったな…。",
+      "en": "...That was a story from another\nworld..."
+    },
+    {
+      "id": 45,
+      "ja": "まあいい…、\nついでに、この世界でも救ってやる！",
+      "en": "Well, that's fine... At the same\ntime, I'll save this world too!"
+    },
+    {
+      "id": 46,
+      "ja": "俺が戦うべき敵？\n違うな、俺はあんたを救いに来たんだ。",
+      "en": "The enemy I should fight?\nNo, I came to save you."
+    },
+    {
+      "id": 47,
+      "ja": "「俺達は」の間違いでしょ、<COLOR=0x78A0FAFF>翔太郎</COLOR>？",
+      "en": "Isn't \"we\" a mistake, <COLOR=0x78A0FAFF> Shotaro </COLOR>?"
+    },
+    {
+      "id": 48,
+      "ja": "おっと、そうだったな。\nすまねえ、相棒。",
+      "en": "Oh, that's right.\nSorry, buddy."
+    },
+    {
+      "id": 49,
+      "ja": "いこう、<COLOR=0x78A0FAFF>翔太郎</COLOR>！",
+      "en": "Let’s go, <COLOR=0x78A0FAFF> Shotaro </COLOR>!"
+    },
+    {
+      "id": 50,
+      "ja": "ああ！\n<COLOR=0xE60014FF>アギト</COLOR>、あんたを救ってみせるぜ！",
+      "en": "Oh!\n<COLOR=0xE60014FF> Agito </COLOR>, I'll save you!"
+    },
+    {
+      "id": 51,
+      "ja": "お前が敵と認識するというのなら、こちらも容赦は\nしない…。さあ…、振り切るぜ！！",
+      "en": "If you recognize me as an enemy, I\nwill show no mercy either. I\ndon't... Now...let's shake it off! !"
+    },
+    {
+      "id": 52,
+      "ja": "同じライダーと戦うのは気が引けるけど、\nでも、戦わなきゃ目覚めさせられないんだよな…。",
+      "en": "I feel reluctant to fight against\nthe same rider, But I can't wake him\nup unless I fight..."
+    },
+    {
+      "id": 53,
+      "ja": "意外と戦う気まんまんじゃない。\nこりゃ、油断してるとやられちまうかもな…！",
+      "en": "Surprisingly, I don't feel like\nfighting. Well, if I'm not careful,\nI might get hit...!"
+    },
+    {
+      "id": 54,
+      "ja": "いや…、俺は『戦うべき敵』じゃなくて、\nあんたの『ダチ』になる男だ！！",
+      "en": "No...I'm not an \"enemy to fight\",\nThis is the man who will be your\n“friend”! !"
+    },
+    {
+      "id": 55,
+      "ja": "いくぜ、<COLOR=0xE60014FF>アギト先輩</COLOR>…！\n<COLOR=0x78A0FAFF>仮面ライダーフォーゼ</COLOR>、タイマン張らせてもらうぜ！！",
+      "en": "Let’s go, <COLOR=0xE60014FF> Agito-senpai </COLOR>…! <COLOR=0x78A0FAFF> Kamen\nRider Fourze </COLOR>, let's make a tieman!\n!"
+    },
+    {
+      "id": 56,
+      "ja": "そうだな、<COLOR=0xE60014FF>アギト</COLOR>。\n俺は敵であり…、お前の運命を決める男でもある。",
+      "en": "That's right, <COLOR=0xE60014FF> Agito </COLOR>. I'm your\nenemy...and I'm also the man who\ndecides your fate."
+    },
+    {
+      "id": 57,
+      "ja": "<COLOR=0x78A0FAFF>仮面ライダーメテオ</COLOR>…、お前の運命は、俺が決める！",
+      "en": "<COLOR=0x78A0FAFF> Kamen Rider Meteor </COLOR>...I decide your\nfate!"
+    },
+    {
+      "id": 58,
+      "ja": "戦うべき敵？　違うね…。\n俺はあんたを目覚めさせるために戦うんだ。",
+      "en": "An enemy to fight? That's\ndifferent... I'll fight to wake you\nup."
+    },
+    {
+      "id": 59,
+      "ja": "俺は魔法使い、ビーストだ。\n敵になるかどうかは、お前次第ってとこだな…！！",
+      "en": "I'm a magician, I'm a beast. Whether\nyou become an enemy or not is up to\nyou...! !"
+    },
+    {
+      "id": 60,
+      "ja": "<COLOR=0xE60014FF>アギト</COLOR>を倒しましょう！\n偽の記憶を打ち破って目覚めさせるのよ！",
+      "en": "Let's defeat <COLOR=0xE60014FF> Agito </COLOR>! Break through\nthe false memories and wake up!"
+    }
+  ]
+}

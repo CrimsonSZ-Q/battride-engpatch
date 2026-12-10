@@ -1,0 +1,176 @@
+{
+  "version": 538051347,
+  "unknown": 0,
+  "entries": [
+    {
+      "id": 0,
+      "ja": "<COLOR=0x78A0FAFF>ギャレン</COLOR>が<COLOR=0xE60014FF>水のエル</COLOR>と戦っているな…。\nいいのか？さっさと駆けつけなくて？",
+      "en": "<COLOR=0x78A0FAFF> Galen </COLOR> is fighting against <COLOR=0xE60014FF> Mizu's\nEl </COLOR>... Is it okay? Why don't you\nhurry up and rush?"
+    },
+    {
+      "id": 1,
+      "ja": "04　作戦開始（汎用）",
+      "en": "04 Operation start (general purpose)"
+    },
+    {
+      "id": 2,
+      "ja": "お前たち人間に、未来はない。",
+      "en": "You humans have no future."
+    },
+    {
+      "id": 3,
+      "ja": "俺は信じている…、俺の友をな。",
+      "en": "I believe...in my friend."
+    },
+    {
+      "id": 4,
+      "ja": "まずは周囲の敵を蹴散らすんだな。",
+      "en": "First, defeat the surrounding\nenemies."
+    },
+    {
+      "id": 5,
+      "ja": "おっと…、どうやら近道はできないみたいだな…。\n回り込むしかないぞ。",
+      "en": "Oops...it looks like there are no\nshortcuts... I have no choice but to\ngo around."
+    },
+    {
+      "id": 6,
+      "ja": "見ろ！あの<COLOR=0xE60014FF>壁</COLOR>…、<COLOR=0xE60014FF>バリアジェネレーター</COLOR>を\n壊せば先に進めるんじゃないのか？",
+      "en": "Look! That <COLOR=0xE60014FF> wall </COLOR>..., <COLOR=0xE60014FF> barrier\ngenerator </COLOR> Wouldn't it be possible\nto move forward if we destroy it?"
+    },
+    {
+      "id": 7,
+      "ja": "ちっ！だが、予兆があるからな。\n避けられるだろ？",
+      "en": "Tsk! But there are signs.\nIt can be avoided, right?"
+    },
+    {
+      "id": 8,
+      "ja": "16　事態好転（汎用）",
+      "en": "16　Situation improvement (general\npurpose)"
+    },
+    {
+      "id": 9,
+      "ja": "さぁお出ましだ。\n全部倒して切り抜けるぞ！",
+      "en": "Now, let's go. I'll defeat them all\nand get through!"
+    },
+    {
+      "id": 10,
+      "ja": "05　敵軍増援（汎用）",
+      "en": "05 Enemy reinforcements (general\npurpose)"
+    },
+    {
+      "id": 11,
+      "ja": "まぁそんなもんだろ。さっさと進め！",
+      "en": "Well, that's what it is. Go ahead!"
+    },
+    {
+      "id": 12,
+      "ja": "06　救援到着（汎用）",
+      "en": "06 Relief arrival (general purpose)"
+    },
+    {
+      "id": 13,
+      "ja": "協力、感謝する。",
+      "en": "Thank you for your cooperation."
+    },
+    {
+      "id": 14,
+      "ja": "<COLOR=0xE60014FF>水のエル</COLOR>…、何考えてんだ？…姿を消しやがったぞ。\nしかも、余計なもん置いていきやがって！",
+      "en": "<COLOR=0xE60014FF> Elle of water </COLOR>... What are you\nthinking? ...He almost disappeared.\nMoreover, they left unnecessary\nthings behind!"
+    },
+    {
+      "id": 15,
+      "ja": "おい！さっさとこの先に向かえ！\n<COLOR=0xE60014FF>水のエル</COLOR>がいたぞ！",
+      "en": "Hey! Head over here quickly!\n<COLOR=0xE60014FF> Elle </COLOR> of water was there!"
+    },
+    {
+      "id": 16,
+      "ja": "03　作戦終盤（汎用）",
+      "en": "03 Final stage of the operation\n(general purpose)"
+    },
+    {
+      "id": 17,
+      "ja": "さあ、大人しく死ね！",
+      "en": "Now, die quietly!"
+    },
+    {
+      "id": 18,
+      "ja": "24　対決汎用（汎用）",
+      "en": "24 Confrontation general purpose\n(general purpose)"
+    },
+    {
+      "id": 19,
+      "ja": "俺も負けてられないな。",
+      "en": "I can't lose either."
+    },
+    {
+      "id": 20,
+      "ja": "はっ！\n仲良く協力でもして、さっさと倒しやがれ！",
+      "en": "Ha! Let's work together and defeat\nit quickly!"
+    },
+    {
+      "id": 21,
+      "ja": "さあ、大人しく死ね！",
+      "en": "Now, die quietly!"
+    },
+    {
+      "id": 22,
+      "ja": "24　対決汎用（汎用）",
+      "en": "24 Confrontation general purpose\n(general purpose)"
+    },
+    {
+      "id": 23,
+      "ja": "どうでもいいから、さっさと倒しやがれ！",
+      "en": "It doesn't matter, just defeat it!"
+    },
+    {
+      "id": 24,
+      "ja": "俺たちの邪魔をするな。",
+      "en": "Don't get in our way."
+    },
+    {
+      "id": 25,
+      "ja": "00　戦況変化（汎用）",
+      "en": "00 Battle situation change (general\npurpose)"
+    },
+    {
+      "id": 26,
+      "ja": "はっ！さっきはどこ行ってたかと思えば\n助けでも呼んでやがったのか？",
+      "en": "Ha! I wonder where you went just now\nDid you even call for help?"
+    },
+    {
+      "id": 27,
+      "ja": "ま、関係ないがな…。\nおい！遠慮なくブッ潰せ！！",
+      "en": "Well, it doesn't matter...\nHey! Feel free to crush it! !"
+    },
+    {
+      "id": 28,
+      "ja": "ちっ！まだいやがるのか…。\nさっさと片付けやがれ！！",
+      "en": "Tsk! Are you still reluctant?\nClean it up quickly! !"
+    },
+    {
+      "id": 29,
+      "ja": "05　敵軍増援（汎用）",
+      "en": "05 Enemy reinforcements (general\npurpose)"
+    },
+    {
+      "id": 30,
+      "ja": "小…夜子…。",
+      "en": "Small…Yoko…."
+    },
+    {
+      "id": 31,
+      "ja": "ちっ…、<COLOR=0x78A0FAFF>ギャレン</COLOR>が倒されたか…。",
+      "en": "Tsk... <COLOR=0x78A0FAFF> Galen </COLOR> was defeated..."
+    },
+    {
+      "id": 32,
+      "ja": "バカな…。",
+      "en": "Stupid..."
+    },
+    {
+      "id": 33,
+      "ja": "<COLOR=0x78A0FAFF>ギャレン</COLOR>は戻ったようだな…。",
+      "en": "<COLOR=0x78A0FAFF> Galen </COLOR> seems to be back..."
+    }
+  ]
+}

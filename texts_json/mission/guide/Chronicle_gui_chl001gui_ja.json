@@ -1,0 +1,36 @@
+{
+  "version": 538051347,
+  "unknown": 0,
+  "entries": [
+    {
+      "id": 0,
+      "ja": "先へ進め！",
+      "en": "Move on!"
+    },
+    {
+      "id": 1,
+      "ja": "敵をすべて倒して先へ進め！",
+      "en": "Defeat all enemies and advance!"
+    },
+    {
+      "id": 2,
+      "ja": "ライダーたちを倒せ！",
+      "en": "Defeat the riders!"
+    },
+    {
+      "id": 3,
+      "ja": "ライダーたちを探して倒せ！",
+      "en": "Find and defeat the riders!"
+    },
+    {
+      "id": 4,
+      "ja": "撤退したライダーたちを探し出せ！\n\nマップを移動する際は<COLOR=0x6EDC00FF>バイク</COLOR>を活用しろ！",
+      "en": "Find the riders who retreated!\n\nUse the <COLOR=0x6EDC00FF> bike </COLOR> when moving around\nthe map!"
+    },
+    {
+      "id": 5,
+      "ja": "<COLOR=0xE60014FF>ディケイド</COLOR>を倒せ！",
+      "en": "Defeat <COLOR=0xE60014FF> Decade </COLOR>!"
+    }
+  ]
+}

@@ -1,0 +1,41 @@
+{
+  "version": 538051347,
+  "unknown": 0,
+  "entries": [
+    {
+      "id": 0,
+      "ja": "敵をすべて倒して先へ進め！",
+      "en": "Defeat all enemies and advance!"
+    },
+    {
+      "id": 1,
+      "ja": "ボスをすべて倒せ！",
+      "en": "Defeat all bosses!"
+    },
+    {
+      "id": 2,
+      "ja": "マップを確認して先へ進め！",
+      "en": "Check the map and proceed!"
+    },
+    {
+      "id": 3,
+      "ja": "<COLOR=0xE60014FF>カッシスワーム</COLOR>を倒せ！",
+      "en": "<COLOR=0xE60014FF> Cassis Swarm Defeat </COLOR>!"
+    },
+    {
+      "id": 4,
+      "ja": "マップを確認して先へ進め！",
+      "en": "Check the map and proceed!"
+    },
+    {
+      "id": 5,
+      "ja": "ボスをすべて倒せ！",
+      "en": "Defeat all bosses!"
+    },
+    {
+      "id": 6,
+      "ja": "<COLOR=0xE60014FF>スカル</COLOR>を倒せ！",
+      "en": "Defeat <COLOR=0xE60014FF> Skull </COLOR>!"
+    }
+  ]
+}

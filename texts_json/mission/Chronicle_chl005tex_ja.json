@@ -1,0 +1,146 @@
+{
+  "version": 538051347,
+  "unknown": 0,
+  "entries": [
+    {
+      "id": 0,
+      "ja": "敵は<COLOR=0xE60014FF>ウェザー・ドーパント</COLOR>に<COLOR=0xE60014FF>乱れ童子</COLOR>、\nそれから<COLOR=0xE60014FF>ホースオルフェノク</COLOR>…。",
+      "en": "The enemies are <COLOR=0xE60014FF> Weather Dopant </COLOR>, <COLOR=0xE60014FF>\nRandom Douji </COLOR>, Then there's the <COLOR=0xE60014FF>\nhorse Orphnoch </COLOR>..."
+    },
+    {
+      "id": 1,
+      "ja": "懲りないヤツらだ…\nまぁいい、さっさと片付けろ！",
+      "en": "They are unrepentant guys...\nWell, let's clean it up quickly!"
+    },
+    {
+      "id": 2,
+      "ja": "04　作戦開始（汎用）",
+      "en": "04 Operation start (general purpose)"
+    },
+    {
+      "id": 3,
+      "ja": "さぁお出ましだ。\n全部倒して切り抜けるぞ！",
+      "en": "Now, let's go. I'll defeat them all\nand get through!"
+    },
+    {
+      "id": 4,
+      "ja": "キシャーッ！！",
+      "en": "Kisha! !"
+    },
+    {
+      "id": 5,
+      "ja": "<COLOR=0xE60014FF>乱れ童子</COLOR>か…、まぁお前なら大丈夫だろ。\nさっさと倒せ！",
+      "en": "<COLOR=0xE60014FF> Random Douji </COLOR>... Well, I'm sure\nyou'll be fine. Defeat it quickly!"
+    },
+    {
+      "id": 6,
+      "ja": "24　対決汎用（汎用）",
+      "en": "24 Confrontation general purpose\n(general purpose)"
+    },
+    {
+      "id": 7,
+      "ja": "まぁそんなもんだろ。　さぁ次に行け！",
+      "en": "Well, that's what it is. Now go to\nthe next one!"
+    },
+    {
+      "id": 8,
+      "ja": "さぁお出ましだ。\n全部倒して切り抜けるぞ！",
+      "en": "Now, let's go. I'll defeat them all\nand get through!"
+    },
+    {
+      "id": 9,
+      "ja": "ふはははは！",
+      "en": "Hahahahaha!"
+    },
+    {
+      "id": 10,
+      "ja": "<COLOR=0xE60014FF>ウェザー・ドーパント</COLOR>か…。こんなヤツに\n手こずんじゃねーぞ！さっさと片付けろ！",
+      "en": "<COLOR=0xE60014FF> weather dopant </COLOR>...? To this guy\nDon't worry! Clean it up quickly!"
+    },
+    {
+      "id": 11,
+      "ja": "24　対決汎用（汎用）",
+      "en": "24 Confrontation general purpose\n(general purpose)"
+    },
+    {
+      "id": 12,
+      "ja": "まぁそんなもんだろ。　さぁ次に行け！",
+      "en": "Well, that's what it is. Now go to\nthe next one!"
+    },
+    {
+      "id": 13,
+      "ja": "さぁお出ましだ。\n全部倒して切り抜けるぞ！",
+      "en": "Now, let's go. I'll defeat them all\nand get through!"
+    },
+    {
+      "id": 14,
+      "ja": "俺は負けない！",
+      "en": "I won't lose!"
+    },
+    {
+      "id": 15,
+      "ja": "<COLOR=0xE60014FF>ホースオルフェノク</COLOR>か…。\n…ちっ、…いいから倒せ！",
+      "en": "<COLOR=0xE60014FF> Horse Orphnoch </COLOR>...?\n...Tch...okay, defeat it!"
+    },
+    {
+      "id": 16,
+      "ja": "24　対決汎用（汎用）",
+      "en": "24 Confrontation general purpose\n(general purpose)"
+    },
+    {
+      "id": 17,
+      "ja": "まぁそんなもんだろ。　さぁ次に行け！",
+      "en": "Well, that's what it is. Now go to\nthe next one!"
+    },
+    {
+      "id": 18,
+      "ja": "ほう…出てきたぞ、<COLOR=0xE60014FF>スーパーアポロガイスト</COLOR>だ。\n行くぞ！",
+      "en": "Oh... here it comes, <COLOR=0xE60014FF> Super\nApollogeist </COLOR>. Let's go!"
+    },
+    {
+      "id": 19,
+      "ja": "……。",
+      "en": "……."
+    },
+    {
+      "id": 20,
+      "ja": "気に食わないヤツだ…。とっとと終わらせろ！",
+      "en": "He's someone I don't like... Finish\nit quickly!"
+    },
+    {
+      "id": 21,
+      "ja": "03　作戦終盤（汎用）",
+      "en": "03 Final stage of the operation\n(general purpose)"
+    },
+    {
+      "id": 22,
+      "ja": "逃げられたか…。",
+      "en": "Were you able to escape?"
+    },
+    {
+      "id": 23,
+      "ja": "08　催事発生（汎用）",
+      "en": "08 Event occurrence (general\npurpose)"
+    },
+    {
+      "id": 24,
+      "ja": "どうやら、長居はできないようだな…。",
+      "en": "Looks like I won't be able to stay\nlong..."
+    },
+    {
+      "id": 25,
+      "ja": "おい！　<COLOR=0x6EDC00FF>アクセスポイント</COLOR>に向かえ！",
+      "en": "Hey! Head to <COLOR=0x6EDC00FF> access point </COLOR>!"
+    },
+    {
+      "id": 26,
+      "ja": "バカな…、間に合わなかっただと！？",
+      "en": "Stupid...I didn't make it in time! ?"
+    },
+    {
+      "id": 27,
+      "ja": "27　自分死亡（汎用）",
+      "en": "27 Self-death (general purpose)"
+    }
+  ]
+}

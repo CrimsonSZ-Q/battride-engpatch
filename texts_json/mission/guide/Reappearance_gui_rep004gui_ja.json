@@ -1,0 +1,41 @@
+{
+  "version": 538051347,
+  "unknown": 0,
+  "entries": [
+    {
+      "id": 0,
+      "ja": "先に進んで<COLOR=0xE60014FF>ホースオルフェノク</COLOR>を倒せ！",
+      "en": "Go ahead and defeat <COLOR=0xE60014FF> Horse Orphnoch\n</COLOR>!"
+    },
+    {
+      "id": 1,
+      "ja": "<COLOR=0xE60014FF>ホースオルフェノク</COLOR>を倒せ！",
+      "en": "Defeat <COLOR=0xE60014FF> Horse Orphnoch </COLOR>!"
+    },
+    {
+      "id": 2,
+      "ja": "<COLOR=0xE60014FF>メモリーポッド</COLOR>をすべて破壊しろ！",
+      "en": "Destroy all <COLOR=0xE60014FF> memory pods </COLOR>!"
+    },
+    {
+      "id": 3,
+      "ja": "街中に<COLOR=0xE60014FF>地雷</COLOR>が設置された。\n\n触れないように気をつけながら、先を急げ！",
+      "en": "<COLOR=0xE60014FF> landmines </COLOR> were placed all over the\ncity.\n\nHurry up and be careful not to touch\nit!"
+    },
+    {
+      "id": 4,
+      "ja": "<COLOR=0xE60014FF>メモリーポッド</COLOR>をすべて破壊しろ！",
+      "en": "Destroy all <COLOR=0xE60014FF> memory pods </COLOR>!"
+    },
+    {
+      "id": 5,
+      "ja": "姿を現した<COLOR=0xE60014FF>ホースオルフェノク</COLOR>のもとへ急げ！",
+      "en": "Hurry to the <COLOR=0xE60014FF> horse Orphnoch </COLOR> that\nhas appeared!"
+    },
+    {
+      "id": 6,
+      "ja": "<COLOR=0xE60014FF>ホースオルフェノク</COLOR>を倒せ！",
+      "en": "Defeat <COLOR=0xE60014FF> Horse Orphnoch </COLOR>!"
+    }
+  ]
+}

@@ -1,0 +1,146 @@
+{
+  "version": 538051347,
+  "unknown": 0,
+  "entries": [
+    {
+      "id": 0,
+      "ja": "誰だろうが人間なら敵だ！",
+      "en": "No matter who it is, if it's a\nhuman, it's the enemy!"
+    },
+    {
+      "id": 1,
+      "ja": "<COLOR=0xE60014FF>ホースオルフェノク</COLOR>が攻めてきたわ。\n撃退しましょう。",
+      "en": "<COLOR=0xE60014FF> Horse Orphnoch </COLOR> has attacked.\nLet's repel it."
+    },
+    {
+      "id": 2,
+      "ja": "04　作戦開始（汎用）",
+      "en": "04 Operation start (general purpose)"
+    },
+    {
+      "id": 3,
+      "ja": "この森の中に潜んでいるようね。\n先に進みましょう。",
+      "en": "It looks like it's hiding in this\nforest. Let's move on."
+    },
+    {
+      "id": 4,
+      "ja": "囲まれてしまったわ！\n周囲の敵を倒しましょう。",
+      "en": "I'm surrounded!\nDefeat the surrounding enemies."
+    },
+    {
+      "id": 5,
+      "ja": "05 敵軍増援 （汎用）",
+      "en": "05 Enemy reinforcements (general\npurpose)"
+    },
+    {
+      "id": 6,
+      "ja": "あらかた片づいたわね。先に進みましょう。",
+      "en": "It's mostly cleared up. Let's move\non."
+    },
+    {
+      "id": 7,
+      "ja": "囲まれてしまったわ！\n周囲の敵を倒しましょう。",
+      "en": "I'm surrounded!\nDefeat the surrounding enemies."
+    },
+    {
+      "id": 8,
+      "ja": "05 敵軍増援 （汎用）",
+      "en": "05 Enemy reinforcements (general\npurpose)"
+    },
+    {
+      "id": 9,
+      "ja": "あらかた片づいたわね。先に進みましょう。",
+      "en": "It's mostly cleared up. Let's move\non."
+    },
+    {
+      "id": 10,
+      "ja": "囲まれてしまったわ！\n周囲の敵を倒しましょう。",
+      "en": "I'm surrounded!\nDefeat the surrounding enemies."
+    },
+    {
+      "id": 11,
+      "ja": "05 敵軍増援 （汎用）",
+      "en": "05 Enemy reinforcements (general\npurpose)"
+    },
+    {
+      "id": 12,
+      "ja": "あらかた片づいたわね…。",
+      "en": "It's mostly cleared up..."
+    },
+    {
+      "id": 13,
+      "ja": "この先に強い気配を感じるわ。\n慎重に進みましょう。",
+      "en": "I feel a strong presence ahead.\nProceed with caution."
+    },
+    {
+      "id": 14,
+      "ja": "俺は負けない！",
+      "en": "I won't lose!"
+    },
+    {
+      "id": 15,
+      "ja": "24　対決汎用（汎用）",
+      "en": "24 Confrontation general purpose\n(general purpose)"
+    },
+    {
+      "id": 16,
+      "ja": "<COLOR=0xE60014FF>ホースオルフェノク</COLOR>を迎え討ちましょう！",
+      "en": "<COLOR=0xE60014FF> Horse Orphnoch Let's meet and\ndefeat </COLOR>!"
+    },
+    {
+      "id": 17,
+      "ja": "00　状況変化（汎用）",
+      "en": "00 Situation change (general\npurpose)"
+    },
+    {
+      "id": 18,
+      "ja": "どこかにいってしまったわ…。\nとにかく先に進みましょう。",
+      "en": "I went somewhere...\nAnyway, let's move on."
+    },
+    {
+      "id": 19,
+      "ja": "<COLOR=0xE60014FF>メモリーポッド</COLOR>が設置されたわ。\nこのままでは敵が増加してしまう…。",
+      "en": "<COLOR=0xE60014FF> memory pod </COLOR> has been installed. If\nthis continues, the number of\nenemies will increase..."
+    },
+    {
+      "id": 20,
+      "ja": "マップを確認しながら、\n<COLOR=0xE60014FF>メモリーポッド</COLOR>をすべて破壊しましょう。",
+      "en": "While checking the map,\nDestroy all <COLOR=0xE60014FF> memory pods </COLOR>."
+    },
+    {
+      "id": 21,
+      "ja": "全ての<COLOR=0xE60014FF>メモリーポッド</COLOR>を破壊できたわ。",
+      "en": "I was able to destroy all <COLOR=0xE60014FF> memory\npods </COLOR>."
+    },
+    {
+      "id": 22,
+      "ja": "16　事態好転（汎用）",
+      "en": "16　Situation improvement (general\npurpose)"
+    },
+    {
+      "id": 23,
+      "ja": "<COLOR=0xE60014FF>ホースオルフェノク</COLOR>を見つけたわ。\nマップを見ながら向かいましょう。",
+      "en": "I found the <COLOR=0xE60014FF> horse Orphnoch </COLOR>. Let's\nhead over while looking at the map."
+    },
+    {
+      "id": 24,
+      "ja": "03　作戦終盤（汎用）",
+      "en": "03 Final stage of the operation\n(general purpose)"
+    },
+    {
+      "id": 25,
+      "ja": "24　対決汎用（汎用）",
+      "en": "24 Confrontation general purpose\n(general purpose)"
+    },
+    {
+      "id": 26,
+      "ja": "生き残るのはオルフェノクだ！",
+      "en": "Orphnoch will survive!"
+    },
+    {
+      "id": 27,
+      "ja": "<COLOR=0xE60014FF>ホースオルフェノク</COLOR>を倒しましょう！",
+      "en": "Defeat <COLOR=0xE60014FF> Horse Orphnoch </COLOR>!"
+    }
+  ]
+}

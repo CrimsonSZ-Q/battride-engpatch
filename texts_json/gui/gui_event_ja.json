@@ -1,0 +1,56 @@
+{
+  "version": 538051347,
+  "unknown": 0,
+  "entries": [
+    {
+      "id": 0,
+      "ja": "イベント告知テスト０",
+      "en": "Event Announcement Test 0"
+    },
+    {
+      "id": 1,
+      "ja": "イベント告知テスト１",
+      "en": "Event Announcement Test 1"
+    },
+    {
+      "id": 2,
+      "ja": "イベント告知テスト２",
+      "en": "Event Announcement Test 2"
+    },
+    {
+      "id": 3,
+      "ja": "イベント告知テスト３",
+      "en": "Event Announcement Test 3"
+    },
+    {
+      "id": 4,
+      "ja": "イベント告知テスト４",
+      "en": "Event Announcement Test 4"
+    },
+    {
+      "id": 5,
+      "ja": "イベント告知テスト５",
+      "en": "Event Announcement Test 5"
+    },
+    {
+      "id": 6,
+      "ja": "イベント告知テスト６",
+      "en": "Event Announcement Test 6"
+    },
+    {
+      "id": 7,
+      "ja": "イベント告知テスト７",
+      "en": "Event Announcement Test 7"
+    },
+    {
+      "id": 8,
+      "ja": "イベント告知テスト８",
+      "en": "Event Announcement Test 8"
+    },
+    {
+      "id": 9,
+      "ja": "イベント告知テスト９",
+      "en": "Event Announcement Test 9"
+    }
+  ]
+}

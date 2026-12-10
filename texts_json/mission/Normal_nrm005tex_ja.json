@@ -1,0 +1,201 @@
+{
+  "version": 538051347,
+  "unknown": 0,
+  "entries": [
+    {
+      "id": 0,
+      "ja": "この辺りに<COLOR=0x78A0FAFF>ＮＥＷ電王</COLOR>がいるはずだわ。\n探しましょう、と言いたいところだけど…。",
+      "en": "There should be a <COLOR=0x78A0FAFF>NEW Den-O </COLOR> around\nhere. I'd like to say let's look for\nit, but..."
+    },
+    {
+      "id": 1,
+      "ja": "いきなりのお出迎えね。\n敵を全部倒して、先へ進みましょう。",
+      "en": "A sudden welcome.\nDefeat all the enemies and move on."
+    },
+    {
+      "id": 2,
+      "ja": "04　作戦開始（汎用）",
+      "en": "04 Operation start (general purpose)"
+    },
+    {
+      "id": 3,
+      "ja": "道が開けたわね。\n次の反応の場所へ向かってみましょう。",
+      "en": "The path has opened.\nLet's move on to the next reaction."
+    },
+    {
+      "id": 4,
+      "ja": "俺はじいちゃんみたいに\nゾロゾロ引き連れて行かないんだけど…。",
+      "en": "I'm like grandpa I'm not going to\ntake her with me, but..."
+    },
+    {
+      "id": 5,
+      "ja": "07 救援来着（汎用）",
+      "en": "07 Relief arrival (general purpose)"
+    },
+    {
+      "id": 6,
+      "ja": "<COLOR=0x78A0FAFF>ＮＥＷ電王</COLOR>！思ったより早く会えたわね。\nさ、早く敵を倒して、今後のことを相談しましょう。",
+      "en": "<COLOR=0x78A0FAFF>NEW Den-O </COLOR>! We met earlier than I\nexpected. Now, let's quickly defeat\nthe enemy and discuss the future."
+    },
+    {
+      "id": 7,
+      "ja": "24 対決汎用 （汎用）",
+      "en": "24 Confrontation general purpose\n(general purpose)"
+    },
+    {
+      "id": 8,
+      "ja": "24 対決汎用 （汎用）",
+      "en": "24 Confrontation general purpose\n(general purpose)"
+    },
+    {
+      "id": 9,
+      "ja": "せっかく<COLOR=0x78A0FAFF>ＮＥＷ電王</COLOR>に会えたっていうのに…。\nさ、早く<COLOR=0xE60014FF>乱れ童子</COLOR>を倒して。",
+      "en": "Even though I was able to meet <COLOR=0x78A0FAFF>NEW\nDen-O </COLOR>... Now, quickly defeat <COLOR=0xE60014FF> and\nRandoji </COLOR>."
+    },
+    {
+      "id": 10,
+      "ja": "<COLOR=0xE60014FF>乱れ童子</COLOR>…、邪魔だけして逃げて行くなんて…。",
+      "en": "<COLOR=0xE60014FF> disordered child </COLOR>...I can't believe\nI'm just getting in the way and\nrunning away..."
+    },
+    {
+      "id": 11,
+      "ja": "！？南東の方から多数の敵が向かってきてる\nみたい…、このままだとまずいわ。",
+      "en": "! ? Many enemies are coming towards\nus from the southeast. Like...it's\nbad if it stays like this."
+    },
+    {
+      "id": 12,
+      "ja": "ザコの排除は俺が引き受ける。\nアンタはあの怪物を追ってくれ！",
+      "en": "I will take care of eliminating\nZako. You should chase that monster!"
+    },
+    {
+      "id": 13,
+      "ja": "う～ん、今後の事を相談したかったけど、\nここは<COLOR=0xE60014FF>乱れ童子</COLOR>を追うしかないわね。",
+      "en": "Hmm, I wanted to talk to you about\nthe future. Here we have no choice\nbut to follow the <COLOR=0xE60014FF> disturbed boy </COLOR>."
+    },
+    {
+      "id": 14,
+      "ja": "24 対決汎用 （汎用）",
+      "en": "24 Confrontation general purpose\n(general purpose)"
+    },
+    {
+      "id": 15,
+      "ja": "24 対決汎用 （汎用）",
+      "en": "24 Confrontation general purpose\n(general purpose)"
+    },
+    {
+      "id": 16,
+      "ja": "さあ、<COLOR=0xE60014FF>乱れ童子</COLOR>を倒して、早く<COLOR=0x78A0FAFF>ＮＥＷ電王</COLOR>のところに\n向かいましょう。",
+      "en": "Now, defeat <COLOR=0xE60014FF> Random Douji </COLOR> and\nquickly go to <COLOR=0x78A0FAFF>NEW Denou </COLOR> Let's head\nover."
+    },
+    {
+      "id": 17,
+      "ja": "ただ、敵は体力が回復しているみたい。\n油断は禁物よ！",
+      "en": "However, the enemy seems to be\nrecovering their health. Don't let\nyour guard down!"
+    },
+    {
+      "id": 18,
+      "ja": "結構できるみたいだね。\nけど、これだけじゃ終わらなそうだ…。",
+      "en": "It seems like you can do it quite\nwell. But it seems like this won't\nbe the end..."
+    },
+    {
+      "id": 19,
+      "ja": "…<COLOR=0xE60014FF>モノリス</COLOR>が降ってきてる！？\n放っておけないわね。すべて破壊しましょう。",
+      "en": "...<COLOR=0xE60014FF> Monolith </COLOR> is falling! ? I can't\nleave it alone. Let's destroy\neverything."
+    },
+    {
+      "id": 20,
+      "ja": "南側の敵は<COLOR=0x78A0FAFF>ＮＥＷ電王</COLOR>が抑えてくれているけど、\n数が数よ。急いで<COLOR=0xE60014FF>モノリス</COLOR>を破壊して合流しましょう。",
+      "en": "The enemy on the south side is being\nheld down by <COLOR=0x78A0FAFF>NEW Den-O </COLOR>, A number is\na number. Hurry up and destroy the <COLOR=0xE60014FF>\nmonolith </COLOR> and join them."
+    },
+    {
+      "id": 21,
+      "ja": "コイツら、街に向かう気か！？\nマズイ…、このままじゃ住民に被害が…。",
+      "en": "Are these guys heading to town? ?\nIt's too bad...if things continue\nlike this, the residents will be\nharmed..."
+    },
+    {
+      "id": 22,
+      "ja": "マズイ…押されてきている！？",
+      "en": "Too bad...I'm being pushed! ?"
+    },
+    {
+      "id": 23,
+      "ja": "敵の数が多すぎる…。",
+      "en": "There are too many enemies..."
+    },
+    {
+      "id": 24,
+      "ja": "やったわ。１つ目の<COLOR=0xE60014FF>モノリス</COLOR>、破壊成功よ。\n残り３つ、急ぎましょう。<COLOR=0x78A0FAFF>ＮＥＷ電王</COLOR>が心配だわ。",
+      "en": "I did it. Successfully destroyed the\nfirst <COLOR=0xE60014FF> monolith </COLOR>. Hurry up for the\nremaining three. <COLOR=0x78A0FAFF>NEW I'm worried\nabout Den-O </COLOR>."
+    },
+    {
+      "id": 25,
+      "ja": "やったわ。２つ目の<COLOR=0xE60014FF>モノリス</COLOR>、破壊成功よ。\nあと半分、急ぎましょう。",
+      "en": "I did it. Successfully destroyed the\nsecond <COLOR=0xE60014FF> monolith </COLOR>. Hurry up for the\nother half."
+    },
+    {
+      "id": 26,
+      "ja": "やったわ。３つ目の<COLOR=0xE60014FF>モノリス</COLOR>、破壊成功よ。\nあと１つ、もう少しだわ。",
+      "en": "I did it. Successfully destroyed the\nthird <COLOR=0xE60014FF> monolith </COLOR>. There's just one\nmore thing left."
+    },
+    {
+      "id": 27,
+      "ja": "今までのやつらとは違うみたいだ…。",
+      "en": "It seems different from the ones\nI've seen before..."
+    },
+    {
+      "id": 28,
+      "ja": "<COLOR=0x78A0FAFF>ＮＥＷ電王</COLOR>のところに新手が現れたみたいね。\n急ぎましょう。",
+      "en": "<COLOR=0x78A0FAFF>NEW Looks like a new guy has\nappeared at Den-O </COLOR>. Let's hurry."
+    },
+    {
+      "id": 29,
+      "ja": "４つ目の<COLOR=0xE60014FF>モノリス</COLOR>、破壊成功よ。\n急いで<COLOR=0x78A0FAFF>ＮＥＷ電王</COLOR>のもとに向かいましょう。",
+      "en": "Successfully destroyed the fourth <COLOR=0xE60014FF>\nmonolith </COLOR>. Hurry up and head to <COLOR=0x78A0FAFF>NEW\nDen-O </COLOR>."
+    },
+    {
+      "id": 30,
+      "ja": "24 対決汎用 （汎用）",
+      "en": "24 Confrontation general purpose\n(general purpose)"
+    },
+    {
+      "id": 31,
+      "ja": "07 救援来着 00",
+      "en": "07 Relief arrival 00"
+    },
+    {
+      "id": 32,
+      "ja": "…よろしく。",
+      "en": "...Nice to meet you."
+    },
+    {
+      "id": 33,
+      "ja": "<COLOR=0x78A0FAFF>ＮＥＷ電王</COLOR>と協力して、<COLOR=0xE60014FF>アルビノジョーカー</COLOR>を\n倒しましょう。",
+      "en": "<COLOR=0x78A0FAFF>NEW In cooperation with Den-O </COLOR>, <COLOR=0xE60014FF>\nAlbino Joker </COLOR> Let's defeat it."
+    },
+    {
+      "id": 34,
+      "ja": "俺ほどじゃないけど、アンタも中々強いね！",
+      "en": "You're not as strong as me, but\nyou're pretty strong too!"
+    },
+    {
+      "id": 35,
+      "ja": "また、どこかで会おう。\nこの時間の仮面ライダーさん！",
+      "en": "Let's meet again somewhere.\nKamen Rider this time!"
+    },
+    {
+      "id": 36,
+      "ja": "待って！<COLOR=0x78A0FAFF>ＮＥＷ電王</COLOR>！",
+      "en": "Wait! <COLOR=0x78A0FAFF>NEW Den-O </COLOR>!"
+    },
+    {
+      "id": 37,
+      "ja": "こんな、ところで…。",
+      "en": "By the way..."
+    },
+    {
+      "id": 38,
+      "ja": "そんな…、<COLOR=0x78A0FAFF>ＮＥＷ電王</COLOR>がやられるなんて…。",
+      "en": "That's how... <COLOR=0x78A0FAFF>NEW Den-O </COLOR> was\ndefeated..."
+    }
+  ]
+}

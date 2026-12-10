@@ -1,0 +1,306 @@
+{
+  "version": 538051347,
+  "unknown": 0,
+  "entries": [
+    {
+      "id": 0,
+      "ja": "やらなきゃ！\n俺は俺ができる無理を…。",
+      "en": "I have to do it!\nI can't do what I can..."
+    },
+    {
+      "id": 1,
+      "ja": "<COLOR=0xE60014FF>クウガ</COLOR>は記憶の檻にとらわれ、\nライダーとしての記憶を失っているわ。",
+      "en": "<COLOR=0xE60014FF> Kuuga </COLOR> is trapped in a cage of\nmemories, I've lost my memory as a\nrider."
+    },
+    {
+      "id": 2,
+      "ja": "<COLOR=0xE60014FF>クウガ</COLOR>の記憶の奥底へ潜り、\n偽の記憶を打ち破って目覚めさせましょう！",
+      "en": "<COLOR=0xE60014FF> Kuuga Dive deep into </COLOR>'s memories,\nBreak through your false memories\nand wake up!"
+    },
+    {
+      "id": 3,
+      "ja": "04　ミッション開始（汎用）",
+      "en": "04 Mission start (general purpose)"
+    },
+    {
+      "id": 4,
+      "ja": "敵が現れたわ。\n戦って、<COLOR=0xE60014FF>クウガ</COLOR>の記憶に呼びかけるのよ！",
+      "en": "An enemy has appeared. Fight and\ncall upon the memories of <COLOR=0xE60014FF> Kuuga </COLOR>!"
+    },
+    {
+      "id": 5,
+      "ja": "気をつけて！\n敵が<COLOR=0xE60014FF>クウガ</COLOR>の目覚めを妨害してくるわ。",
+      "en": "Be careful! Enemies will interfere\nwith <COLOR=0xE60014FF> Kuuga </COLOR>'s awakening."
+    },
+    {
+      "id": 6,
+      "ja": "05 敵軍増援 （汎用）",
+      "en": "05 Enemy reinforcements (general\npurpose)"
+    },
+    {
+      "id": 7,
+      "ja": "全部倒してここを切り抜けましょう！",
+      "en": "Let's defeat them all and get\nthrough this!"
+    },
+    {
+      "id": 8,
+      "ja": "敵の増援よ！\n戦って、<COLOR=0xE60014FF>クウガ</COLOR>の記憶に呼びかけるのよ！",
+      "en": "Enemy reinforcements! Fight and call\nupon the memories of <COLOR=0xE60014FF> Kuuga </COLOR>!"
+    },
+    {
+      "id": 9,
+      "ja": "戦うことは、好きになれないけど…。",
+      "en": "I don't like fighting though..."
+    },
+    {
+      "id": 10,
+      "ja": "記憶の檻に反応があったわ。\nこの調子でがんばりましょう！",
+      "en": "There was a reaction in the memory\ncage. Let's do our best at this\npace!"
+    },
+    {
+      "id": 11,
+      "ja": "敵が現れたわ。\n戦って、<COLOR=0xE60014FF>クウガ</COLOR>の記憶に呼びかけるのよ！",
+      "en": "An enemy has appeared. Fight and\ncall upon the memories of <COLOR=0xE60014FF> Kuuga </COLOR>!"
+    },
+    {
+      "id": 12,
+      "ja": "気をつけて！\n敵が<COLOR=0xC00000FF>クウガ</COLOR>の目覚めを妨害してくるわ。",
+      "en": "Be careful! Enemies will interfere\nwith <COLOR=0xC00000FF> Kuuga </COLOR>'s awakening."
+    },
+    {
+      "id": 13,
+      "ja": "05 敵軍増援 （汎用）",
+      "en": "05 Enemy reinforcements (general\npurpose)"
+    },
+    {
+      "id": 14,
+      "ja": "全部倒してここを切り抜けましょう！",
+      "en": "Let's defeat them all and get\nthrough this!"
+    },
+    {
+      "id": 15,
+      "ja": "大丈夫、俺<COLOR=0xE60014FF>クウガ</COLOR>だもん！",
+      "en": "It's okay, I'm <COLOR=0xE60014FF> Kuuga </COLOR>!"
+    },
+    {
+      "id": 16,
+      "ja": "記憶の檻が開きそうよ。\nあとひと押しだわ。",
+      "en": "The cage of memory is about to open.\nJust one more push."
+    },
+    {
+      "id": 17,
+      "ja": "敵が現れたわ。\n戦って、<COLOR=0xE60014FF>クウガ</COLOR>の記憶に呼びかけるのよ！",
+      "en": "An enemy has appeared. Fight and\ncall upon the memories of <COLOR=0xE60014FF> Kuuga </COLOR>!"
+    },
+    {
+      "id": 18,
+      "ja": "気をつけて！\n敵が<COLOR=0xE60014FF>クウガ</COLOR>の目覚めを妨害してくるわ。",
+      "en": "Be careful! Enemies will interfere\nwith <COLOR=0xE60014FF> Kuuga </COLOR>'s awakening."
+    },
+    {
+      "id": 19,
+      "ja": "05 敵軍増援 （汎用）",
+      "en": "05 Enemy reinforcements (general\npurpose)"
+    },
+    {
+      "id": 20,
+      "ja": "全部倒してここを切り抜けましょう！",
+      "en": "Let's defeat them all and get\nthrough this!"
+    },
+    {
+      "id": 21,
+      "ja": "敵の増援よ！\n戦って、<COLOR=0xE60014FF>クウガ</COLOR>の記憶に呼びかけるのよ！",
+      "en": "Enemy reinforcements! Fight and call\nupon the memories of <COLOR=0xE60014FF> Kuuga </COLOR>!"
+    },
+    {
+      "id": 22,
+      "ja": "見ててください…、俺の変身…！！",
+      "en": "Please look at my transformation...!\n!"
+    },
+    {
+      "id": 23,
+      "ja": "記憶の檻の扉が、完全に開いたみたいね。\nさあ、<COLOR=0xE60014FF>クウガ</COLOR>のもとへ向かいましょう！",
+      "en": "It seems like the door to the cage\nof memory has opened completely.\nNow, let's head to <COLOR=0xE60014FF> Kuuga </COLOR>!"
+    },
+    {
+      "id": 24,
+      "ja": "みんなの笑顔の為に、俺は戦う！",
+      "en": "I will fight for everyone's smiles!"
+    },
+    {
+      "id": 25,
+      "ja": "<COLOR=0xE60014FF>クウガ</COLOR>を倒しましょう！\n偽の記憶を打ち破って目覚めさせるのよ！",
+      "en": "Let's defeat <COLOR=0xE60014FF> Kuuga </COLOR>! Break through\nthe false memories and wake up!"
+    },
+    {
+      "id": 26,
+      "ja": "03　作戦終盤（汎用）",
+      "en": "03 Final stage of the operation\n(general purpose)"
+    },
+    {
+      "id": 27,
+      "ja": "大変！\n記憶の扉が閉まるわ！！",
+      "en": "It’s hard!\nThe door of memory will close! !"
+    },
+    {
+      "id": 28,
+      "ja": "閉じきる前に<COLOR=0x6EDC00FF>アクセスポイント</COLOR>へ向かいましょう！\n…マップを確認してみて。",
+      "en": "Let's head to <COLOR=0x6EDC00FF> access point </COLOR> before\nit closes! ...Check the map."
+    },
+    {
+      "id": 29,
+      "ja": "そんな…、間に合わなかったなんて…。",
+      "en": "It's like... I didn't make it in\ntime..."
+    },
+    {
+      "id": 30,
+      "ja": "27　自分死亡（汎用）",
+      "en": "27 Self-death (general purpose)"
+    },
+    {
+      "id": 31,
+      "ja": "戦いたくはないけど…、どうやら俺は、\nお前を倒さなきゃいけないみたいなんだ…。",
+      "en": "I don't want to fight...but\napparently I... Looks like I'll have\nto beat you..."
+    },
+    {
+      "id": 32,
+      "ja": "いやー、俺も戦いたくはないんですけどね…。\nでも…、負けるわけにもいかないんですよ！！",
+      "en": "Well, I don't want to fight\neither... But...I can't afford to\nlose! !"
+    },
+    {
+      "id": 33,
+      "ja": "俺だって戦いたくなんかないけど…、\nあんたを目覚めさせるにはこうするしかないんだ！",
+      "en": "I don't even want to fight...\nThis is the only way to wake you up!"
+    },
+    {
+      "id": 34,
+      "ja": "俺もできれば戦いたくないんだがな…。\nそうも言ってられないみたいだ。",
+      "en": "I also don't want to fight if\npossible... It seems like I can't\nsay that either."
+    },
+    {
+      "id": 35,
+      "ja": "倒される訳にはいかない！\nあんたを目覚めさせるためにも！",
+      "en": "I can't afford to be defeated!\nAlso to wake you up!"
+    },
+    {
+      "id": 36,
+      "ja": "そうか…。だが、俺もやられる訳には\nいかなくてな。本気でいかせてもらう！",
+      "en": "I see... But I can't do it too I\nhave to go. I'll take it seriously!"
+    },
+    {
+      "id": 37,
+      "ja": "戦いたくはない、だと？　その程度の覚悟で\n俺を倒せはしない。遠慮無くかかってくるがいい。",
+      "en": "You say you don't want to fight?\nWith that level of determination You\ncan't beat me. Feel free to call me."
+    },
+    {
+      "id": 38,
+      "ja": "お前が戦いたいかどうかなんて、俺には関係ねえ！\n売られたケンカは買うだけだ！！",
+      "en": "I don't care if you want to fight or\nnot! All you have to do is buy a\nsold fight! !"
+    },
+    {
+      "id": 39,
+      "ja": "戦わなくて済むなら、\n僕もあなたと戦いたくはない…。",
+      "en": "If you don't have to fight, I don't\nwant to fight with you either..."
+    },
+    {
+      "id": 40,
+      "ja": "でも、どうしてもあなたの力が必要なんだ。\nだから、僕はあなたを倒し、目覚めさせてみせる！",
+      "en": "But I really need your help.\nTherefore, I will defeat you and\nwake you up!"
+    },
+    {
+      "id": 41,
+      "ja": "俺はあんたと同じ名を持つ男と旅をしたことがある。",
+      "en": "I once traveled with a man with the\nsame name as you."
+    },
+    {
+      "id": 42,
+      "ja": "あんたのことは、よくは知らないが、\nアイツがそうであったように、きっと…、",
+      "en": "I don't know much about you, but\nI'm sure, just like he was..."
+    },
+    {
+      "id": 43,
+      "ja": "あんたも人の笑顔のために戦える男だ。\nだからそれを今…、思い出させてやる！",
+      "en": "You are also a man who can fight for\npeople's smiles. So I'll remind you\nof that now!"
+    },
+    {
+      "id": 44,
+      "ja": "倒さなきゃいけないみたい、か…。\nそんな曖昧な理由で倒される訳にはいかねえな。",
+      "en": "Looks like I have to defeat it... I\ncan't afford to be defeated for such\na vague reason."
+    },
+    {
+      "id": 45,
+      "ja": "検索、「<COLOR=0xE60014FF>仮面ライダークウガ</COLOR>」\n君に関してはすべて知り終えたよ",
+      "en": "Search, \"<COLOR=0xE60014FF> Kamen Rider Kuuga </COLOR>\"\nI've learned everything about you"
+    },
+    {
+      "id": 46,
+      "ja": "よし、行くぜ<COLOR=0x78A0FAFF>フィリップ</COLOR>！",
+      "en": "Okay, let's go <COLOR=0x78A0FAFF> Philip </COLOR>!"
+    },
+    {
+      "id": 47,
+      "ja": "いこう、<COLOR=0x78A0FAFF>翔太郎</COLOR>！",
+      "en": "Let’s go, <COLOR=0x78A0FAFF> Shotaro </COLOR>!"
+    },
+    {
+      "id": 48,
+      "ja": "<COLOR=0xE60014FF>クウガ</COLOR>！\nあんたを救ってみせるぜ！",
+      "en": "<COLOR=0xE60014FF> Kuuga </COLOR>!\nI'll save you!"
+    },
+    {
+      "id": 49,
+      "ja": "甘いな。そんな考えで俺に勝てると思わない方がいい。\nこっちは遠慮なく振り切らせてもらうぞ！",
+      "en": "That's sweet. You shouldn't think\nyou can beat me with that kind of\nthinking. Feel free to shake this\none off!"
+    },
+    {
+      "id": 50,
+      "ja": "俺だって戦いたくはないけど…、\n元の世界に戻るには、あなたの力が必要なんだ。",
+      "en": "I don't want to fight either, but...\nI need your help to return to my\noriginal world."
+    },
+    {
+      "id": 51,
+      "ja": "だから…、本気でいかせてもらいますよ！",
+      "en": "So...I'm serious about it!"
+    },
+    {
+      "id": 52,
+      "ja": "倒さなきゃいけないみたい、か…。",
+      "en": "Looks like I have to defeat it..."
+    },
+    {
+      "id": 53,
+      "ja": "そんな曖昧な理由で倒されちゃあ、\n後藤ちゃんに笑われちゃうっての。",
+      "en": "I'll be defeated for such a vague\nreason, Goto-chan will laugh at me."
+    },
+    {
+      "id": 54,
+      "ja": "<COLOR=0xE60014FF>クウガ先輩</COLOR>…、\n俺だってあんたとは戦いたくはねえ…。",
+      "en": "<COLOR=0xE60014FF> Kuuga Senpai </COLOR>..., I don't even want\nto fight with you..."
+    },
+    {
+      "id": 55,
+      "ja": "だから、あんたにもダチになってもらう！\n<COLOR=0x78A0FAFF>仮面ライダーフォーゼ</COLOR>、タイマン張らせてもらうぜ！！",
+      "en": "So, I want you to be my friend too! <COLOR=0x78A0FAFF>\nKamen Rider Fourze </COLOR>, let's tie it\nup! !"
+    },
+    {
+      "id": 56,
+      "ja": "戦いたくないなら、おとなしくやられることだ。\nお前の運命は、俺が決める！！",
+      "en": "If you don't want to fight, just be\nquiet. I decide your fate! !"
+    },
+    {
+      "id": 57,
+      "ja": "倒されはしないよ。\n俺は、あんたを含め、みんなの『希望』だからね。",
+      "en": "I won't be defeated. I am everyone's\n\"hope\", including you."
+    },
+    {
+      "id": 58,
+      "ja": "お前は俺が救ってやるぜ。ライバルにばっか、\nおいしいとこ持ってかれるわけにはいかないからな！",
+      "en": "I'll save you. Only rivals, I can't\nlet you take away something\ndelicious!"
+    },
+    {
+      "id": 59,
+      "ja": "<COLOR=0xE60014FF>クウガ</COLOR>を倒しましょう！\n偽の記憶を打ち破って目覚めさせるのよ！",
+      "en": "Let's defeat <COLOR=0xE60014FF> Kuuga </COLOR>! Break through\nthe false memories and wake up!"
+    }
+  ]
+}

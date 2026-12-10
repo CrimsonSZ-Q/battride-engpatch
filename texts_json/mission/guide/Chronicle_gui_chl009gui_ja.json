@@ -1,0 +1,86 @@
+{
+  "version": 538051347,
+  "unknown": 0,
+  "entries": [
+    {
+      "id": 0,
+      "ja": "マップを確認して先へ進め！",
+      "en": "Check the map and proceed!"
+    },
+    {
+      "id": 1,
+      "ja": "敵をすべて倒して先へ進め！",
+      "en": "Defeat all enemies and advance!"
+    },
+    {
+      "id": 2,
+      "ja": "マップを確認して先へ進め！",
+      "en": "Check the map and proceed!"
+    },
+    {
+      "id": 3,
+      "ja": "<COLOR=0xE60014FF>メモリーポッド</COLOR>をすべて破壊しろ！",
+      "en": "Destroy all <COLOR=0xE60014FF> memory pods </COLOR>!"
+    },
+    {
+      "id": 4,
+      "ja": "学校内に多数の<COLOR=0xE60014FF>メモリーポッド</COLOR>が配置されている。\nこれ以上、敵の戦力増強を許すわけにはいかない。\n\n<COLOR=0xE60014FF>メモリーポッド</COLOR>をすべて破壊しろ！",
+      "en": "A large number of <COLOR=0xE60014FF> memory pods </COLOR> are\nplaced within the school. We cannot\nallow the enemy to increase its\nmilitary strength any further.\n\nDestroy all <COLOR=0xE60014FF> memory pods </COLOR>!"
+    },
+    {
+      "id": 5,
+      "ja": "<COLOR=0xE60014FF>恐竜グリード</COLOR>を倒せ！",
+      "en": "<COLOR=0xE60014FF> Dinosaur Greed Defeat </COLOR>!"
+    },
+    {
+      "id": 6,
+      "ja": "<COLOR=0xE60014FF>メモリーポッド</COLOR>をすべて破壊しろ！",
+      "en": "Destroy all <COLOR=0xE60014FF> memory pods </COLOR>!"
+    },
+    {
+      "id": 7,
+      "ja": "マップを確認して先へ進め！",
+      "en": "Check the map and proceed!"
+    },
+    {
+      "id": 8,
+      "ja": "<COLOR=0xE60014FF>サジタリウス・ゾディアーツ</COLOR>を倒せ！",
+      "en": "Defeat <COLOR=0xE60014FF> Sagittarius Zodiarts </COLOR>!"
+    },
+    {
+      "id": 9,
+      "ja": "<COLOR=0xE60014FF>メモリーポッド</COLOR>をすべて破壊しろ！",
+      "en": "Destroy all <COLOR=0xE60014FF> memory pods </COLOR>!"
+    },
+    {
+      "id": 10,
+      "ja": "マップを確認して先へ進め！",
+      "en": "Check the map and proceed!"
+    },
+    {
+      "id": 11,
+      "ja": "<COLOR=0xE60014FF>フェニックス</COLOR>を倒せ！",
+      "en": "Defeat <COLOR=0xE60014FF> Phoenix </COLOR>!"
+    },
+    {
+      "id": 12,
+      "ja": "<COLOR=0xE60014FF>メモリーポッド</COLOR>をすべて破壊しろ！",
+      "en": "Destroy all <COLOR=0xE60014FF> memory pods </COLOR>!"
+    },
+    {
+      "id": 13,
+      "ja": "マップを確認して先へ進め！",
+      "en": "Check the map and proceed!"
+    },
+    {
+      "id": 14,
+      "ja": "マップを確認して先へ進め！",
+      "en": "Check the map and proceed!"
+    },
+    {
+      "id": 15,
+      "ja": "<COLOR=0xE60014FF>スカル</COLOR>を倒せ！",
+      "en": "Defeat <COLOR=0xE60014FF> Skull </COLOR>!"
+    }
+  ]
+}

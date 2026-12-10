@@ -1,0 +1,161 @@
+{
+  "version": 538051347,
+  "unknown": 0,
+  "entries": [
+    {
+      "id": 0,
+      "ja": "この辺りに<COLOR=0x78A0FAFF>ビースト</COLOR>がいるはずなんだけど…。",
+      "en": "There should be a <COLOR=0x78A0FAFF> beast </COLOR> around\nhere..."
+    },
+    {
+      "id": 1,
+      "ja": "早く<COLOR=0xE60014FF>ファントム</COLOR>を食べて魔力を手に入れないと…。",
+      "en": "I have to quickly eat <COLOR=0xE60014FF> Phantom </COLOR> and\nget magical power..."
+    },
+    {
+      "id": 2,
+      "ja": "<COLOR=0x78A0FAFF>ビースト</COLOR>ね。姿は見あたらないけど、\n近くにいるようだわ…、探しましょう！",
+      "en": "<COLOR=0x78A0FAFF> Beast </COLOR>. I can't see her, but It\nseems like you're nearby...let's\nlook for it!"
+    },
+    {
+      "id": 3,
+      "ja": "04　作戦開始（汎用）",
+      "en": "04 Operation start (general purpose)"
+    },
+    {
+      "id": 4,
+      "ja": "くっ、ここにも<COLOR=0xE60014FF>敵</COLOR>の手が伸びているのね…。\nさあ、敵をすべて倒して<COLOR=0x78A0FAFF>ビースト</COLOR>を探しましょう！",
+      "en": "Damn, <COLOR=0xE60014FF>'s enemy </COLOR>'s hand is reaching\nhere as well... Now, defeat all the\nenemies and find the <COLOR=0x78A0FAFF> beast </COLOR>!"
+    },
+    {
+      "id": 5,
+      "ja": "まずいなぁ…、まずい…、\n<COLOR=0x6EDC00FF>マヨネーズ</COLOR>のかかってないメシくらいまずい…。",
+      "en": "It's bad...it's bad... <COLOR=0x6EDC00FF> Mayonnaise </COLOR>\nis as bad as the food without it..."
+    },
+    {
+      "id": 6,
+      "ja": "<COLOR=0x78A0FAFF>ビースト</COLOR>…、よほどお腹が減ってるみたいね。",
+      "en": "<COLOR=0x78A0FAFF> Beast </COLOR>... Looks like you're really\nhungry."
+    },
+    {
+      "id": 7,
+      "ja": "00 戦況変化（汎用）",
+      "en": "00 Battle situation change (general\npurpose)"
+    },
+    {
+      "id": 8,
+      "ja": "戦っている間に、<COLOR=0xE60014FF>メモリーポッド</COLOR>が設置されたみたい。\n邪魔されちゃたまらないわ。　すべて破壊しましょう。",
+      "en": "It seems that the <COLOR=0xE60014FF> memory pod </COLOR> was\ninstalled during the battle. I don't\nwant to be disturbed. Let's destroy\neverything."
+    },
+    {
+      "id": 9,
+      "ja": "どこだ、<COLOR=0xE60014FF>ファントム</COLOR>！",
+      "en": "Where is <COLOR=0xE60014FF> Phantom </COLOR>!"
+    },
+    {
+      "id": 10,
+      "ja": "…急がないと、面倒なことになりそうだわ。\nあと１つ、すぐに破壊しましょう！",
+      "en": "...If we don't hurry, it's going to\nbe troublesome. Let's destroy one\nmore thing immediately!"
+    },
+    {
+      "id": 11,
+      "ja": "敵の増援が到着したみたい。もしかしたら\n<COLOR=0x78A0FAFF>ビースト</COLOR>もそこへ向かってるかもしれないわ。",
+      "en": "Looks like enemy reinforcements have\narrived. Maybe <COLOR=0x78A0FAFF> beast </COLOR> may be\nheading there too."
+    },
+    {
+      "id": 12,
+      "ja": "マップを確認して、行ってみましょう。",
+      "en": "Check the map and let's go."
+    },
+    {
+      "id": 13,
+      "ja": "24 対決汎用 （汎用）",
+      "en": "24 Confrontation general purpose\n(general purpose)"
+    },
+    {
+      "id": 14,
+      "ja": "24 対決汎用 （汎用）",
+      "en": "24 Confrontation general purpose\n(general purpose)"
+    },
+    {
+      "id": 15,
+      "ja": "早く<COLOR=0x78A0FAFF>ビースト</COLOR>を見つけたいところだけど…、\n避けては通れないわね。",
+      "en": "I would like to find the <COLOR=0x78A0FAFF> beast </COLOR>\nsoon... You can't avoid it."
+    },
+    {
+      "id": 16,
+      "ja": "<COLOR=0xE60014FF>アルビノレオイマジン</COLOR>を倒して。",
+      "en": "Defeat <COLOR=0xE60014FF> Albino Leo Imagine </COLOR>."
+    },
+    {
+      "id": 17,
+      "ja": "あー、もう<COLOR=0xE60014FF>グール</COLOR>でも何でもいい、\n俺に魔力をくれぇっ！",
+      "en": "Ah, <COLOR=0xE60014FF> ghoul </COLOR> or whatever is fine.\nGive me magical power!"
+    },
+    {
+      "id": 18,
+      "ja": "こんな時に、こっちへ<COLOR=0xE60014FF>グール</COLOR>が来るなんて…。\n敵を全滅させて<COLOR=0x78A0FAFF>ビースト</COLOR>のもとに急ぎましょう。",
+      "en": "At a time like this, <COLOR=0xE60014FF> ghoul </COLOR> would\ncome here... Destroy all the enemies\nand rush to the <COLOR=0x78A0FAFF> beast </COLOR>."
+    },
+    {
+      "id": 19,
+      "ja": "24 対決汎用 （汎用）",
+      "en": "24 Confrontation general purpose\n(general purpose)"
+    },
+    {
+      "id": 20,
+      "ja": "24 対決汎用 （汎用）",
+      "en": "24 Confrontation general purpose\n(general purpose)"
+    },
+    {
+      "id": 21,
+      "ja": "<COLOR=0xE60014FF>ファントム</COLOR>を求めてるのは私たちじゃなくて\n<COLOR=0x78A0FAFF>ビースト</COLOR>なのに…、なんて間が悪いの！",
+      "en": "<COLOR=0xE60014FF> Phantom It's not us who are looking\nfor </COLOR>. <COLOR=0x78A0FAFF> Beast </COLOR>... What a waste of\ntime!"
+    },
+    {
+      "id": 22,
+      "ja": "<COLOR=0xE60014FF>フェニックス</COLOR>を倒して、<COLOR=0x78A0FAFF>ビースト</COLOR>を探しましょう！",
+      "en": "Defeat <COLOR=0xE60014FF> Phoenix </COLOR> and find <COLOR=0x78A0FAFF> Beast </COLOR>!"
+    },
+    {
+      "id": 23,
+      "ja": "こんにゃろ！\nまた俺の食事を横取りしやがったな！",
+      "en": "Konnyaro!\nYou stole my meal again!"
+    },
+    {
+      "id": 24,
+      "ja": "<COLOR=0xE60014FF>ビースト</COLOR>！誤解よ！\n私たちはあなたを探しに来ただけなのよっ！？",
+      "en": "<COLOR=0xE60014FF> Beast </COLOR>! Misunderstanding!\nWe just came looking for you! ?"
+    },
+    {
+      "id": 25,
+      "ja": "そんな手に乗るかよっ！",
+      "en": "Do you want to get into that kind of\nhands?"
+    },
+    {
+      "id": 26,
+      "ja": "もうっ！なんで信じてくれないのよ！\nこうなったら、一度倒して話をするしかないわね。",
+      "en": "Already! Why don't you believe me?\nIf this happens, I'll have no choice\nbut to defeat him once and talk to\nhim."
+    },
+    {
+      "id": 27,
+      "ja": "03 作戦終盤 （汎用）",
+      "en": "03 Final stage of operation (general\npurpose)"
+    },
+    {
+      "id": 28,
+      "ja": "ん？俺はいったい…、\nこの状況は、青春の１ページの後って感じか？",
+      "en": "Huh? What on earth am I...? Does\nthis situation feel like a page\nafter youth?"
+    },
+    {
+      "id": 29,
+      "ja": "よくわからんが…、俺は仁藤、<COLOR=0x6EDC00FF>魔法使い</COLOR>だ。\nよろしく頼むぜ、永遠のライバルさんよ。",
+      "en": "I don't really understand...I'm\nNito, <COLOR=0x6EDC00FF> wizard </COLOR>. Please take care of\nme, my eternal rival."
+    },
+    {
+      "id": 30,
+      "ja": "よかった、ようやく話を聞いてくれたわね…。",
+      "en": "Good, you finally listened to me..."
+    }
+  ]
+}

@@ -1,0 +1,136 @@
+{
+  "version": 538051347,
+  "unknown": 0,
+  "entries": [
+    {
+      "id": 0,
+      "ja": "タイトル",
+      "en": "Title"
+    },
+    {
+      "id": 1,
+      "ja": "メインメニュー",
+      "en": "Main menu"
+    },
+    {
+      "id": 2,
+      "ja": "ライダーロード",
+      "en": "Rider Road"
+    },
+    {
+      "id": 3,
+      "ja": "ギャラリー",
+      "en": "Gallery"
+    },
+    {
+      "id": 4,
+      "ja": "会話中／戦いのテーマ",
+      "en": "Conversation/Battle Theme"
+    },
+    {
+      "id": 5,
+      "ja": "会話中／不安のテーマ",
+      "en": "During conversation/anxiety themes"
+    },
+    {
+      "id": 6,
+      "ja": "会話中／強襲のテーマ",
+      "en": "During conversation/assault theme"
+    },
+    {
+      "id": 7,
+      "ja": "会話中／緊急のテーマ",
+      "en": "Conversation/urgent topic"
+    },
+    {
+      "id": 8,
+      "ja": "エンディング",
+      "en": "Ending"
+    },
+    {
+      "id": 9,
+      "ja": "採石場のテーマ",
+      "en": "Quarry Theme"
+    },
+    {
+      "id": 10,
+      "ja": "街のテーマ",
+      "en": "City Theme"
+    },
+    {
+      "id": 11,
+      "ja": "廃倉庫のテーマ",
+      "en": "Abandoned Warehouse Theme"
+    },
+    {
+      "id": 12,
+      "ja": "森のテーマ",
+      "en": "Forest Theme"
+    },
+    {
+      "id": 13,
+      "ja": "雪原のテーマ",
+      "en": "Snowy Field Theme"
+    },
+    {
+      "id": 14,
+      "ja": "学校のテーマ",
+      "en": "School Theme"
+    },
+    {
+      "id": 15,
+      "ja": "外郭放水路のテーマ",
+      "en": "The theme of the outer waterway"
+    },
+    {
+      "id": 16,
+      "ja": "ゲーム中／緊急のテーマ",
+      "en": "In-game/emergency theme"
+    },
+    {
+      "id": 17,
+      "ja": "ゲーム中／不安のテーマ",
+      "en": "During the game/anxiety theme"
+    },
+    {
+      "id": 18,
+      "ja": "ゲーム中／緊張のテーマ",
+      "en": "During the game/Tension theme"
+    },
+    {
+      "id": 19,
+      "ja": "ゲーム中／急行のテーマ",
+      "en": "In-game/Express theme"
+    },
+    {
+      "id": 20,
+      "ja": "ゲーム中／ｖｓライダーのテーマ",
+      "en": "In-game/vs rider theme"
+    },
+    {
+      "id": 21,
+      "ja": "ゲーム中／ｖｓボスのテーマ",
+      "en": "In-game/vs boss theme"
+    },
+    {
+      "id": 22,
+      "ja": "ゲーム中／ｖｓカラスのテーマ",
+      "en": "During the game/vs crow theme"
+    },
+    {
+      "id": 23,
+      "ja": "リザルト",
+      "en": "Result"
+    },
+    {
+      "id": 24,
+      "ja": "コンティニュー",
+      "en": "Continue"
+    },
+    {
+      "id": 25,
+      "ja": "Go get 'em",
+      "en": "Go get 'em"
+    }
+  ]
+}

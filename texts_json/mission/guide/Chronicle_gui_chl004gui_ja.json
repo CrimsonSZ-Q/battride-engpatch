@@ -1,0 +1,61 @@
+{
+  "version": 538051347,
+  "unknown": 0,
+  "entries": [
+    {
+      "id": 0,
+      "ja": "森の中に潜む<COLOR=0xE60014FF>ホースオルフェノク</COLOR>を倒せ！",
+      "en": "Defeat the <COLOR=0xE60014FF> horse Orphnoch </COLOR> hiding\nin the forest!"
+    },
+    {
+      "id": 1,
+      "ja": "敵をすべて倒して先へ進め！",
+      "en": "Defeat all enemies and advance!"
+    },
+    {
+      "id": 2,
+      "ja": "マップを確認して先へ進め！",
+      "en": "Check the map and proceed!"
+    },
+    {
+      "id": 3,
+      "ja": "敵をすべて倒して先へ進め！",
+      "en": "Defeat all enemies and advance!"
+    },
+    {
+      "id": 4,
+      "ja": "マップを確認して先へ進め！",
+      "en": "Check the map and proceed!"
+    },
+    {
+      "id": 5,
+      "ja": "敵をすべて倒して先へ進め！",
+      "en": "Defeat all enemies and advance!"
+    },
+    {
+      "id": 6,
+      "ja": "マップを確認して先へ進め！",
+      "en": "Check the map and proceed!"
+    },
+    {
+      "id": 7,
+      "ja": "<COLOR=0xE60014FF>ホースオルフェノク</COLOR>を倒せ！",
+      "en": "Defeat <COLOR=0xE60014FF> Horse Orphnoch </COLOR>!"
+    },
+    {
+      "id": 8,
+      "ja": "<COLOR=0xE60014FF>メモリーポッド</COLOR>をすべて破壊しろ！",
+      "en": "Destroy all <COLOR=0xE60014FF> memory pods </COLOR>!"
+    },
+    {
+      "id": 9,
+      "ja": "姿を現した<COLOR=0xE60014FF>ホースオルフェノク</COLOR>のもとへ向かえ！",
+      "en": "Head to the <COLOR=0xE60014FF> horse Orphnoch </COLOR> that\nhas appeared!"
+    },
+    {
+      "id": 10,
+      "ja": "<COLOR=0xE60014FF>ホースオルフェノク</COLOR>を倒せ！",
+      "en": "Defeat <COLOR=0xE60014FF> Horse Orphnoch </COLOR>!"
+    }
+  ]
+}

@@ -1,0 +1,56 @@
+{
+  "version": 538051347,
+  "unknown": 0,
+  "entries": [
+    {
+      "id": 0,
+      "ja": "マップを確認して先へ進め！",
+      "en": "Check the map and proceed!"
+    },
+    {
+      "id": 1,
+      "ja": "敵をすべて倒して先へ進め！",
+      "en": "Defeat all enemies and advance!"
+    },
+    {
+      "id": 2,
+      "ja": "マップを確認して先へ進め！",
+      "en": "Check the map and proceed!"
+    },
+    {
+      "id": 3,
+      "ja": "敵をすべて倒して先へ進め！",
+      "en": "Defeat all enemies and advance!"
+    },
+    {
+      "id": 4,
+      "ja": "マップを確認して先へ進め！",
+      "en": "Check the map and proceed!"
+    },
+    {
+      "id": 5,
+      "ja": "敵をすべて倒して先へ進め！",
+      "en": "Defeat all enemies and advance!"
+    },
+    {
+      "id": 6,
+      "ja": "マップを確認して先へ進め！",
+      "en": "Check the map and proceed!"
+    },
+    {
+      "id": 7,
+      "ja": "<COLOR=0xE60014FF>クウガ</COLOR>を倒し、目覚めさせろ！",
+      "en": "Defeat <COLOR=0xE60014FF> Kuuga </COLOR> and wake up!"
+    },
+    {
+      "id": 8,
+      "ja": "<COLOR=0x6EDC00FF>アクセスポイント</COLOR>へ急げ！",
+      "en": "Hurry to <COLOR=0x6EDC00FF> access point </COLOR>!"
+    },
+    {
+      "id": 9,
+      "ja": "<COLOR=0xE60014FF>クウガ</COLOR>の記憶の世界は敵によって閉じられようとしている。\n\n記憶の扉が閉じきる前に、<COLOR=0x6EDC00FF>アクセスポイント</COLOR>から脱出しろ！",
+      "en": "<COLOR=0xE60014FF> Kuuga </COLOR>'s world of memories is about\nto be closed by the enemy.\n\nEscape from <COLOR=0x6EDC00FF> access point </COLOR> before\nthe door of memory closes!"
+    }
+  ]
+}

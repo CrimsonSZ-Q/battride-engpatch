@@ -1,0 +1,196 @@
+{
+  "version": 538051347,
+  "unknown": 0,
+  "entries": [
+    {
+      "id": 0,
+      "ja": "お前には口で言っても無駄なようだな…。\nいいだろう、相手になってやる。",
+      "en": "It seems like there's no point in\nsaying anything to you... Fine, I'll\nbe your opponent."
+    },
+    {
+      "id": 1,
+      "ja": "<COLOR=0xE60014FF>オーディン</COLOR>を倒し、\n<COLOR=0x6EDC00FF>優衣さん</COLOR>を取り戻しましょう！",
+      "en": "Defeat <COLOR=0xE60014FF> Odin </COLOR>,\n<COLOR=0x6EDC00FF> Yui Let's get </COLOR> back!"
+    },
+    {
+      "id": 2,
+      "ja": "04　作戦開始（汎用）",
+      "en": "04 Operation start (general purpose)"
+    },
+    {
+      "id": 3,
+      "ja": "<COLOR=0xE60014FF>オーディン</COLOR>を倒しましょう！",
+      "en": "<COLOR=0xE60014FF> Odin Let's defeat </COLOR>!"
+    },
+    {
+      "id": 4,
+      "ja": "<COLOR=0xE60014FF>オーディン</COLOR>は撤退したけれど、\n<COLOR=0xE60014FF>ミラーモンスター</COLOR>が大量に出現してしまったわ。",
+      "en": "<COLOR=0xE60014FF> Odin </COLOR> has withdrawn, but <COLOR=0xE60014FF> mirror\nmonster </COLOR> has appeared in large\nquantities."
+    },
+    {
+      "id": 5,
+      "ja": "こんなやつらが街に向かったりしたら…。",
+      "en": "If these guys were to head into\ntown..."
+    },
+    {
+      "id": 6,
+      "ja": "<COLOR=0xE60014FF>ミラーモンスター</COLOR>を倒しましょう。",
+      "en": "Defeat the <COLOR=0xE60014FF> mirror monster </COLOR>."
+    },
+    {
+      "id": 7,
+      "ja": "00　戦況変化（汎用）",
+      "en": "00 Battle situation change (general\npurpose)"
+    },
+    {
+      "id": 8,
+      "ja": "<COLOR=0xE60014FF>オーディン</COLOR>は撤退したけれど、\n<COLOR=0xE60014FF>ミラーモンスター</COLOR>が大量に出現してしまったわ。",
+      "en": "<COLOR=0xE60014FF> Odin </COLOR> has withdrawn, but <COLOR=0xE60014FF> mirror\nmonster </COLOR> has appeared in large\nquantities."
+    },
+    {
+      "id": 9,
+      "ja": "このままでは街に溢れかえってしまうわ。\n<COLOR=0xE60014FF>ミラーモンスター</COLOR>を倒しましょう。",
+      "en": "If things continue like this, the\ncity will be overflowing. Defeat the\n<COLOR=0xE60014FF> mirror monster </COLOR>."
+    },
+    {
+      "id": 10,
+      "ja": "周囲の<COLOR=0xE60014FF>ミラーモンスター</COLOR>を倒しましょう！",
+      "en": "Defeat the surrounding <COLOR=0xE60014FF> mirror\nmonster </COLOR>!"
+    },
+    {
+      "id": 11,
+      "ja": "っしゃ、ここはもう大丈夫だな。",
+      "en": "Well, it's okay here now."
+    },
+    {
+      "id": 12,
+      "ja": "何者かによって、別のエリアの\n<COLOR=0xE60014FF>ミラーモンスター</COLOR>が倒されたみたい…。",
+      "en": "someone in another area <COLOR=0xE60014FF> mirror\nmonster </COLOR> seems to have been\ndefeated..."
+    },
+    {
+      "id": 13,
+      "ja": "俺の他にもモンスターと戦ってるやつがいるのか？\nいったいだれが…？",
+      "en": "Is there anyone else fighting\nmonsters besides me? Who the hell is\nthat...?"
+    },
+    {
+      "id": 14,
+      "ja": "次のエリアに向かいましょう。",
+      "en": "Let's head to the next area."
+    },
+    {
+      "id": 15,
+      "ja": "何者かによって、別のエリアの\n<COLOR=0xE60014FF>ミラーモンスター</COLOR>が倒されたみたい…。",
+      "en": "someone in another area <COLOR=0xE60014FF> mirror\nmonster </COLOR> seems to have been\ndefeated..."
+    },
+    {
+      "id": 16,
+      "ja": "次のエリアに向かいましょう。",
+      "en": "Let's head to the next area."
+    },
+    {
+      "id": 17,
+      "ja": "これで全てのエリアの\n<COLOR=0xE60014FF>ミラーモンスター</COLOR>を倒したかしら。",
+      "en": "Now all areas\n<COLOR=0xE60014FF> Mirror Monster Did you defeat </COLOR>?"
+    },
+    {
+      "id": 18,
+      "ja": "これで終わりなのか？",
+      "en": "Is this the end?"
+    },
+    {
+      "id": 19,
+      "ja": "これで全てのエリアの\n<COLOR=0xE60014FF>ミラーモンスター</COLOR>を倒したかしら。",
+      "en": "Now all areas\n<COLOR=0xE60014FF> Mirror Monster Did you defeat </COLOR>?"
+    },
+    {
+      "id": 20,
+      "ja": "新たな敵が出現したわ！",
+      "en": "A new enemy has appeared!"
+    },
+    {
+      "id": 21,
+      "ja": "今度こそあいつ…、なのか？",
+      "en": "This time it's him...?"
+    },
+    {
+      "id": 22,
+      "ja": "行ってみましょう！",
+      "en": "Let's go!"
+    },
+    {
+      "id": 23,
+      "ja": "新たな敵が出現したわ！\n行ってみましょう！",
+      "en": "A new enemy has appeared!\nLet's go!"
+    },
+    {
+      "id": 24,
+      "ja": "<COLOR=0x78A0FAFF>蓮</COLOR>…。",
+      "en": "<COLOR=0x78A0FAFF> Lotus </COLOR>…."
+    },
+    {
+      "id": 25,
+      "ja": "今は話してる場合じゃない。闘いに集中しろ。",
+      "en": "Now is not the time to talk.\nConcentrate on the fight."
+    },
+    {
+      "id": 26,
+      "ja": "<COLOR=0x78A0FAFF>ナイト</COLOR>と協力して\n<COLOR=0xE60014FF>オーディン</COLOR>を倒しましょう！",
+      "en": "<COLOR=0x78A0FAFF> Night In cooperation with </COLOR>\nDefeat <COLOR=0xE60014FF> Odin </COLOR>!"
+    },
+    {
+      "id": 27,
+      "ja": "戦え！私と戦え！",
+      "en": "Fight! Fight me!"
+    },
+    {
+      "id": 28,
+      "ja": "邪魔はするなよ。",
+      "en": "Don't get in my way."
+    },
+    {
+      "id": 29,
+      "ja": "03　作戦終盤（汎用）",
+      "en": "03 Final stage of the operation\n(general purpose)"
+    },
+    {
+      "id": 30,
+      "ja": "<COLOR=0x78A0FAFF>ナイト</COLOR>と協力して\n<COLOR=0xE60014FF>オーディン</COLOR>を倒しましょう！",
+      "en": "<COLOR=0x78A0FAFF> Night In cooperation with </COLOR>\nDefeat <COLOR=0xE60014FF> Odin </COLOR>!"
+    },
+    {
+      "id": 31,
+      "ja": "なにっ！？",
+      "en": "What! ?"
+    },
+    {
+      "id": 32,
+      "ja": "<COLOR=0x78A0FAFF>ナイト</COLOR>から奪ったトリックベントで\n分身を生み出しているんだわ。気をつけて！",
+      "en": "<COLOR=0x78A0FAFF> Knight With the trick bent taken\nfrom </COLOR> I'm creating an alter ego. be\ncareful!"
+    },
+    {
+      "id": 33,
+      "ja": "これが運命なら、必ずもう一度！",
+      "en": "If this is fate, I'll definitely do\nit again!"
+    },
+    {
+      "id": 34,
+      "ja": "<COLOR=0x78A0FAFF>ナイト</COLOR>は戻ったみたいね。",
+      "en": "<COLOR=0x78A0FAFF> Night It looks like </COLOR> is back."
+    },
+    {
+      "id": 35,
+      "ja": "っしゃ、ここはもう大丈夫だな。",
+      "en": "Well, it's okay here now."
+    },
+    {
+      "id": 36,
+      "ja": "何者かによって、別のエリアの\n<COLOR=0xE60014FF>ミラーモンスター</COLOR>が倒されたみたい…。",
+      "en": "someone in another area <COLOR=0xE60014FF> mirror\nmonster </COLOR> seems to have been\ndefeated..."
+    },
+    {
+      "id": 37,
+      "ja": "次のエリアに向かいましょう。",
+      "en": "Let's head to the next area."
+    }
+  ]
+}

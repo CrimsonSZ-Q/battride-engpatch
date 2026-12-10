@@ -1,0 +1,216 @@
+{
+  "version": 538051347,
+  "unknown": 0,
+  "entries": [
+    {
+      "id": 0,
+      "ja": "ここは…、どこだ…？",
+      "en": "Where is this...?"
+    },
+    {
+      "id": 1,
+      "ja": "思い出して、あなたが何者なのか…。",
+      "en": "Remember who you are..."
+    },
+    {
+      "id": 2,
+      "ja": "俺が何者かだって…？",
+      "en": "Who am I?"
+    },
+    {
+      "id": 3,
+      "ja": "そう、あなたの名は、『ウィザード』",
+      "en": "Yes, your name is \"Wizard\""
+    },
+    {
+      "id": 4,
+      "ja": "そうだ…、俺の名は『ウィザード』",
+      "en": "That's right...my name is \"Wizard\""
+    },
+    {
+      "id": 5,
+      "ja": "Ｗもオーズもフォーゼも倒れた。",
+      "en": "W, Oars, and Fourze all fell."
+    },
+    {
+      "id": 6,
+      "ja": "こいつらは…！！",
+      "en": "These guys...! !"
+    },
+    {
+      "id": 7,
+      "ja": "俺の倒すべき敵！！",
+      "en": "The enemy I must defeat! !"
+    },
+    {
+      "id": 8,
+      "ja": "…これでは埒があかない。",
+      "en": "...This is not fair."
+    },
+    {
+      "id": 9,
+      "ja": "一度引いて、作戦を立て直すぞ！",
+      "en": "Let's back off and revise our\nstrategy!"
+    },
+    {
+      "id": 10,
+      "ja": "やるじゃないか、ウィザード。だが、お前の旅はここで終わる！",
+      "en": "Let's do it, Wizard. But your\njourney ends here!"
+    },
+    {
+      "id": 11,
+      "ja": "ダメ！　彼らは、あなたの戦うべき敵じゃない！",
+      "en": "No! They are not your enemies to\nfight!"
+    },
+    {
+      "id": 12,
+      "ja": "思い出して、あなた達のもう一つの名前を…！！",
+      "en": "Remember your other names...! !"
+    },
+    {
+      "id": 13,
+      "ja": "俺達の…、もう一つの名前？",
+      "en": "Our... another name?"
+    },
+    {
+      "id": 14,
+      "ja": "そうだ…、俺達は…！！",
+      "en": "That's right...we are...! !"
+    },
+    {
+      "id": 15,
+      "ja": "『仮面ライダー』！！！",
+      "en": "\"Kamen Rider\"! ! !"
+    },
+    {
+      "id": 16,
+      "ja": "あとは、ウィザード…、お前だけだ。",
+      "en": "All that's left now, Wizard... is\nyou."
+    },
+    {
+      "id": 17,
+      "ja": "はっ！",
+      "en": "Ha!"
+    },
+    {
+      "id": 18,
+      "ja": "フン！",
+      "en": "Hmph!"
+    },
+    {
+      "id": 19,
+      "ja": "シャアッ！",
+      "en": "Shhh!"
+    },
+    {
+      "id": 20,
+      "ja": "ふん！",
+      "en": "Hmph!"
+    },
+    {
+      "id": 21,
+      "ja": "はあ！",
+      "en": "Ha!"
+    },
+    {
+      "id": 22,
+      "ja": "やっ！",
+      "en": "Yay!"
+    },
+    {
+      "id": 23,
+      "ja": "俺一人で十分だ。",
+      "en": "It's enough for me alone."
+    },
+    {
+      "id": 24,
+      "ja": "俺、参上！",
+      "en": "I'm here!"
+    },
+    {
+      "id": 25,
+      "ja": "たっ！",
+      "en": "Tat!"
+    },
+    {
+      "id": 26,
+      "ja": "はっ！",
+      "en": "Ha!"
+    },
+    {
+      "id": 27,
+      "ja": "はあああ！",
+      "en": "Haaaaaaaa!"
+    },
+    {
+      "id": 28,
+      "ja": "うらあああ！",
+      "en": "Uraaaaaaa!"
+    },
+    {
+      "id": 29,
+      "ja": "たあ！！",
+      "en": "Taa! !"
+    },
+    {
+      "id": 30,
+      "ja": "ぐっ！",
+      "en": "Argh!"
+    },
+    {
+      "id": 31,
+      "ja": "くっ！",
+      "en": "Damn it!"
+    },
+    {
+      "id": 32,
+      "ja": "みせてやるぜ。俺の必殺技！",
+      "en": "I'll show you. My special move!"
+    },
+    {
+      "id": 33,
+      "ja": "俺の必殺技…パート２！",
+      "en": "My special move...part 2!"
+    },
+    {
+      "id": 34,
+      "ja": "まだだ！",
+      "en": "Not yet!"
+    },
+    {
+      "id": 35,
+      "ja": "いくぜ！",
+      "en": "Let's go!"
+    },
+    {
+      "id": 36,
+      "ja": "はあっ！！",
+      "en": "Haa! !"
+    },
+    {
+      "id": 37,
+      "ja": "ふん！",
+      "en": "Hmph!"
+    },
+    {
+      "id": 38,
+      "ja": "たあ！",
+      "en": "Taa!"
+    },
+    {
+      "id": 39,
+      "ja": "ハァ！",
+      "en": "Ha!"
+    },
+    {
+      "id": 40,
+      "ja": "ふん！",
+      "en": "Hmph!"
+    },
+    {
+      "id": 41,
+      "ja": "くっ！",
+      "en": "Damn it!"
+    }
+  ]
+}

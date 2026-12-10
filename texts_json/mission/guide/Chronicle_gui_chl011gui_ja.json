@@ -1,0 +1,41 @@
+{
+  "version": 538051347,
+  "unknown": 0,
+  "entries": [
+    {
+      "id": 0,
+      "ja": "<COLOR=0xE60014FF>ディケイド激情態</COLOR>を倒せ！",
+      "en": "<COLOR=0xE60014FF> Defeat the passionate </COLOR>!"
+    },
+    {
+      "id": 1,
+      "ja": "<COLOR=0xE60014FF>ムネモシュネ</COLOR>の羽が展開している間は、\nバリアが発生しており、攻撃が通じない。\n\n目の前の敵を倒し<COLOR=0x6EDC00FF>チャンス</COLOR>を窺え！",
+      "en": "<COLOR=0xE60014FF> Mnemosyne While </COLOR>'s wings are\nunfolding, A barrier has been\ncreated and attacks cannot be made.\n\nDefeat the enemy in front of you and\nsee the <COLOR=0x6EDC00FF> chance </COLOR>!"
+    },
+    {
+      "id": 2,
+      "ja": "<COLOR=0xE60014FF>スカル</COLOR>を倒せ！",
+      "en": "Defeat <COLOR=0xE60014FF> Skull </COLOR>!"
+    },
+    {
+      "id": 3,
+      "ja": "<COLOR=0xE60014FF>ムネモシュネ</COLOR>を破壊しろ！",
+      "en": "Destroy <COLOR=0xE60014FF> Mnemosyne </COLOR>!"
+    },
+    {
+      "id": 4,
+      "ja": "<COLOR=0xE60014FF>ＮＥＷ電王</COLOR>を倒せ！",
+      "en": "<COLOR=0xE60014FF>NEW Defeat Den-O </COLOR>!"
+    },
+    {
+      "id": 5,
+      "ja": "<COLOR=0xE60014FF>エターナル</COLOR>を倒せ！",
+      "en": "Defeat <COLOR=0xE60014FF> Eternal </COLOR>!"
+    },
+    {
+      "id": 6,
+      "ja": "<COLOR=0xE60014FF>ディケイド激情態</COLOR>を倒せ！",
+      "en": "<COLOR=0xE60014FF> Defeat the passionate </COLOR>!"
+    }
+  ]
+}

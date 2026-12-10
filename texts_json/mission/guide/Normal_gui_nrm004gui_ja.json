@@ -1,0 +1,51 @@
+{
+  "version": 538051347,
+  "unknown": 0,
+  "entries": [
+    {
+      "id": 0,
+      "ja": "マップを確認して先へ進め！",
+      "en": "Check the map and proceed!"
+    },
+    {
+      "id": 1,
+      "ja": "敵をすべて倒して先へ進め！",
+      "en": "Defeat all enemies and advance!"
+    },
+    {
+      "id": 2,
+      "ja": "<COLOR=0xE60014FF>メモリーポッド</COLOR>をすべて破壊しろ！",
+      "en": "Destroy all <COLOR=0xE60014FF> memory pods </COLOR>!"
+    },
+    {
+      "id": 3,
+      "ja": "マップを確認して先へ進め！",
+      "en": "Check the map and proceed!"
+    },
+    {
+      "id": 4,
+      "ja": "<COLOR=0xE60014FF>アルビノレオイマジン</COLOR>を倒せ！",
+      "en": "Defeat <COLOR=0xE60014FF> Albino Leo Imagine </COLOR>!"
+    },
+    {
+      "id": 5,
+      "ja": "敵をすべて倒して先へ進め！",
+      "en": "Defeat all enemies and advance!"
+    },
+    {
+      "id": 6,
+      "ja": "<COLOR=0xE60014FF>フェニックス</COLOR>を倒せ！",
+      "en": "Defeat <COLOR=0xE60014FF> Phoenix </COLOR>!"
+    },
+    {
+      "id": 7,
+      "ja": "<COLOR=0xE60014FF>ビースト</COLOR>は勘違いしている！\n\n<COLOR=0xE60014FF>ビースト</COLOR>を倒し、誤解を解け！",
+      "en": "<COLOR=0xE60014FF> Beast </COLOR> is mistaken!\n\nDefeat the <COLOR=0xE60014FF> beast </COLOR> and clear up the\nmisunderstanding!"
+    },
+    {
+      "id": 8,
+      "ja": "<COLOR=0xE60014FF>ビースト</COLOR>を倒し、正気に戻せ！",
+      "en": "Defeat the <COLOR=0xE60014FF> beast </COLOR> and restore it to\nsanity!"
+    }
+  ]
+}

@@ -1,0 +1,461 @@
+{
+  "version": 538051347,
+  "unknown": 0,
+  "entries": [
+    {
+      "id": 0,
+      "ja": "今日はフィギュアが安いぜ。\n当然、俺のは買うよな！？",
+      "en": "Figures are cheap today!\nNaturally, you're buying\nmine, right?!"
+    },
+    {
+      "id": 1,
+      "ja": "モモタロス台詞２",
+      "en": "Momotaros Line 2"
+    },
+    {
+      "id": 2,
+      "ja": "モモタロス台詞３",
+      "en": "Momotaros Line 3"
+    },
+    {
+      "id": 3,
+      "ja": "モモタロス台詞４",
+      "en": "Momotaros Line 4"
+    },
+    {
+      "id": 4,
+      "ja": "モモタロス台詞５",
+      "en": "Momotaros Line 5"
+    },
+    {
+      "id": 5,
+      "ja": "モモタロス台詞６",
+      "en": "Momotaros Line 6"
+    },
+    {
+      "id": 6,
+      "ja": "モモタロス台詞７",
+      "en": "Momotaros Line 7"
+    },
+    {
+      "id": 7,
+      "ja": "モモタロス台詞８",
+      "en": "Momotaros Line 8"
+    },
+    {
+      "id": 8,
+      "ja": "モモタロス台詞９",
+      "en": "Momotaros Line 9"
+    },
+    {
+      "id": 9,
+      "ja": "モモタロス台詞１０",
+      "en": "Momotaros Line 10"
+    },
+    {
+      "id": 10,
+      "ja": "今日は、ボイスとＢＧＭが２０％ＯＦＦ！\n損させないよ。",
+      "en": "Today, Voices and BGMs are\n20% OFF! You won't regret\nit."
+    },
+    {
+      "id": 11,
+      "ja": "ウラタロス台詞２",
+      "en": "Urataros Line 2"
+    },
+    {
+      "id": 12,
+      "ja": "ウラタロス台詞３",
+      "en": "Urataros Line 3"
+    },
+    {
+      "id": 13,
+      "ja": "ウラタロス台詞４",
+      "en": "Urataros Line 4"
+    },
+    {
+      "id": 14,
+      "ja": "ウラタロス台詞５",
+      "en": "Urataros Line 5"
+    },
+    {
+      "id": 15,
+      "ja": "ウラタロス台詞６",
+      "en": "Urataros Line 6"
+    },
+    {
+      "id": 16,
+      "ja": "ウラタロス台詞７",
+      "en": "Urataros Line 7"
+    },
+    {
+      "id": 17,
+      "ja": "ウラタロス台詞８",
+      "en": "Urataros Line 8"
+    },
+    {
+      "id": 18,
+      "ja": "ウラタロス台詞９",
+      "en": "Urataros Line 9"
+    },
+    {
+      "id": 19,
+      "ja": "ウラタロス台詞１０",
+      "en": "Urataros Line 10"
+    },
+    {
+      "id": 20,
+      "ja": "すまんなー。\n今日は通常営業や。\nボーナスなしや。",
+      "en": "Sorry 'bout that~\nToday is regular business.\nNo bonus today."
+    },
+    {
+      "id": 21,
+      "ja": "キンタロス台詞２",
+      "en": "Kintaros Line 2"
+    },
+    {
+      "id": 22,
+      "ja": "キンタロス台詞３",
+      "en": "Kintaros Line 3"
+    },
+    {
+      "id": 23,
+      "ja": "キンタロス台詞４",
+      "en": "Kintaros Line 4"
+    },
+    {
+      "id": 24,
+      "ja": "キンタロス台詞５",
+      "en": "Kintaros Line 5"
+    },
+    {
+      "id": 25,
+      "ja": "キンタロス台詞６",
+      "en": "Kintaros Line 6"
+    },
+    {
+      "id": 26,
+      "ja": "キンタロス台詞７",
+      "en": "Kintaros Line 7"
+    },
+    {
+      "id": 27,
+      "ja": "キンタロス台詞８",
+      "en": "Kintaros Line 8"
+    },
+    {
+      "id": 28,
+      "ja": "キンタロス台詞９",
+      "en": "Kintaros Line 9"
+    },
+    {
+      "id": 29,
+      "ja": "キンタロス台詞１０",
+      "en": "Kintaros Line 10"
+    },
+    {
+      "id": 30,
+      "ja": "今日は、全品２０％ＯＦＦ！\nすごいでしょ！！",
+      "en": "Today, all items are 20%\nOFF! Pretty awesome, right?!"
+    },
+    {
+      "id": 31,
+      "ja": "リュウタロス台詞２",
+      "en": "Ryutaros Line 2"
+    },
+    {
+      "id": 32,
+      "ja": "リュウタロス台詞３",
+      "en": "Ryutaros Line 3"
+    },
+    {
+      "id": 33,
+      "ja": "リュウタロス台詞４",
+      "en": "Ryutaros Line 4"
+    },
+    {
+      "id": 34,
+      "ja": "リュウタロス台詞５",
+      "en": "Ryutaros Line 5"
+    },
+    {
+      "id": 35,
+      "ja": "リュウタロス台詞６",
+      "en": "Ryutaros Line 6"
+    },
+    {
+      "id": 36,
+      "ja": "リュウタロス台詞７",
+      "en": "Ryutaros Line 7"
+    },
+    {
+      "id": 37,
+      "ja": "リュウタロス台詞８",
+      "en": "Ryutaros Line 8"
+    },
+    {
+      "id": 38,
+      "ja": "リュウタロス台詞９",
+      "en": "Ryutaros Line 9"
+    },
+    {
+      "id": 39,
+      "ja": "リュウタロス台詞１０",
+      "en": "Ryutaros Line 10"
+    },
+    {
+      "id": 40,
+      "ja": "今日はフィギュアが大安売りだと。\n映司のでも買ってけ。",
+      "en": "They say figures are having\na clearance sale today. Go\nbuy Eiji's or something."
+    },
+    {
+      "id": 41,
+      "ja": "ポイント足りてねーぞ！　ったく！\n出直してこい！",
+      "en": "You don't have enough\npoints! Geez! Come back when\nyou have enough!"
+    },
+    {
+      "id": 42,
+      "ja": "アンク台詞３",
+      "en": "Ankh Line 3"
+    },
+    {
+      "id": 43,
+      "ja": "アンク台詞４",
+      "en": "Ankh Line 4"
+    },
+    {
+      "id": 44,
+      "ja": "アンク台詞５",
+      "en": "Ankh Line 5"
+    },
+    {
+      "id": 45,
+      "ja": "アンク台詞６",
+      "en": "Ankh Line 6"
+    },
+    {
+      "id": 46,
+      "ja": "アンク台詞７",
+      "en": "Ankh Line 7"
+    },
+    {
+      "id": 47,
+      "ja": "アンク台詞８",
+      "en": "Ankh Line 8"
+    },
+    {
+      "id": 48,
+      "ja": "アンク台詞９",
+      "en": "Ankh Line 9"
+    },
+    {
+      "id": 49,
+      "ja": "アンク台詞１０",
+      "en": "Ankh Line 10"
+    },
+    {
+      "id": 50,
+      "ja": "タイトル画面で再生されるＢＧＭです。",
+      "en": "BGM played on the Title\nScreen."
+    },
+    {
+      "id": 51,
+      "ja": "メインメニューで再生されるＢＧＭです。",
+      "en": "BGM played on the Main Menu."
+    },
+    {
+      "id": 52,
+      "ja": "ライダーロードで再生されるＢＧＭです。",
+      "en": "BGM played in Rider Road."
+    },
+    {
+      "id": 53,
+      "ja": "ギャラリーで再生されるＢＧＭです。",
+      "en": "BGM played in the Gallery."
+    },
+    {
+      "id": 54,
+      "ja": "会話中／戦いのテーマです。",
+      "en": "Dialogue / Battle theme."
+    },
+    {
+      "id": 55,
+      "ja": "会話中／不安のテーマです。",
+      "en": "Dialogue / Unease theme."
+    },
+    {
+      "id": 56,
+      "ja": "会話中／強襲のテーマです。",
+      "en": "Dialogue / Assault theme."
+    },
+    {
+      "id": 57,
+      "ja": "会話中／緊急のテーマです。",
+      "en": "Dialogue / Emergency theme."
+    },
+    {
+      "id": 58,
+      "ja": "エンディングで再生されるＢＧＭです。",
+      "en": "BGM played during the\nEnding."
+    },
+    {
+      "id": 59,
+      "ja": "採石場のテーマです。",
+      "en": "Quarry theme."
+    },
+    {
+      "id": 60,
+      "ja": "街のテーマです。",
+      "en": "City theme."
+    },
+    {
+      "id": 61,
+      "ja": "廃倉庫のテーマです。",
+      "en": "Abandoned Warehouse theme."
+    },
+    {
+      "id": 62,
+      "ja": "森のテーマです。",
+      "en": "Forest theme."
+    },
+    {
+      "id": 63,
+      "ja": "雪原のテーマです。",
+      "en": "Snowfield theme."
+    },
+    {
+      "id": 64,
+      "ja": "学校のテーマです。",
+      "en": "School theme."
+    },
+    {
+      "id": 65,
+      "ja": "外郭放水路のテーマです。",
+      "en": "Underground Discharge\nChannel theme."
+    },
+    {
+      "id": 66,
+      "ja": "ゲーム中／緊急のテーマです。",
+      "en": "In-game / Emergency theme."
+    },
+    {
+      "id": 67,
+      "ja": "ゲーム中／不安のテーマです。",
+      "en": "In-game / Unease theme."
+    },
+    {
+      "id": 68,
+      "ja": "ゲーム中／緊張のテーマです。",
+      "en": "In-game / Tension theme."
+    },
+    {
+      "id": 69,
+      "ja": "ゲーム中／急行のテーマです。",
+      "en": "In-game / Rush theme."
+    },
+    {
+      "id": 70,
+      "ja": "ゲーム中／ｖｓライダーのテーマです。",
+      "en": "In-game / vs Rider theme."
+    },
+    {
+      "id": 71,
+      "ja": "ゲーム中／ｖｓボスのテーマです。",
+      "en": "In-game / vs Boss theme."
+    },
+    {
+      "id": 72,
+      "ja": "ゲーム中／ｖｓカラスのテーマです。",
+      "en": "In-game / vs Crow theme."
+    },
+    {
+      "id": 73,
+      "ja": "リザルト画面で再生されるＢＧＭです。",
+      "en": "BGM played on the Result\nScreen."
+    },
+    {
+      "id": 74,
+      "ja": "コンティニュー画面で再生されるＢＧＭです。",
+      "en": "BGM played on the Continue\nScreen."
+    },
+    {
+      "id": 75,
+      "ja": "仮面ライダー バトライド・ウォーの\nテーマソングです。",
+      "en": "Kamen Rider: Battride War\ntheme song."
+    },
+    {
+      "id": 76,
+      "ja": "仮面ライダークウガ シリーズに登場する\nキャラクターのボイスです。",
+      "en": "Character voices from the\nKamen Rider Kuuga series."
+    },
+    {
+      "id": 77,
+      "ja": "仮面ライダーアギト シリーズに登場する\nキャラクターのボイスです。",
+      "en": "Character voices from the\nKamen Rider Agito series."
+    },
+    {
+      "id": 78,
+      "ja": "仮面ライダー龍騎 シリーズに登場する\nキャラクターのボイスです。",
+      "en": "Character voices from the\nKamen Rider Ryuki series."
+    },
+    {
+      "id": 79,
+      "ja": "仮面ライダー５５５ シリーズに登場する\nキャラクターのボイスです。",
+      "en": "Character voices from the\nKamen Rider 555 series."
+    },
+    {
+      "id": 80,
+      "ja": "仮面ライダー剣 シリーズに登場する\nキャラクターのボイスです。",
+      "en": "Character voices from the\nKamen Rider Blade series."
+    },
+    {
+      "id": 81,
+      "ja": "仮面ライダー響鬼 シリーズに登場する\nキャラクターのボイスです。",
+      "en": "Character voices from the\nKamen Rider Hibiki series."
+    },
+    {
+      "id": 82,
+      "ja": "仮面ライダーカブト シリーズに登場する\nキャラクターのボイスです。",
+      "en": "Character voices from the\nKamen Rider Kabuto series."
+    },
+    {
+      "id": 83,
+      "ja": "仮面ライダー電王 シリーズに登場する\nキャラクターのボイスです。",
+      "en": "Character voices from the\nKamen Rider Den-O series."
+    },
+    {
+      "id": 84,
+      "ja": "仮面ライダーキバ シリーズに登場する\nキャラクターのボイスです。",
+      "en": "Character voices from the\nKamen Rider Kiva series."
+    },
+    {
+      "id": 85,
+      "ja": "仮面ライダーディケイド シリーズに登場する\nキャラクターのボイスです。",
+      "en": "Character voices from the\nKamen Rider Decade series."
+    },
+    {
+      "id": 86,
+      "ja": "仮面ライダーＷ シリーズに登場する\nキャラクターのボイスです。",
+      "en": "Character voices from the\nKamen Rider W series."
+    },
+    {
+      "id": 87,
+      "ja": "仮面ライダーオーズ シリーズに登場する\nキャラクターのボイスです。",
+      "en": "Character voices from the\nKamen Rider OOO series."
+    },
+    {
+      "id": 88,
+      "ja": "仮面ライダーフォーゼ シリーズに登場する\nキャラクターのボイスです。",
+      "en": "Character voices from the\nKamen Rider Fourze series."
+    },
+    {
+      "id": 89,
+      "ja": "仮面ライダーウィザード シリーズに登場する\nキャラクターのボイスです。",
+      "en": "Character voices from the\nKamen Rider Wizard series."
+    },
+    {
+      "id": 90,
+      "ja": "カナリア、カラスのボイスです。",
+      "en": "Voices of Canaria and Crow."
+    }
+  ]
+}

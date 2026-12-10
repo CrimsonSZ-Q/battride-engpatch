@@ -1,0 +1,36 @@
+{
+  "version": 538051347,
+  "unknown": 0,
+  "entries": [
+    {
+      "id": 0,
+      "ja": "今の<COLOR=0x78A0FAFF>クウガ</COLOR>では<COLOR=0xE60014FF>ン・ダグバ・ゼバ</COLOR>を倒せない。\n<COLOR=0xE60014FF>ン・ダグバ・ゼバ</COLOR>の攻撃に耐え、\n戦いながら倒す方法を探れ！",
+      "en": "The current <COLOR=0x78A0FAFF> Kuuga </COLOR> cannot defeat <COLOR=0xE60014FF>,\nDagba, and Zeba </COLOR>. Withstood the\nattacks of <COLOR=0xE60014FF>'n Dagba Zeba </COLOR>, Find a\nway to defeat them while fighting!"
+    },
+    {
+      "id": 1,
+      "ja": "戦いながら<COLOR=0xE60014FF>ン・ダグバ・ゼバ</COLOR>を倒す方法を探せ！",
+      "en": "Find a way to defeat <COLOR=0xE60014FF>'n Dagba Zeba </COLOR>\nwhile fighting!"
+    },
+    {
+      "id": 2,
+      "ja": "究極の力を持つ者となれたことで、\n<COLOR=0x78A0FAFF>クウガ</COLOR>の攻撃が<COLOR=0xE60014FF>ン・ダグバ・ゼバ</COLOR>に通じるようになった。\n\n<COLOR=0x78A0FAFF>クウガ</COLOR>の力で<COLOR=0xE60014FF>ン・ダグバ・ゼバ</COLOR>を倒せ！",
+      "en": "By becoming a person with ultimate\npower, <COLOR=0x78A0FAFF> Kuuga </COLOR>'s attacks now connect\nto <COLOR=0xE60014FF>, Dagba, and Zeba </COLOR>.\n\nDefeat <COLOR=0xE60014FF>, Dagba, and Zeba </COLOR> with the\npower of <COLOR=0x78A0FAFF> Kuuga </COLOR>!"
+    },
+    {
+      "id": 3,
+      "ja": "<COLOR=0xE60014FF>ン・ダグバ・ゼバ</COLOR>を倒せ！",
+      "en": "Defeat <COLOR=0xE60014FF>'n Dagba Zeba </COLOR>!"
+    },
+    {
+      "id": 4,
+      "ja": "<COLOR=0xE60014FF>ン・ダグバ・ゼバ</COLOR>を倒せ！",
+      "en": "Defeat <COLOR=0xE60014FF>'n Dagba Zeba </COLOR>!"
+    },
+    {
+      "id": 5,
+      "ja": "<COLOR=0xE60014FF>ン・ダグバ・ゼバ</COLOR>を倒せ！",
+      "en": "Defeat <COLOR=0xE60014FF>'n Dagba Zeba </COLOR>!"
+    }
+  ]
+}

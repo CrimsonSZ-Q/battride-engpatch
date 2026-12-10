@@ -1,0 +1,51 @@
+{
+  "version": 538051347,
+  "unknown": 0,
+  "entries": [
+    {
+      "id": 0,
+      "ja": "<COLOR=0x6EDC00FF>アクセスポイント</COLOR>へ急げ！",
+      "en": "Hurry to <COLOR=0x6EDC00FF> access point </COLOR>!"
+    },
+    {
+      "id": 1,
+      "ja": "<COLOR=0xE60014FF>龍騎</COLOR>の記憶の世界には到達したが、\n記憶の扉は閉まりかけている。\n\n記憶の扉が閉じきる前に、<COLOR=0x6EDC00FF>アクセスポイント</COLOR>へ急げ！",
+      "en": "<COLOR=0xE60014FF> Ryuki I have reached the world of\n</COLOR>'s memories, but The door of memory\nis closing.\n\nHurry to <COLOR=0x6EDC00FF> access point </COLOR> before the\ndoor of memory closes!"
+    },
+    {
+      "id": 2,
+      "ja": "マップを確認して先へ進め！",
+      "en": "Check the map and proceed!"
+    },
+    {
+      "id": 3,
+      "ja": "敵をすべて倒して先へ進め！",
+      "en": "Defeat all enemies and advance!"
+    },
+    {
+      "id": 4,
+      "ja": "<COLOR=0xE60014FF>メモリーポッド</COLOR>をすべて破壊しろ！",
+      "en": "Destroy all <COLOR=0xE60014FF> memory pods </COLOR>!"
+    },
+    {
+      "id": 5,
+      "ja": "<COLOR=0xE60014FF>ナイト</COLOR>を倒せ！",
+      "en": "<COLOR=0xE60014FF> Knight Defeat </COLOR>!"
+    },
+    {
+      "id": 6,
+      "ja": "マップを確認して先へ進め！",
+      "en": "Check the map and proceed!"
+    },
+    {
+      "id": 7,
+      "ja": "敵をすべて倒せ！",
+      "en": "Defeat all enemies!"
+    },
+    {
+      "id": 8,
+      "ja": "<COLOR=0xE60014FF>龍騎</COLOR>を倒し、目覚めさせろ！",
+      "en": "Defeat <COLOR=0xE60014FF> Ryuki </COLOR> and wake him up!"
+    }
+  ]
+}

@@ -1,0 +1,1241 @@
+{
+  "version": 538051347,
+  "unknown": 0,
+  "entries": [
+    {
+      "id": 0,
+      "ja": "で遊べるようになりました。",
+      "en": "Is Now Unlocked To Play."
+    },
+    {
+      "id": 1,
+      "ja": "に挑戦できるようになりました。\nメインメニューの「ライダーロード」から挑戦できます。",
+      "en": "is now available to challenge. You can\naccess it from 'Rider Road' in the Main\nMenu."
+    },
+    {
+      "id": 2,
+      "ja": "「",
+      "en": "Acquired \""
+    },
+    {
+      "id": 3,
+      "ja": "」を獲得しました！",
+      "en": "\"!"
+    },
+    {
+      "id": 4,
+      "ja": "ショップに「",
+      "en": "In the Shop, \""
+    },
+    {
+      "id": 5,
+      "ja": "」が入荷しました！",
+      "en": "\" Is Now In Stock!"
+    },
+    {
+      "id": 6,
+      "ja": "ショップに新商品が追加されました！",
+      "en": "New items added to the Shop!"
+    },
+    {
+      "id": 7,
+      "ja": "を獲得しました。",
+      "en": "Acquired."
+    },
+    {
+      "id": 8,
+      "ja": "獲得済みのフィギュアの為、\nショップポイントを",
+      "en": "Since this figure is already acquired,\nobtained "
+    },
+    {
+      "id": 9,
+      "ja": "P獲得しました！",
+      "en": " Shop Points!"
+    },
+    {
+      "id": 10,
+      "ja": "難易度「VERY HARD」が追加されました！",
+      "en": "Difficulty 'VERY HARD' has been added!"
+    },
+    {
+      "id": 11,
+      "ja": "予備",
+      "en": "Reserve"
+    },
+    {
+      "id": 12,
+      "ja": "予備",
+      "en": "Reserve"
+    },
+    {
+      "id": 13,
+      "ja": "予備",
+      "en": "Reserve"
+    },
+    {
+      "id": 14,
+      "ja": "予備",
+      "en": "Reserve"
+    },
+    {
+      "id": 15,
+      "ja": "予備",
+      "en": "Reserve"
+    },
+    {
+      "id": 16,
+      "ja": "ペガサスフォームが使えるようになりました！",
+      "en": "Pegasus Form is now available!"
+    },
+    {
+      "id": 17,
+      "ja": "タイタンフォームが使えるようになりました！",
+      "en": "Titan Form is now available!"
+    },
+    {
+      "id": 18,
+      "ja": "スキル枠が追加されました！",
+      "en": "A Skill slot has been added!"
+    },
+    {
+      "id": 19,
+      "ja": "ライジング化できるようになりました！\n（溜め攻撃を数回ヒットさせる事で、自動的に変身します）",
+      "en": "Rising transformation unlocked!\n(Transforms automatically after landing\nmultiple charged attacks)"
+    },
+    {
+      "id": 20,
+      "ja": "ライジング化するまでの攻撃回数が減少しました！",
+      "en": "Number of attacks required for Rising\ntransformation decreased!"
+    },
+    {
+      "id": 21,
+      "ja": "ライジング化するまでの攻撃回数が、さらに減少しました！",
+      "en": "Number of attacks required for Rising\ntransformation decreased!"
+    },
+    {
+      "id": 22,
+      "ja": "Ａランクのスキルをセットできるようになりました！",
+      "en": "Rank A skills can now be equipped!"
+    },
+    {
+      "id": 23,
+      "ja": "ライジング化するまでの攻撃回数が、さらに減少しました！",
+      "en": "Number of attacks required for Rising\ntransformation decreased!"
+    },
+    {
+      "id": 24,
+      "ja": "スキル枠が追加されました！",
+      "en": "A Skill slot has been added!"
+    },
+    {
+      "id": 25,
+      "ja": "Ｓランクのスキルをセットできるようになりました！",
+      "en": "Rank S skills can now be equipped!"
+    },
+    {
+      "id": 26,
+      "ja": "",
+      "en": ""
+    },
+    {
+      "id": 27,
+      "ja": "フレイムフォームが使えるようになりました！",
+      "en": "Flame Form is now available!"
+    },
+    {
+      "id": 28,
+      "ja": "ストームフォームが使えるようになりました！",
+      "en": "Storm Form is now available!"
+    },
+    {
+      "id": 29,
+      "ja": "スキル枠が追加されました！",
+      "en": "A Skill slot has been added!"
+    },
+    {
+      "id": 30,
+      "ja": "フレイムフォームの必殺技が追加されました！",
+      "en": "Flame Form's Special Attack moves\nhave been added!"
+    },
+    {
+      "id": 31,
+      "ja": "フレイムフォームの通常技、必殺技が追加されました！",
+      "en": "Flame form's normal and special moves\nhave been added!"
+    },
+    {
+      "id": 32,
+      "ja": "バーニングフォームが使えるようになりました！\n（一定ダメージを与える事で、変身先に追加されます）",
+      "en": "Burning Form is now available! (By\ndealing a certain amount of damage, it\nwill be added to the transformation\ndestination)"
+    },
+    {
+      "id": 33,
+      "ja": "バーニングフォームを維持できる時間が増えました！",
+      "en": "The amount of time you can maintain your\nBurning Form has increased!"
+    },
+    {
+      "id": 34,
+      "ja": "Ａランクのスキルをセットできるようになりました！",
+      "en": "Rank A skills can now be equipped!"
+    },
+    {
+      "id": 35,
+      "ja": "バーニングフォームを維持できる時間が、さらに増えました！",
+      "en": "You now have even more time to maintain\nyour Burning Form!"
+    },
+    {
+      "id": 36,
+      "ja": "スキル枠が追加されました！",
+      "en": "A Skill slot has been added!"
+    },
+    {
+      "id": 37,
+      "ja": "Ｓランクのスキルをセットできるようになりました！",
+      "en": "Rank S skills can now be equipped!"
+    },
+    {
+      "id": 38,
+      "ja": "龍騎の通常技が追加されました！",
+      "en": "Ryuki's Normal Attack moves have been\nadded!"
+    },
+    {
+      "id": 39,
+      "ja": "「アドベント」が使えるようになりました！",
+      "en": "\"Advent\" is now available!"
+    },
+    {
+      "id": 40,
+      "ja": "龍騎サバイブの通常技が追加されました！",
+      "en": "Ryuki Survive's Normal Attack moves have\nbeen added!"
+    },
+    {
+      "id": 41,
+      "ja": "スキル枠が追加されました！",
+      "en": "A Skill slot has been added!"
+    },
+    {
+      "id": 42,
+      "ja": "龍騎の「ストライクベント」が\nボタン長押しで、溜められるようになりました！",
+      "en": "Ryuki's \"Strike Bent\" You can now charge\nby holding down the button!"
+    },
+    {
+      "id": 43,
+      "ja": "龍騎の「ガードベント」で攻撃できる時間が延びました！",
+      "en": "Ryuki's \"Guard Bent\" attack time has\nbeen extended!"
+    },
+    {
+      "id": 44,
+      "ja": "龍騎サバイブの「連続斬り」の追加入力回数が増えました！",
+      "en": "The number of additional inputs for\nRyuki Survive's \"Continuous Slash\" has\nbeen increased!"
+    },
+    {
+      "id": 45,
+      "ja": "Ａランクのスキルをセットできるようになりました！",
+      "en": "Rank A skills can now be equipped!"
+    },
+    {
+      "id": 46,
+      "ja": "龍騎の通常技が、さらに追加されました！",
+      "en": "More of Ryuki's Normal Attack moves have\nbeen added!"
+    },
+    {
+      "id": 47,
+      "ja": "スキル枠が追加されました！",
+      "en": "A Skill slot has been added!"
+    },
+    {
+      "id": 48,
+      "ja": "Ｓランクのスキルをセットできるようになりました！",
+      "en": "Rank S skills can now be equipped!"
+    },
+    {
+      "id": 49,
+      "ja": "ファイズの「スパークルカット」の、\n追加入力が可能になりました！",
+      "en": "Faiz's \"Sparkle Cut\"\nAdditional input is now possible!"
+    },
+    {
+      "id": 50,
+      "ja": "ファイズの通常技が追加されました！",
+      "en": "Faiz's Normal Attack moves have been\nadded!"
+    },
+    {
+      "id": 51,
+      "ja": "スキル枠が追加されました！",
+      "en": "A Skill slot has been added!"
+    },
+    {
+      "id": 52,
+      "ja": "アクセルフォームが使えるようになりました！\n（一定ダメージを与える事で、変身先に追加されます）",
+      "en": "Accel form is now available! (By dealing\na certain amount of damage, it will be\nadded to the transformation destination)"
+    },
+    {
+      "id": 53,
+      "ja": "アクセルフォームの「超高速状態」が、強化されました！",
+      "en": "Accel form's \"super high speed state\"\nhas been strengthened!"
+    },
+    {
+      "id": 54,
+      "ja": "アクセルフォームの「スパークルカット」の\n追加入力が可能になりました！",
+      "en": "Accel Form's \"Sparkle Cut\"\nAdditional input is now possible!"
+    },
+    {
+      "id": 55,
+      "ja": "Ａランクのスキルをセットできるようになりました！",
+      "en": "Rank A skills can now be equipped!"
+    },
+    {
+      "id": 56,
+      "ja": "アクセルフォームの「超高速状態」が、\nさらに強化されました！",
+      "en": "Accel form's \"super high speed state\" is\nIt has been further strengthened!"
+    },
+    {
+      "id": 57,
+      "ja": "スキル枠が追加されました！",
+      "en": "A Skill slot has been added!"
+    },
+    {
+      "id": 58,
+      "ja": "Ｓランクのスキルをセットできるようになりました！",
+      "en": "Rank S skills can now be equipped!"
+    },
+    {
+      "id": 59,
+      "ja": "",
+      "en": ""
+    },
+    {
+      "id": 60,
+      "ja": "「ローカストキック」が使えるようになりました！",
+      "en": "\"Kick Locust\" is now available!"
+    },
+    {
+      "id": 61,
+      "ja": "「ディアーサンダー」が使えるようになりました！",
+      "en": "\"Thunder Deer\" is now available!"
+    },
+    {
+      "id": 62,
+      "ja": "「トリロバイトメタル」が使えるようになりました！",
+      "en": "\"Metal Trilobite\" is now available!"
+    },
+    {
+      "id": 63,
+      "ja": "スキル枠が追加されました！",
+      "en": "A Skill slot has been added!"
+    },
+    {
+      "id": 64,
+      "ja": "「ライトニングスラッシュ」が使えるようになりました！",
+      "en": "\"Lightning Slash\" is now available!"
+    },
+    {
+      "id": 65,
+      "ja": "「ライトニングブラスト」が使えるようになりました！",
+      "en": "\"Lightning Blast\" is now available!"
+    },
+    {
+      "id": 66,
+      "ja": "「ライトニングソニック」が使えるようになりました！",
+      "en": "\"Lightning Sonic\" is now available!"
+    },
+    {
+      "id": 67,
+      "ja": "Ａランクのスキルをセットできるようになりました！",
+      "en": "Rank A skills can now be equipped!"
+    },
+    {
+      "id": 68,
+      "ja": "「ジャックフォーム」が使えるようになりました！",
+      "en": "\"Jack Form\" is now available!"
+    },
+    {
+      "id": 69,
+      "ja": "スキル枠が追加されました！",
+      "en": "A Skill slot has been added!"
+    },
+    {
+      "id": 70,
+      "ja": "Ｓランクのスキルをセットできるようになりました！",
+      "en": "Rank S skills can now be equipped!"
+    },
+    {
+      "id": 71,
+      "ja": "響鬼の「回転突進」に派生技が追加されました！",
+      "en": "A derivative technique has been added to\nHibiki's \"Rotating Charge\"!"
+    },
+    {
+      "id": 72,
+      "ja": "響鬼の「音撃打　始動」に、\n派生技「猛火怒涛の型」が追加されました！",
+      "en": "To Hibiki's \"Ongeki Uchi Start\", A\nderivative technique “Flame Rage Type”\nhas been added!"
+    },
+    {
+      "id": 73,
+      "ja": "響鬼の「回転突進」に派生技が追加されました！",
+      "en": "A derivative technique has been added to\nHibiki's \"Rotating Rush\"!"
+    },
+    {
+      "id": 74,
+      "ja": "スキル枠が追加されました！",
+      "en": "A Skill slot has been added!"
+    },
+    {
+      "id": 75,
+      "ja": "響鬼紅が使えるようになりました！\n（一定ダメージを与える事で、変身先に追加されます）",
+      "en": "Hibiki Kurenai can now be used! (By\ndealing a certain amount of damage, it\nwill be added to the transformation\ndestination)"
+    },
+    {
+      "id": 76,
+      "ja": "響鬼の「音撃打　始動」に、\n派生技「一気火勢の型」が追加されました！",
+      "en": "To Hibiki's \"Ongeki Uchi Start\", A\nderivative technique “Ichikikasei no\nKata” has been added!"
+    },
+    {
+      "id": 77,
+      "ja": "響鬼紅を維持できる時間が増えました！",
+      "en": "The time you can maintain Hibiki Kurenai\nhas increased!"
+    },
+    {
+      "id": 78,
+      "ja": "Ａランクのスキルをセットできるようになりました！",
+      "en": "Rank A skills can now be equipped!"
+    },
+    {
+      "id": 79,
+      "ja": "響鬼紅を維持できる時間が、さらに増えました！",
+      "en": "The amount of time you can maintain\nHibiki Kurenai has increased even more!"
+    },
+    {
+      "id": 80,
+      "ja": "スキル枠が追加されました！",
+      "en": "A Skill slot has been added!"
+    },
+    {
+      "id": 81,
+      "ja": "Ｓランクのスキルをセットできるようになりました！",
+      "en": "Rank S skills can now be equipped!"
+    },
+    {
+      "id": 82,
+      "ja": "ライダーフォームの「クロックアップ」が\n強化されました！",
+      "en": "Rider form's \"Clock Up\"\nEnhanced!"
+    },
+    {
+      "id": 83,
+      "ja": "ライダーフォームの「クロックアップ」の、\n追加入力が可能になりました！",
+      "en": "Rider form's \"Clock Up\",\nAdditional input is now possible!"
+    },
+    {
+      "id": 84,
+      "ja": "マスクドフォームの「連続斬り」の、\n追加入力回数が増えました！",
+      "en": "Masked form's \"continuous slash\", The\nnumber of additional inputs has\nincreased!"
+    },
+    {
+      "id": 85,
+      "ja": "スキル枠が追加されました！",
+      "en": "A Skill slot has been added!"
+    },
+    {
+      "id": 86,
+      "ja": "ライダーフォームの「クロックアップ」が\nさらに強化されました！",
+      "en": "Rider form's \"Clock Up\"\nIt has been further strengthened!"
+    },
+    {
+      "id": 87,
+      "ja": "ライダーフォームの「アバランチスラッシュ」の、\n追加入力が可能になりました！",
+      "en": "Rider form's \"Avalanche Slash\",\nAdditional input is now possible!"
+    },
+    {
+      "id": 88,
+      "ja": "マスクドフォームの防御力が強化されました！",
+      "en": "Masked form's defense power has been\nstrengthened!"
+    },
+    {
+      "id": 89,
+      "ja": "Ａランクのスキルをセットできるようになりました！",
+      "en": "Rank A skills can now be equipped!"
+    },
+    {
+      "id": 90,
+      "ja": "ライダーフォームの「クロックアップ」が\nさらに強化されました！",
+      "en": "Rider form's \"Clock Up\"\nIt has been further strengthened!"
+    },
+    {
+      "id": 91,
+      "ja": "スキル枠が追加されました！",
+      "en": "A Skill slot has been added!"
+    },
+    {
+      "id": 92,
+      "ja": "Ｓランクのスキルをセットできるようになりました！",
+      "en": "Rank S skills can now be equipped!"
+    },
+    {
+      "id": 93,
+      "ja": "ロッドフォームが使えるようになりました！",
+      "en": "Rod Form is now available!"
+    },
+    {
+      "id": 94,
+      "ja": "アックスフォームが使えるようになりました！",
+      "en": "Ax Form is now available!"
+    },
+    {
+      "id": 95,
+      "ja": "ガンフォームが使えるようになりました！",
+      "en": "Gun Form is now available!"
+    },
+    {
+      "id": 96,
+      "ja": "スキル枠が追加されました！",
+      "en": "A Skill slot has been added!"
+    },
+    {
+      "id": 97,
+      "ja": "「挑発」が使えるようになりました！",
+      "en": "\"Taunt\" is now available!"
+    },
+    {
+      "id": 98,
+      "ja": "自動で変身するまでの体力が増加しました！",
+      "en": "The physical strength required to\ntransform automatically has been\nincreased!"
+    },
+    {
+      "id": 99,
+      "ja": "ライナーフォームが使えるようになりました！",
+      "en": "Liner Form is now available!"
+    },
+    {
+      "id": 100,
+      "ja": "Ａランクのスキルをセットできるようになりました！",
+      "en": "Rank A skills can now be equipped!"
+    },
+    {
+      "id": 101,
+      "ja": "自動で変身するまでの体力が、さらに増加しました！",
+      "en": "The physical strength required to\nautomatically transform has been further\nincreased!"
+    },
+    {
+      "id": 102,
+      "ja": "スキル枠が追加されました！",
+      "en": "A Skill slot has been added!"
+    },
+    {
+      "id": 103,
+      "ja": "Ｓランクのスキルをセットできるようになりました！",
+      "en": "Rank S skills can now be equipped!"
+    },
+    {
+      "id": 104,
+      "ja": "「連打パンチコンボ」に派生技が追加されました！",
+      "en": "A derivative technique has been added to\n\"Massive Punch Combo\"!"
+    },
+    {
+      "id": 105,
+      "ja": "ガルルフォームが使えるようになりました！",
+      "en": "Garulu Form is now available!"
+    },
+    {
+      "id": 106,
+      "ja": "「スライディングコンボ」に派生技が追加されました！",
+      "en": "A derivative technique has been added to\n\"Sliding Combo\"!"
+    },
+    {
+      "id": 107,
+      "ja": "スキル枠が追加されました！",
+      "en": "A Skill slot has been added!"
+    },
+    {
+      "id": 108,
+      "ja": "バッシャーフォームが使えるようになりました！",
+      "en": "Basshaa Form is now available!"
+    },
+    {
+      "id": 109,
+      "ja": "キバのジャンプ通常技が追加されました！",
+      "en": "Kiba's normal jump move has been added!"
+    },
+    {
+      "id": 110,
+      "ja": "ドッガフォームが使えるようになりました！",
+      "en": "Dogga Form is now available!"
+    },
+    {
+      "id": 111,
+      "ja": "Ａランクのスキルをセットできるようになりました！",
+      "en": "Rank A skills can now be equipped!"
+    },
+    {
+      "id": 112,
+      "ja": "キバの滑空できる時間が増加しました！",
+      "en": "Kiva's gliding time has been increased!"
+    },
+    {
+      "id": 113,
+      "ja": "スキル枠が追加されました！",
+      "en": "A Skill slot has been added!"
+    },
+    {
+      "id": 114,
+      "ja": "Ｓランクのスキルをセットできるようになりました！",
+      "en": "Rank S skills can now be equipped!"
+    },
+    {
+      "id": 115,
+      "ja": "カメンライドで「龍騎」が使えるようになりました！",
+      "en": "Kamen Ride \"Ryuki\" is now available!"
+    },
+    {
+      "id": 116,
+      "ja": "カメンライドで「ブレイド」が使えるようになりました！",
+      "en": "Kamen Ride \"Blade\" is now available!"
+    },
+    {
+      "id": 117,
+      "ja": "スキル枠が追加されました！",
+      "en": "A Skill slot has been added!"
+    },
+    {
+      "id": 118,
+      "ja": "カメンライドで「ファイズ」が使えるようになりました！",
+      "en": "Kamen Ride \"Faiz\" is now available!"
+    },
+    {
+      "id": 119,
+      "ja": "カメンライドで「アギト」が使えるようになりました！",
+      "en": "Kamen Ride \"Agito\" is now available!"
+    },
+    {
+      "id": 120,
+      "ja": "カメンライドで「電王」が使えるようになりました！",
+      "en": "Kamen Ride \"Den-O\" is now available!"
+    },
+    {
+      "id": 121,
+      "ja": "Ａランクのスキルをセットできるようになりました！",
+      "en": "Rank A skills can now be equipped!"
+    },
+    {
+      "id": 122,
+      "ja": "カメンライドで「カブト」が使えるようになりました！",
+      "en": "Kamen Ride \"Kabuto\" is now available!"
+    },
+    {
+      "id": 123,
+      "ja": "スキル枠が追加されました！",
+      "en": "A Skill slot has been added!"
+    },
+    {
+      "id": 124,
+      "ja": "Ｓランクのスキルをセットできるようになりました！",
+      "en": "Rank S skills can now be equipped!"
+    },
+    {
+      "id": 125,
+      "ja": "",
+      "en": ""
+    },
+    {
+      "id": 126,
+      "ja": "ヒートメタルが使えるようになりました！",
+      "en": "HeatMetal is now available!"
+    },
+    {
+      "id": 127,
+      "ja": "ルナトリガーが使えるようになりました！",
+      "en": "LunaTrigger is now available!"
+    },
+    {
+      "id": 128,
+      "ja": "スキル枠が追加されました！",
+      "en": "A Skill slot has been added!"
+    },
+    {
+      "id": 129,
+      "ja": "サイクロンジョーカーの通常技が追加されました！",
+      "en": "CycloneJoker's Normal Attack moves\nhave been added!"
+    },
+    {
+      "id": 130,
+      "ja": "ヒートメタルの通常技が追加されました！",
+      "en": "HeatMetal's Normal Attack moves\nhave been added!"
+    },
+    {
+      "id": 131,
+      "ja": "ルナトリガーの通常技が追加されました！",
+      "en": "LunaTrigger's Normal Attack moves\nhave been added!"
+    },
+    {
+      "id": 132,
+      "ja": "Ａランクのスキルをセットできるようになりました！",
+      "en": "Rank A skills can now be equipped!"
+    },
+    {
+      "id": 133,
+      "ja": "サイクロンジョーカーエクストリームの\n通常技が追加されました！",
+      "en": "cyclone joker extreme\nA normal move has been added!"
+    },
+    {
+      "id": 134,
+      "ja": "スキル枠が追加されました！",
+      "en": "A Skill slot has been added!"
+    },
+    {
+      "id": 135,
+      "ja": "Ｓランクのスキルをセットできるようになりました！",
+      "en": "Rank S skills can now be equipped!"
+    },
+    {
+      "id": 136,
+      "ja": "",
+      "en": ""
+    },
+    {
+      "id": 137,
+      "ja": "ラトラーターが使えるようになりました！",
+      "en": "Ratorartah Combo is now available!"
+    },
+    {
+      "id": 138,
+      "ja": "サゴーゾが使えるようになりました！",
+      "en": "SaGohZo Combo is now available!"
+    },
+    {
+      "id": 139,
+      "ja": "スキル枠が追加されました！",
+      "en": "A Skill slot has been added!"
+    },
+    {
+      "id": 140,
+      "ja": "タジャドルが使えるようになりました！",
+      "en": "Tajadol Combo is now available!"
+    },
+    {
+      "id": 141,
+      "ja": "コンボを維持できる時間が増えました！",
+      "en": "The time you can maintain the combo has\nincreased!"
+    },
+    {
+      "id": 142,
+      "ja": "シャウタが使えるようになりました！",
+      "en": "Shauta Combo is now available!"
+    },
+    {
+      "id": 143,
+      "ja": "Ａランクのスキルをセットできるようになりました！",
+      "en": "Rank A skills can now be equipped!"
+    },
+    {
+      "id": 144,
+      "ja": "コンボを維持できる時間が、さらに増えました！",
+      "en": "The time you can maintain the combo has\nincreased even more!"
+    },
+    {
+      "id": 145,
+      "ja": "スキル枠が追加されました！",
+      "en": "A Skill slot has been added!"
+    },
+    {
+      "id": 146,
+      "ja": "Ｓランクのスキルをセットできるようになりました！",
+      "en": "Rank S skills can now be equipped!"
+    },
+    {
+      "id": 147,
+      "ja": "",
+      "en": ""
+    },
+    {
+      "id": 148,
+      "ja": "フォーゼの通常技、必殺技が追加されました！",
+      "en": "Fourze's normal and special moves have\nbeen added!"
+    },
+    {
+      "id": 149,
+      "ja": "フォーゼの通常技、必殺技が\nさらに追加されました！",
+      "en": "Fourze's normal and special moves are\nMore added!"
+    },
+    {
+      "id": 150,
+      "ja": "エレキステイツが使えるようになりました！",
+      "en": "Elek States is now available!"
+    },
+    {
+      "id": 151,
+      "ja": "スキル枠が追加されました！",
+      "en": "A Skill slot has been added!"
+    },
+    {
+      "id": 152,
+      "ja": "フォーゼの通常技、必殺技が、\nさらに追加されました！",
+      "en": "Fourze's normal and special moves are\nMore added!"
+    },
+    {
+      "id": 153,
+      "ja": "「ジャイロスイッチ」が使えるようになりました！",
+      "en": "\"Gyro Switch\" is now available!"
+    },
+    {
+      "id": 154,
+      "ja": "ファイヤーステイツが使えるようになりました！",
+      "en": "Fire States is now available!"
+    },
+    {
+      "id": 155,
+      "ja": "Ａランクのスキルをセットできるようになりました！",
+      "en": "Rank A skills can now be equipped!"
+    },
+    {
+      "id": 156,
+      "ja": "マグネットステイツが使えるようになりました！",
+      "en": "Magnet States is now available!"
+    },
+    {
+      "id": 157,
+      "ja": "スキル枠が追加されました！",
+      "en": "A Skill slot has been added!"
+    },
+    {
+      "id": 158,
+      "ja": "Ｓランクのスキルをセットできるようになりました！",
+      "en": "Rank S skills can now be equipped!"
+    },
+    {
+      "id": 159,
+      "ja": "ハリケーンスタイルが使えるようになりました！",
+      "en": "Hurricane Style is now available!"
+    },
+    {
+      "id": 160,
+      "ja": "ランドスタイルが使えるようになりました！",
+      "en": "Land Style is now available!"
+    },
+    {
+      "id": 161,
+      "ja": "スキル枠が追加されました！",
+      "en": "A Skill slot has been added!"
+    },
+    {
+      "id": 162,
+      "ja": "フレイムの必殺技「ドラゴンブレス」が\n使えるようになりました！",
+      "en": "Flame's special move \"Dragon Breath\"\nNow you can use it!"
+    },
+    {
+      "id": 163,
+      "ja": "ウォーターの必殺技「ブリザード」が\n使えるようになりました！",
+      "en": "Water's special move \"Blizzard\"\nNow you can use it!"
+    },
+    {
+      "id": 164,
+      "ja": "ハリケーンの必殺技「サンダー」が\n使えるようになりました！",
+      "en": "Hurricane's special move \"Thunder\"\nNow you can use it!"
+    },
+    {
+      "id": 165,
+      "ja": "Ａランクのスキルをセットできるようになりました！",
+      "en": "Rank A skills can now be equipped!"
+    },
+    {
+      "id": 166,
+      "ja": "ランドの必殺技「グラビティ」が\n使えるようになりました！",
+      "en": "Lando's special move \"Gravity\"\nNow you can use it!"
+    },
+    {
+      "id": 167,
+      "ja": "スキル枠が追加されました！",
+      "en": "A Skill slot has been added!"
+    },
+    {
+      "id": 168,
+      "ja": "Ｓランクのスキルをセットできるようになりました！",
+      "en": "Rank S skills can now be equipped!"
+    },
+    {
+      "id": 169,
+      "ja": "",
+      "en": ""
+    },
+    {
+      "id": 170,
+      "ja": "スキル枠が追加されました！",
+      "en": "A Skill slot has been added!"
+    },
+    {
+      "id": 171,
+      "ja": "テンションゲージの減少速度が低下しました！",
+      "en": "The speed at which the tension gauge\ndecreases has been reduced!"
+    },
+    {
+      "id": 172,
+      "ja": "アクセルの通常技が追加されました！",
+      "en": "Accel's Normal Attack moves have been\nadded!"
+    },
+    {
+      "id": 173,
+      "ja": "テンションゲージの減少速度が低下しました！",
+      "en": "The speed at which the tension gauge\ndecreases has been reduced!"
+    },
+    {
+      "id": 174,
+      "ja": "Ａランクのスキルをセットできるようになりました！",
+      "en": "Rank A skills can now be equipped!"
+    },
+    {
+      "id": 175,
+      "ja": "アクセルブースターが使えるようになりました！\n（一定ダメージを与える事で、変身先に追加されます）",
+      "en": "Accelerator booster is now available!\n(By dealing a certain amount of damage,\nit will be added to the transformation\ndestination)"
+    },
+    {
+      "id": 176,
+      "ja": "スキル枠が追加されました！",
+      "en": "A Skill slot has been added!"
+    },
+    {
+      "id": 177,
+      "ja": "Ｓランクのスキルをセットできるようになりました！",
+      "en": "Rank S skills can now be equipped!"
+    },
+    {
+      "id": 178,
+      "ja": "",
+      "en": ""
+    },
+    {
+      "id": 179,
+      "ja": "",
+      "en": ""
+    },
+    {
+      "id": 180,
+      "ja": "",
+      "en": ""
+    },
+    {
+      "id": 181,
+      "ja": "スキル枠が追加されました！",
+      "en": "A Skill slot has been added!"
+    },
+    {
+      "id": 182,
+      "ja": "キャタピラレッグが使えるようになりました！",
+      "en": "Caterpillar Leg is now available!"
+    },
+    {
+      "id": 183,
+      "ja": "ショベルアームが使えるようになりました！",
+      "en": "Shovel Arm is now available!"
+    },
+    {
+      "id": 184,
+      "ja": "クレーンアームが使えるようになりました！",
+      "en": "Crane Arm is now available!"
+    },
+    {
+      "id": 185,
+      "ja": "Ａランクのスキルをセットできるようになりました！",
+      "en": "Rank A skills can now be equipped!"
+    },
+    {
+      "id": 186,
+      "ja": "ブレストキャノンが使えるようになりました！",
+      "en": "Breast Cannon is now available!"
+    },
+    {
+      "id": 187,
+      "ja": "スキル枠が追加されました！",
+      "en": "A Skill slot has been added!"
+    },
+    {
+      "id": 188,
+      "ja": "Ｓランクのスキルをセットできるようになりました！",
+      "en": "Rank S skills can now be equipped!"
+    },
+    {
+      "id": 189,
+      "ja": "",
+      "en": ""
+    },
+    {
+      "id": 190,
+      "ja": "",
+      "en": ""
+    },
+    {
+      "id": 191,
+      "ja": "",
+      "en": ""
+    },
+    {
+      "id": 192,
+      "ja": "スキル枠が追加されました！",
+      "en": "A Skill slot has been added!"
+    },
+    {
+      "id": 193,
+      "ja": "ジュピターハンマーが使えるようになりました！",
+      "en": "Jupiter Hammer is now available!"
+    },
+    {
+      "id": 194,
+      "ja": "メテオの通常技が追加されました！",
+      "en": "Meteor's Normal Attack moves have been\nadded!"
+    },
+    {
+      "id": 195,
+      "ja": "マーズブレイカーが使えるようになりました！",
+      "en": "Mars Breaker is now available!"
+    },
+    {
+      "id": 196,
+      "ja": "Ａランクのスキルをセットできるようになりました！",
+      "en": "Rank A skills can now be equipped!"
+    },
+    {
+      "id": 197,
+      "ja": "サターンソーサリーが使えるようになりました！",
+      "en": "Saturn Sorcery is now available!"
+    },
+    {
+      "id": 198,
+      "ja": "スキル枠が追加されました！",
+      "en": "A Skill slot has been added!"
+    },
+    {
+      "id": 199,
+      "ja": "Ｓランクのスキルをセットできるようになりました！",
+      "en": "Rank S skills can now be equipped!"
+    },
+    {
+      "id": 200,
+      "ja": "",
+      "en": ""
+    },
+    {
+      "id": 201,
+      "ja": "",
+      "en": ""
+    },
+    {
+      "id": 202,
+      "ja": "",
+      "en": ""
+    },
+    {
+      "id": 203,
+      "ja": "スキル枠が追加されました！",
+      "en": "A Skill slot has been added!"
+    },
+    {
+      "id": 204,
+      "ja": "「カメレオ」の追加入力が可能になりました！",
+      "en": "Additional input for “Chameleo” is now\npossible!"
+    },
+    {
+      "id": 205,
+      "ja": "「ドルフィ」中、特殊効果「徐々に体力回復」が\n付与されるようになりました！",
+      "en": "During \"Dolphy\", the special effect\n\"gradually recovers physical strength\"\nNow granted!"
+    },
+    {
+      "id": 206,
+      "ja": "Ａランクのスキルをセットできるようになりました！",
+      "en": "Rank A skills can now be equipped!"
+    },
+    {
+      "id": 207,
+      "ja": "「ファルコ」中、特殊効果「ジャンプキャンセル」が\n付与されるようになりました！",
+      "en": "During “Falco”, the special effect “Jump\nCancel” is activated. Now granted!"
+    },
+    {
+      "id": 208,
+      "ja": "「バッファ」中、特殊効果「攻撃力アップ」が\n付与されるようになりました！",
+      "en": "During “Buffer”, the special effect\n“Attack power up” is activated. Now\ngranted!"
+    },
+    {
+      "id": 209,
+      "ja": "スキル枠が追加されました！",
+      "en": "A Skill slot has been added!"
+    },
+    {
+      "id": 210,
+      "ja": "Ｓランクのスキルをセットできるようになりました！",
+      "en": "Rank S skills can now be equipped!"
+    },
+    {
+      "id": 211,
+      "ja": "",
+      "en": ""
+    },
+    {
+      "id": 212,
+      "ja": "",
+      "en": ""
+    },
+    {
+      "id": 213,
+      "ja": "",
+      "en": ""
+    },
+    {
+      "id": 214,
+      "ja": "「アームファング連続斬り」の追加入力回数が増えました！",
+      "en": "The number of additional inputs for \"Arm\nFang Continuous Slash\" has been\nincreased!"
+    },
+    {
+      "id": 215,
+      "ja": "スキル枠が追加されました！",
+      "en": "A Skill slot has been added!"
+    },
+    {
+      "id": 216,
+      "ja": "「アームファング突進斬り」に派生技が追加されました！",
+      "en": "A derivative technique has been added to\n“Arm Fang Rushing Slash”!"
+    },
+    {
+      "id": 217,
+      "ja": "通常技が追加されました！",
+      "en": "A normal move has been added!"
+    },
+    {
+      "id": 218,
+      "ja": "Ａランクのスキルをセットできるようになりました！",
+      "en": "Rank A skills can now be equipped!"
+    },
+    {
+      "id": 219,
+      "ja": "「牙の記憶」が使えるようになりました！",
+      "en": "\"Memory of Fang\" is now available!"
+    },
+    {
+      "id": 220,
+      "ja": "スキル枠が追加されました！",
+      "en": "A Skill slot has been added!"
+    },
+    {
+      "id": 221,
+      "ja": "Ｓランクのスキルをセットできるようになりました！",
+      "en": "Rank S skills can now be equipped!"
+    },
+    {
+      "id": 222,
+      "ja": "",
+      "en": ""
+    },
+    {
+      "id": 223,
+      "ja": "",
+      "en": ""
+    },
+    {
+      "id": 224,
+      "ja": "",
+      "en": ""
+    },
+    {
+      "id": 225,
+      "ja": "DLC1 - ",
+      "en": "DLC1 - "
+    },
+    {
+      "id": 226,
+      "ja": "DLC1 - ",
+      "en": "DLC1 - "
+    },
+    {
+      "id": 227,
+      "ja": "DLC1 - ",
+      "en": "DLC1 - "
+    },
+    {
+      "id": 228,
+      "ja": "DLC1 - ",
+      "en": "DLC1 - "
+    },
+    {
+      "id": 229,
+      "ja": "DLC1 - ",
+      "en": "DLC1 - "
+    },
+    {
+      "id": 230,
+      "ja": "DLC1 - ",
+      "en": "DLC1 - "
+    },
+    {
+      "id": 231,
+      "ja": "DLC1 - ",
+      "en": "DLC1 - "
+    },
+    {
+      "id": 232,
+      "ja": "DLC1 - ",
+      "en": "DLC1 - "
+    },
+    {
+      "id": 233,
+      "ja": "DLC1 - ",
+      "en": "DLC1 - "
+    },
+    {
+      "id": 234,
+      "ja": "DLC1 - ",
+      "en": "DLC1 - "
+    },
+    {
+      "id": 235,
+      "ja": "DLC1 - ",
+      "en": "DLC1 - "
+    },
+    {
+      "id": 236,
+      "ja": "DLC2 - ",
+      "en": "DLC2 - "
+    },
+    {
+      "id": 237,
+      "ja": "DLC2 - ",
+      "en": "DLC2 - "
+    },
+    {
+      "id": 238,
+      "ja": "DLC2 - ",
+      "en": "DLC2 - "
+    },
+    {
+      "id": 239,
+      "ja": "DLC2 - ",
+      "en": "DLC2 - "
+    },
+    {
+      "id": 240,
+      "ja": "DLC2 - ",
+      "en": "DLC2 - "
+    },
+    {
+      "id": 241,
+      "ja": "DLC2 - ",
+      "en": "DLC2 - "
+    },
+    {
+      "id": 242,
+      "ja": "DLC2 - ",
+      "en": "DLC2 - "
+    },
+    {
+      "id": 243,
+      "ja": "DLC2 - ",
+      "en": "DLC2 - "
+    },
+    {
+      "id": 244,
+      "ja": "DLC2 - ",
+      "en": "DLC2 - "
+    },
+    {
+      "id": 245,
+      "ja": "DLC2 - ",
+      "en": "DLC2 - "
+    },
+    {
+      "id": 246,
+      "ja": "DLC2 - ",
+      "en": "DLC2 - "
+    }
+  ]
+}

@@ -1,0 +1,231 @@
+{
+  "version": 538051347,
+  "unknown": 0,
+  "entries": [
+    {
+      "id": 0,
+      "ja": "大丈夫、俺クウガだもん。",
+      "en": "It's okay, I'm Kuuga."
+    },
+    {
+      "id": 1,
+      "ja": "良かった！無事で！",
+      "en": "Good! Be safe!"
+    },
+    {
+      "id": 2,
+      "ja": "大丈夫！",
+      "en": "It's okay!"
+    },
+    {
+      "id": 3,
+      "ja": "もうひと頑張り！",
+      "en": "Try harder!"
+    },
+    {
+      "id": 4,
+      "ja": "さあ、来い！",
+      "en": "Come on!"
+    },
+    {
+      "id": 5,
+      "ja": "今度は何号が！？",
+      "en": "What issue is this time? ?"
+    },
+    {
+      "id": 6,
+      "ja": "見ててください。俺の変身。",
+      "en": "Please watch. My transformation."
+    },
+    {
+      "id": 7,
+      "ja": "ありがとうございます！ホント、感謝です！",
+      "en": "Thank you! I really appreciate it!"
+    },
+    {
+      "id": 8,
+      "ja": "次、行ってきます！",
+      "en": "I'll go next time!"
+    },
+    {
+      "id": 9,
+      "ja": "次はさっき考えた技で行こう！",
+      "en": "Next time, let's use the technique\nwe just thought of!"
+    },
+    {
+      "id": 10,
+      "ja": "好きになれないから…。拳をふるう感触は。",
+      "en": "Because I can't fall in love with\nyou... What does it feel like to\nshake your fist?"
+    },
+    {
+      "id": 11,
+      "ja": "凄い！俺も負けてられないなー。",
+      "en": "Amazing! I can't lose either."
+    },
+    {
+      "id": 12,
+      "ja": "いやー、技、たくさんもってますね！",
+      "en": "Wow, you have a lot of skills!"
+    },
+    {
+      "id": 13,
+      "ja": "はあ、はあ、はあ。勝てた…。",
+      "en": "Ha, ha, ha. I won..."
+    },
+    {
+      "id": 14,
+      "ja": "くったびれたぁ～。",
+      "en": "I'm so tired."
+    },
+    {
+      "id": 15,
+      "ja": "やらなきゃ！俺は俺ができる無理を…。",
+      "en": "I have to do it! I can't do what I\ncan..."
+    },
+    {
+      "id": 16,
+      "ja": "や、やった！",
+      "en": "Yay, I did it!"
+    },
+    {
+      "id": 17,
+      "ja": "大丈夫！雨だって絶対やむよ。そしたら青空になる！",
+      "en": "It's okay! Even the rain will never\nstop. Then the sky will be blue!"
+    },
+    {
+      "id": 18,
+      "ja": "もう少し、こっちの冒険頑張ります。",
+      "en": "I'll try my best on this adventure."
+    },
+    {
+      "id": 19,
+      "ja": "…許せない。",
+      "en": "...I can't forgive it."
+    },
+    {
+      "id": 20,
+      "ja": "うっ！ぐ！このままじゃ変身が…。",
+      "en": "Ugh! ingredient! If this continues,\nit will transform..."
+    },
+    {
+      "id": 21,
+      "ja": "すいません！ここは別行動にさせて下さい。",
+      "en": "Sorry! Please let me do something\ndifferent here."
+    },
+    {
+      "id": 22,
+      "ja": "うわ！やっちゃった…。",
+      "en": "Wow! I did it..."
+    },
+    {
+      "id": 23,
+      "ja": "一緒に行きますよ。",
+      "en": "I'll go with you."
+    },
+    {
+      "id": 24,
+      "ja": "俺も手を貸します。",
+      "en": "I'll lend a hand too."
+    },
+    {
+      "id": 25,
+      "ja": "俺が何とかします。",
+      "en": "I'll do something."
+    },
+    {
+      "id": 26,
+      "ja": "俺が相手します！！",
+      "en": "I'll be your opponent! !"
+    },
+    {
+      "id": 27,
+      "ja": "戦うことは、好きになれないけど…。",
+      "en": "I don't like fighting though..."
+    },
+    {
+      "id": 28,
+      "ja": "俺がやらなきゃ…。",
+      "en": "I have to do it..."
+    },
+    {
+      "id": 29,
+      "ja": "ダミー（呼び出されません）",
+      "en": "dummy (not called)"
+    },
+    {
+      "id": 30,
+      "ja": "ダミー（呼び出されません）",
+      "en": "dummy (not called)"
+    },
+    {
+      "id": 31,
+      "ja": "うわあああ！",
+      "en": "Wow!"
+    },
+    {
+      "id": 32,
+      "ja": "ぐうぅぅぅぅ。",
+      "en": "Guuuuuuuuu."
+    },
+    {
+      "id": 33,
+      "ja": "このまま、倒れるわけには…。",
+      "en": "I can't just collapse like this..."
+    },
+    {
+      "id": 34,
+      "ja": "そんな…。こんなところで。",
+      "en": "That's it... In a place like this."
+    },
+    {
+      "id": 35,
+      "ja": "俺が相手します！！",
+      "en": "I'll be your opponent! !"
+    },
+    {
+      "id": 36,
+      "ja": "戦うことは、好きになれないけど…。",
+      "en": "I don't like fighting though..."
+    },
+    {
+      "id": 37,
+      "ja": "俺がやらなきゃ…。",
+      "en": "I have to do it..."
+    },
+    {
+      "id": 38,
+      "ja": "うわあああ！",
+      "en": "Wow!"
+    },
+    {
+      "id": 39,
+      "ja": "ぐうぅぅぅぅ。",
+      "en": "Guuuuuuuuu."
+    },
+    {
+      "id": 40,
+      "ja": "このまま、倒れるわけには…。",
+      "en": "I can't just collapse like this..."
+    },
+    {
+      "id": 41,
+      "ja": "そんな…。こんなところで。",
+      "en": "That's it... In a place like this."
+    },
+    {
+      "id": 42,
+      "ja": "ダミー（呼び出されません）",
+      "en": "dummy (not called)"
+    },
+    {
+      "id": 43,
+      "ja": "ダミー（呼び出されません）",
+      "en": "dummy (not called)"
+    },
+    {
+      "id": 44,
+      "ja": "ダミー（呼び出されません）",
+      "en": "dummy (not called)"
+    }
+  ]
+}

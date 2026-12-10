@@ -1,0 +1,406 @@
+{
+  "version": 538051347,
+  "unknown": 0,
+  "entries": [
+    {
+      "id": 0,
+      "ja": "仮面ライダー、倒してみせましょう。",
+      "en": "Kamen Rider, let's defeat him."
+    },
+    {
+      "id": 1,
+      "ja": "お前の行き先は、絶望だ！",
+      "en": "Your destination is despair!"
+    },
+    {
+      "id": 2,
+      "ja": "<COLOR=0x78A0FAFF>アクセル</COLOR>！！熱くなりすぎてはダメよ！\n協力して倒しましょう！",
+      "en": "<COLOR=0x78A0FAFF> accelerator </COLOR>! ! Don't let it get\ntoo hot! Let's work together to\ndefeat it!"
+    },
+    {
+      "id": 3,
+      "ja": "<COLOR=0x78A0FAFF>アクセル</COLOR>…。一人で乗り込んでいくなんて…。",
+      "en": "<COLOR=0x78A0FAFF> accelerator </COLOR>…. I can't believe I'm\nboarding alone..."
+    },
+    {
+      "id": 4,
+      "ja": "あのバカ！\n少しはまわりを見ろよ！",
+      "en": "That idiot!\nTake a look around!"
+    },
+    {
+      "id": 5,
+      "ja": "いこう、<COLOR=0x78A0FAFF>翔太郎</COLOR>！",
+      "en": "Let’s go, <COLOR=0x78A0FAFF> Shotaro </COLOR>!"
+    },
+    {
+      "id": 6,
+      "ja": "よし、行くぜ<COLOR=0x78A0FAFF>フィリップ</COLOR>！！",
+      "en": "Okay, let's go <COLOR=0x78A0FAFF> Philip </COLOR>! !"
+    },
+    {
+      "id": 7,
+      "ja": "このままでは<COLOR=0x78A0FAFF>アクセル</COLOR>が危険よ。\n急いで彼を追いかけましょう！",
+      "en": "If this continues, <COLOR=0x78A0FAFF> accelerator </COLOR>\nwill be dangerous. Hurry up and\nchase him!"
+    },
+    {
+      "id": 8,
+      "ja": "<COLOR=0x78A0FAFF>アクセル</COLOR>は、怒りに我を忘れて、\n<COLOR=0xE60014FF>ウェザー・ドーパント</COLOR>のもとへ行ってしまったわ…。",
+      "en": "<COLOR=0x78A0FAFF> Axel </COLOR> was beside himself with\nanger, I went to the <COLOR=0xE60014FF> weather dopant\n</COLOR>..."
+    },
+    {
+      "id": 9,
+      "ja": "彼が危ないわ。\n急いで追いかけましょう！",
+      "en": "He's in danger.\nLet's hurry up and catch up!"
+    },
+    {
+      "id": 10,
+      "ja": "こんなときにマスカレイド・ドーパントたちが…。",
+      "en": "At times like these, Masquerade\nDopants..."
+    },
+    {
+      "id": 11,
+      "ja": "急がねーと<COLOR=0x78A0FAFF>照井</COLOR>が危ねえ！\nここは俺達ががんばるしかねーか…。",
+      "en": "<COLOR=0x78A0FAFF> Terui </COLOR> is in danger if you don't\nhurry! We have no choice but to do\nour best here..."
+    },
+    {
+      "id": 12,
+      "ja": "さぁ<COLOR=0x78A0FAFF>翔太郎</COLOR>。早くケリをつけよう。",
+      "en": "Now, <COLOR=0x78A0FAFF> Shotaro </COLOR>. Let's get settled\nquickly."
+    },
+    {
+      "id": 13,
+      "ja": "ああ！行くぜ<COLOR=0x78A0FAFF>フィリップ</COLOR>！",
+      "en": "Oh! Let's go <COLOR=0x78A0FAFF> Philip </COLOR>!"
+    },
+    {
+      "id": 14,
+      "ja": "ドーパントたちを倒して、先を急ぎましょう。",
+      "en": "Defeat the dopants and move forward."
+    },
+    {
+      "id": 15,
+      "ja": "こんなときにマスカレイド・ドーパントたちが…。",
+      "en": "At times like these, Masquerade\nDopants..."
+    },
+    {
+      "id": 16,
+      "ja": "ドーパントたちを倒して、先を急ぎましょう。",
+      "en": "Defeat the dopants and move forward."
+    },
+    {
+      "id": 17,
+      "ja": "覚悟しろ！俺はもう、自分を抑えられない。",
+      "en": "Get ready! I can't contain myself\nanymore."
+    },
+    {
+      "id": 18,
+      "ja": "自分を抑えられない…。\nいいですねぇ。私もです。",
+      "en": "I can't help myself...\nThat's nice. Me too."
+    },
+    {
+      "id": 19,
+      "ja": "<COLOR=0x78A0FAFF>アクセル</COLOR>が<COLOR=0xE60014FF>ウェザー・ドーパント</COLOR>と\n戦っているみたい…。",
+      "en": "<COLOR=0x78A0FAFF> accelerator </COLOR> with <COLOR=0xE60014FF> weather dopant </COLOR>\nLooks like they're fighting..."
+    },
+    {
+      "id": 20,
+      "ja": "<COLOR=0x78A0FAFF>アクセル</COLOR>のいる山頂へ向かいましょう！\n時間がないわ！！",
+      "en": "Let's head to the top of the\nmountain where <COLOR=0x78A0FAFF> Axel </COLOR> is! I don't\nhave time! !"
+    },
+    {
+      "id": 21,
+      "ja": "なぜ俺の家族を殺した！？",
+      "en": "Why did you kill my family? ?"
+    },
+    {
+      "id": 22,
+      "ja": "正直、あの頃は誰でもよかった。\n私の力を試せるなら。",
+      "en": "Honestly, back then anyone would\nhave been fine. If you could try my\nstrength."
+    },
+    {
+      "id": 23,
+      "ja": "ふざけるな！お前は俺がこの手で倒す！",
+      "en": "Don't kid yourself! I will defeat\nyou with my own hands!"
+    },
+    {
+      "id": 24,
+      "ja": "急ぎましょう。…<COLOR=0xE60014FF>ウェザー・ドーパント</COLOR>は、\nまだ本気を出していない気がするの…。",
+      "en": "Let's hurry. …<COLOR=0xE60014FF> weather dopant </COLOR> is I\nfeel like he hasn't shown his true\nfeelings yet..."
+    },
+    {
+      "id": 25,
+      "ja": "早く本気を出してください。\n仮面ライダーとやらの力はこんなものですか？",
+      "en": "Please get serious soon. Is this the\nkind of power Kamen Rider has?"
+    },
+    {
+      "id": 26,
+      "ja": "俺に質問をするな！",
+      "en": "Don't ask me questions!"
+    },
+    {
+      "id": 27,
+      "ja": "<COLOR=0x78A0FAFF>アクセル</COLOR>が押されているみたい…。\nこのままじゃ持たないわ、急ぎましょう！",
+      "en": "<COLOR=0x78A0FAFF> accelerator </COLOR> seems to be pressed...\nIt won't last like this, let's\nhurry!"
+    },
+    {
+      "id": 28,
+      "ja": "やれやれ。なんて弱いリベンジャーだ…。",
+      "en": "Oh my gosh. What a weak Revenger..."
+    },
+    {
+      "id": 29,
+      "ja": "甘くみるな！",
+      "en": "Don't take it lightly!"
+    },
+    {
+      "id": 30,
+      "ja": "このままじゃ<COLOR=0x78A0FAFF>アクセル</COLOR>が持たないわ！\n急いで！",
+      "en": "At this rate, the <COLOR=0x78A0FAFF> accelerator </COLOR>\nwon't last! Hurry!"
+    },
+    {
+      "id": 31,
+      "ja": "ぐわああ！",
+      "en": "Argh!"
+    },
+    {
+      "id": 32,
+      "ja": "おや、もう終わりですか。ではせめて、\n家族と同じ死に方をプレゼントしましょう。",
+      "en": "Hey, are you done yet? Well, at\nleast, Give the gift of dying in the\nsame way as your family."
+    },
+    {
+      "id": 33,
+      "ja": "大変！<COLOR=0x78A0FAFF>アクセル</COLOR>はもう限界だわ！\n本当に急いで！",
+      "en": "It’s hard! <COLOR=0x78A0FAFF> Axel </COLOR> is at its limit!\nReally hurry!"
+    },
+    {
+      "id": 34,
+      "ja": "そんな…。\nあんな遠くから竜巻が飛んでくるなんて…。",
+      "en": "That's it... A tornado could come\nfrom such a distance..."
+    },
+    {
+      "id": 35,
+      "ja": "敵を倒せば止まるかしら？",
+      "en": "Will it stop if I defeat the enemy?"
+    },
+    {
+      "id": 36,
+      "ja": "ドーパントたちを倒して先を急ぎましょう。",
+      "en": "Defeat the dopants and rush forward."
+    },
+    {
+      "id": 37,
+      "ja": "道が開けたわ。\nどういうわけか竜巻も止まったわね…。",
+      "en": "The path has opened. For some\nreason, the tornado stopped..."
+    },
+    {
+      "id": 38,
+      "ja": "急ぎましょう、<COLOR=0x78A0FAFF>アクセル</COLOR>は\n山頂で戦っているみたいよ。",
+      "en": "Let's hurry, <COLOR=0x78A0FAFF> accelerator </COLOR> It's like\nfighting on top of a mountain."
+    },
+    {
+      "id": 39,
+      "ja": "くっ、今度は雷！？\nこれも敵を倒せば止まるかしら？",
+      "en": "Damn, now it's lightning! ? Will\nthis also stop if I defeat the\nenemy?"
+    },
+    {
+      "id": 40,
+      "ja": "ドーパントたちを倒して先へ急ぎましょう。\n<COLOR=0x78A0FAFF>アクセル</COLOR>が危ないわ！",
+      "en": "Defeat the dopants and rush forward.\n<COLOR=0x78A0FAFF> Axel </COLOR> is in danger!"
+    },
+    {
+      "id": 41,
+      "ja": "さぁ<COLOR=0x78A0FAFF>翔太郎</COLOR>、早くケリをつけよう。",
+      "en": "Now, <COLOR=0x78A0FAFF> Shotaro </COLOR>, let's settle things\nquickly."
+    },
+    {
+      "id": 42,
+      "ja": "わかったぜ！相棒！\n待ってろ。<COLOR=0x78A0FAFF>照井</COLOR>！",
+      "en": "Got it! Buddy!\nWait. <COLOR=0x78A0FAFF> Terui </COLOR>!"
+    },
+    {
+      "id": 43,
+      "ja": "くっ、今度は雷！？\nこれも敵を倒せば止まるかしら？",
+      "en": "Damn, now it's lightning! ? Will\nthis also stop if I defeat the\nenemy?"
+    },
+    {
+      "id": 44,
+      "ja": "ドーパントたちを倒して先へ急ぎましょう。\n<COLOR=0x78A0FAFF>アクセル</COLOR>が危ないわ！",
+      "en": "Defeat the dopants and rush forward.\n<COLOR=0x78A0FAFF> Axel </COLOR> is in danger!"
+    },
+    {
+      "id": 45,
+      "ja": "02　相方危機（汎用）",
+      "en": "02 Partner crisis (general purpose)"
+    },
+    {
+      "id": 46,
+      "ja": "ビンゴだ！",
+      "en": "It's bingo!"
+    },
+    {
+      "id": 47,
+      "ja": "雷が止まったわ…。<COLOR=0xE60014FF>ウェザー・ドーパント</COLOR>…、\nどういうつもりなのかしら…。",
+      "en": "The thunder has stopped... <COLOR=0xE60014FF> Weather\nDopant </COLOR>…, I wonder what you mean..."
+    },
+    {
+      "id": 48,
+      "ja": "<COLOR=0xE60014FF>井坂</COLOR>のやつ、とんでもねえパワーだ。\nこのままじゃ、<COLOR=0x78A0FAFF>照井</COLOR>が危ねえ！",
+      "en": "The <COLOR=0xE60014FF> Isaka </COLOR> one has incredible\npower. If this continues, <COLOR=0x78A0FAFF> Terui </COLOR> is\nin danger!"
+    },
+    {
+      "id": 49,
+      "ja": "敵の狙いはわからないけれど、\n山頂はもうすぐよ。急ぎましょう！",
+      "en": "I don't know what the enemy's aim\nis, but The top of the mountain is\nalmost here. Let's hurry!"
+    },
+    {
+      "id": 50,
+      "ja": "雷が止まったわ…。<COLOR=0xE60014FF>ウェザー・ドーパント</COLOR>…、\nどういうつもりなのかしら…。",
+      "en": "The thunder has stopped... <COLOR=0xE60014FF> Weather\nDopant </COLOR>…, I wonder what you mean..."
+    },
+    {
+      "id": 51,
+      "ja": "敵の狙いはわからないけれど、\n山頂はもうすぐよ。急ぎましょう！",
+      "en": "I don't know what the enemy's aim\nis, but The top of the mountain is\nalmost here. Let's hurry!"
+    },
+    {
+      "id": 52,
+      "ja": "はあはあ…。くっ！　\nや、やつは俺の手で…、倒す。",
+      "en": "Hahaha…. Damn it! No, I'll defeat\nhim with my own hands."
+    },
+    {
+      "id": 53,
+      "ja": "<COLOR=0x78A0FAFF>照井</COLOR>！無事か？",
+      "en": "<COLOR=0x78A0FAFF> Terui </COLOR>! Are you okay?"
+    },
+    {
+      "id": 54,
+      "ja": "…くっ！\n俺に…、質問するな…。",
+      "en": "...Damn!\nDon't ask me questions..."
+    },
+    {
+      "id": 55,
+      "ja": "<COLOR=0x78A0FAFF>アクセル</COLOR>は満身創痍だわ。\nお願い、彼を守りながら戦って！",
+      "en": "<COLOR=0x78A0FAFF> Axel </COLOR> has injuries all over his\nbody. Please, protect him and fight!"
+    },
+    {
+      "id": 56,
+      "ja": "仮面ライダーと言ってもしょせん虫けら！\n何人来ようが同じです！",
+      "en": "Even if you say Kamen Rider, it's a\nbug! It's the same no matter how\nmany people come!"
+    },
+    {
+      "id": 57,
+      "ja": "一緒に決着をつけるぞ！\n俺達は、仮面ライダーだからな！",
+      "en": "Let's settle it together!\nBecause we are Kamen Riders!"
+    },
+    {
+      "id": 58,
+      "ja": "その意味を教えてやるぜ！",
+      "en": "I'll tell you what it means!"
+    },
+    {
+      "id": 59,
+      "ja": "仮面ライダーの流儀、俺も貫こう。",
+      "en": "I'll follow the Kamen Rider style."
+    },
+    {
+      "id": 60,
+      "ja": "<COLOR=0x78A0FAFF>アクセル</COLOR>と一緒に、\n<COLOR=0xE60014FF>ウェザー・ドーパント</COLOR>との決着をつけましょう！",
+      "en": "Along with <COLOR=0x78A0FAFF> accelerator </COLOR>, Let's\nsettle the battle with <COLOR=0xE60014FF> weather\ndopant </COLOR>!"
+    },
+    {
+      "id": 61,
+      "ja": "はあはあ…。くっ！　\nや、やつは俺の手で…、倒す。",
+      "en": "Hahaha…. Damn it! No, I'll defeat\nhim with my own hands."
+    },
+    {
+      "id": 62,
+      "ja": "06　救援到着（汎用）",
+      "en": "06 Relief arrival (general purpose)"
+    },
+    {
+      "id": 63,
+      "ja": "<COLOR=0x78A0FAFF>アクセル</COLOR>は満身創痍だわ。\nお願い、彼を守りながら戦って！",
+      "en": "<COLOR=0x78A0FAFF> Axel </COLOR> has injuries all over his\nbody. Please, protect him and fight!"
+    },
+    {
+      "id": 64,
+      "ja": "仮面ライダーと言ってもしょせん虫けら！\n何人来ようが同じです！",
+      "en": "Even if you say Kamen Rider, it's a\nbug! It's the same no matter how\nmany people come!"
+    },
+    {
+      "id": 65,
+      "ja": "<COLOR=0x78A0FAFF>アクセル</COLOR>と一緒に、<COLOR=0xE60014FF>ウェザー・ドーパント</COLOR>との\n決着をつけましょう！",
+      "en": "With <COLOR=0x78A0FAFF> accelerator </COLOR>, with <COLOR=0xE60014FF> weather\ndopant </COLOR> Let's settle it!"
+    },
+    {
+      "id": 66,
+      "ja": "<COLOR=0xE60014FF>井坂</COLOR>！もう終わりだ。",
+      "en": "<COLOR=0xE60014FF> Isaka </COLOR>! It's over now."
+    },
+    {
+      "id": 67,
+      "ja": "さあ、お前の罪を数えろ！",
+      "en": "Now count your sins!"
+    },
+    {
+      "id": 68,
+      "ja": "罪の無い人生など、\nスパイスのきかない料理だよ！",
+      "en": "A life without sin, etc. It's a dish\nthat doesn't have much spice!"
+    },
+    {
+      "id": 69,
+      "ja": "全て振り切るぜ！",
+      "en": "Let's shake it all off!"
+    },
+    {
+      "id": 70,
+      "ja": "ふはははは！",
+      "en": "Hahahahaha!"
+    },
+    {
+      "id": 71,
+      "ja": "笑わせてくれたお礼に、派手に消してあげましょうか！",
+      "en": "As a thank you for making me laugh,\nlet's erase it in a flashy way!"
+    },
+    {
+      "id": 72,
+      "ja": "<COLOR=0xE60014FF>ウェザー・ドーパント</COLOR>に『仮面ライダー』とは\n何なのか、たっぷり教えてあげましょう！",
+      "en": "<COLOR=0xE60014FF> Weather Dopant What is \"Kamen\nRider\" in </COLOR>? Let me tell you what it\nis!"
+    },
+    {
+      "id": 73,
+      "ja": "ふはははは！",
+      "en": "Hahahahaha!"
+    },
+    {
+      "id": 74,
+      "ja": "笑わせてくれたお礼に、派手に消してあげましょうか！",
+      "en": "As a thank you for making me laugh,\nlet's erase it in a flashy way!"
+    },
+    {
+      "id": 75,
+      "ja": "全て振り切るぜ！",
+      "en": "Let's shake it all off!"
+    },
+    {
+      "id": 76,
+      "ja": "03　作戦終盤（汎用）",
+      "en": "03 Final stage of the operation\n(general purpose)"
+    },
+    {
+      "id": 77,
+      "ja": "<COLOR=0xE60014FF>ウェザー・ドーパント</COLOR>に『仮面ライダー』とは\n何なのか、たっぷり教えてあげましょう！",
+      "en": "<COLOR=0xE60014FF> Weather Dopant What is \"Kamen\nRider\" in </COLOR>? Let me tell you what it\nis!"
+    },
+    {
+      "id": 78,
+      "ja": "何だと…。",
+      "en": "What..."
+    },
+    {
+      "id": 79,
+      "ja": "そんな…。<COLOR=0x78A0FAFF>アクセル</COLOR>が倒されるなんて…。",
+      "en": "That's it... <COLOR=0x78A0FAFF> Axel </COLOR> was defeated..."
+    }
+  ]
+}

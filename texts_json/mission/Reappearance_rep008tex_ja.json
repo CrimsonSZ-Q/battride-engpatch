@@ -1,0 +1,256 @@
+{
+  "version": 538051347,
+  "unknown": 0,
+  "entries": [
+    {
+      "id": 0,
+      "ja": "数が多すぎる。",
+      "en": "There are too many."
+    },
+    {
+      "id": 1,
+      "ja": "姉さんには手を出させない。",
+      "en": "I won't let my sister touch you."
+    },
+    {
+      "id": 2,
+      "ja": "<COLOR=0xE60014FF>レオソルジャー</COLOR>が道をふさぎ、\n包囲網を形成しているわ。",
+      "en": "<COLOR=0xE60014FF> Leo Soldier </COLOR> blocks the road, We're\nforming a network of encirclement."
+    },
+    {
+      "id": 3,
+      "ja": "<COLOR=0x78A0FAFF>ゼロノス</COLOR>とともに\n<COLOR=0xE60014FF>レオソルジャー</COLOR>を倒しましょう！",
+      "en": "With <COLOR=0x78A0FAFF> Zeronos </COLOR>\n<COLOR=0xE60014FF> Let's defeat Leo Soldier </COLOR>!"
+    },
+    {
+      "id": 4,
+      "ja": "最初に言っておく、俺はかーなーり強い！！",
+      "en": "First of all, let me say that I am\nvery strong! !"
+    },
+    {
+      "id": 5,
+      "ja": "よぉし！！\n俺の出番だな！行くぜ！",
+      "en": "Okay! !\nIt's my turn! Let's go!"
+    },
+    {
+      "id": 6,
+      "ja": "<COLOR=0x6EDC00FF>愛理</COLOR>さんが<COLOR=0xE60014FF>アルビノレオイマジン</COLOR>に\n狙われているわ！",
+      "en": "<COLOR=0x6EDC00FF> Airi </COLOR> becomes <COLOR=0xE60014FF> Albino Leo Imagine </COLOR>\nI'm being targeted!"
+    },
+    {
+      "id": 7,
+      "ja": "けれど、<COLOR=0xE60014FF>レオソルジャー</COLOR>が道をふさいで、\n先へ進めないわ。",
+      "en": "However, <COLOR=0xE60014FF> Leo Soldier </COLOR> blocked the\nway. I can't move on."
+    },
+    {
+      "id": 8,
+      "ja": "<COLOR=0x78A0FAFF>ゼロノス</COLOR>とともに<COLOR=0xE60014FF>レオソルジャー</COLOR>を倒しましょう！",
+      "en": "Defeat <COLOR=0xE60014FF> Leo Soldier </COLOR> with <COLOR=0x78A0FAFF> Zeronos </COLOR>!"
+    },
+    {
+      "id": 9,
+      "ja": "04　作戦開始（汎用）",
+      "en": "04 Operation start (general purpose)"
+    },
+    {
+      "id": 10,
+      "ja": "<COLOR=0xE60014FF>レオソルジャー</COLOR>の増援が出現したわ！",
+      "en": "<COLOR=0xE60014FF> Leo Soldier </COLOR> reinforcements have\nappeared!"
+    },
+    {
+      "id": 11,
+      "ja": "また<COLOR=0xE60014FF>レオソルジャー</COLOR>の増援が出現したわ。\n囲まれないよう気をつけて！",
+      "en": "Also, reinforcements of <COLOR=0xE60014FF> Leo Soldier\n</COLOR> have appeared. Be careful not to\nget surrounded!"
+    },
+    {
+      "id": 12,
+      "ja": "もう！また<COLOR=0xE60014FF>レオソルジャー</COLOR>の増援よ。\nこれが最後だと良いけど…。",
+      "en": "Already! Also reinforcements of <COLOR=0xE60014FF> Leo\nSoldier </COLOR>. I hope this is the last\ntime..."
+    },
+    {
+      "id": 13,
+      "ja": "あー！イライラする！\n後は頼む！",
+      "en": "Ah! It's frustrating!\nI'll do the rest!"
+    },
+    {
+      "id": 14,
+      "ja": "時間がないわ！\nここは<COLOR=0x78A0FAFF>ゼロノス</COLOR>に任せて、先を急ぎましょう！",
+      "en": "I don't have time! Leave this to <COLOR=0x78A0FAFF>\nZeronos </COLOR> and hurry up!"
+    },
+    {
+      "id": 15,
+      "ja": "時間がないわ！\nここは<COLOR=0x78A0FAFF>ゼロノス</COLOR>に任せて、先を急ぎましょう！",
+      "en": "I don't have time! Leave this to <COLOR=0x78A0FAFF>\nZeronos </COLOR> and hurry up!"
+    },
+    {
+      "id": 16,
+      "ja": "落雷に気をつけながら、\n<COLOR=0xE60014FF>アルビノレオイマジン</COLOR>のもとへ向かうのよ。",
+      "en": "While being careful of lightning\nstrikes, <COLOR=0xE60014FF> Go to Albino Leo Imagine </COLOR>."
+    },
+    {
+      "id": 17,
+      "ja": "時空の歪みの近くにいるはずよ。\nマップを見ながら進みましょう。",
+      "en": "You must be near a space-time\ndistortion. Let's proceed while\nlooking at the map."
+    },
+    {
+      "id": 18,
+      "ja": "時空の歪みが消えてしまったわ。\nどうやら別の所に移動したみたいね。",
+      "en": "The distortion of space-time has\ndisappeared. It looks like they've\nmoved to another location."
+    },
+    {
+      "id": 19,
+      "ja": "時間がないわ。\n早く、次の場所へ向かいましょう。",
+      "en": "I don't have time. Let's quickly\nhead to the next location."
+    },
+    {
+      "id": 20,
+      "ja": "また、移動したみたいね。\n急ぎましょう！",
+      "en": "Looks like you've moved again.\nLet's hurry!"
+    },
+    {
+      "id": 21,
+      "ja": "近づくと逃げていく…。まるで蜃気楼ね。\nでも、追いかけるしかないわ。急ぎましょう。",
+      "en": "If you approach it, it will run\naway... It's like a mirage. But I\nhave no choice but to pursue it.\nLet's hurry."
+    },
+    {
+      "id": 22,
+      "ja": "また、移動したみたいね。\n急ぎましょう！",
+      "en": "Looks like you've moved again.\nLet's hurry!"
+    },
+    {
+      "id": 23,
+      "ja": "そろそろ終わりにしたいわ…。",
+      "en": "I want to end it soon..."
+    },
+    {
+      "id": 24,
+      "ja": "<COLOR=0xE60014FF>アルビノレオイマジン</COLOR>が現れたわ！\nこれで最後みたいね。",
+      "en": "<COLOR=0xE60014FF> Albino Leo Imagine </COLOR> has appeared!\nLooks like this is the last time."
+    },
+    {
+      "id": 25,
+      "ja": "俺たちの邪魔をするな。",
+      "en": "Don't get in our way."
+    },
+    {
+      "id": 26,
+      "ja": "何があろうと、倒してみせる！",
+      "en": "No matter what happens, I will\ndefeat it!"
+    },
+    {
+      "id": 27,
+      "ja": "<COLOR=0xE60014FF>アルビノレオイマジン</COLOR>を倒しましょう！",
+      "en": "Defeat <COLOR=0xE60014FF> Albino Leo Imagine </COLOR>!"
+    },
+    {
+      "id": 28,
+      "ja": "俺たちの邪魔をするな。",
+      "en": "Don't get in our way."
+    },
+    {
+      "id": 29,
+      "ja": "03　作戦終盤（汎用）",
+      "en": "03 Final stage of the operation\n(general purpose)"
+    },
+    {
+      "id": 30,
+      "ja": "<COLOR=0xE60014FF>アルビノレオイマジン</COLOR>を倒しましょう！",
+      "en": "Defeat <COLOR=0xE60014FF> Albino Leo Imagine </COLOR>!"
+    },
+    {
+      "id": 31,
+      "ja": "<COLOR=0x78A0FAFF>侑斗</COLOR>…。",
+      "en": "<COLOR=0x78A0FAFF>Yuto</COLOR>…."
+    },
+    {
+      "id": 32,
+      "ja": "行くぞ<COLOR=0x78A0FAFF>野上</COLOR>！こいつらを倒す！！",
+      "en": "Let's go <COLOR=0x78A0FAFF> Nogami </COLOR>! Defeat these\nguys! !"
+    },
+    {
+      "id": 33,
+      "ja": "誰が来ようが、関係ない。",
+      "en": "It doesn't matter who comes."
+    },
+    {
+      "id": 34,
+      "ja": "<COLOR=0x78A0FAFF>ゼロノス</COLOR>と協力して倒しましょう！",
+      "en": "Let's defeat <COLOR=0x78A0FAFF> Zeronos in cooperation\nwith </COLOR>!"
+    },
+    {
+      "id": 35,
+      "ja": "07　救援来着（汎用）",
+      "en": "07 Relief arrival (general purpose)"
+    },
+    {
+      "id": 36,
+      "ja": "俺は、かーなーり機嫌が悪い。",
+      "en": "I'm in a really bad mood."
+    },
+    {
+      "id": 37,
+      "ja": "誰が来ようが、関係ない。",
+      "en": "It doesn't matter who comes."
+    },
+    {
+      "id": 38,
+      "ja": "<COLOR=0x78A0FAFF>ゼロノス</COLOR>と協力して倒しましょう！",
+      "en": "Let's defeat <COLOR=0x78A0FAFF> Zeronos in cooperation\nwith </COLOR>!"
+    },
+    {
+      "id": 39,
+      "ja": "そんな…。間に合わなかったわ…。",
+      "en": "That's it... I didn't make it in\ntime..."
+    },
+    {
+      "id": 40,
+      "ja": "ごめん。今ボク運が相当悪いみたい…。",
+      "en": "sorry. It seems like my luck is\npretty bad right now..."
+    },
+    {
+      "id": 41,
+      "ja": "そんな…。間に合わなかったわ…。",
+      "en": "That's it... I didn't make it in\ntime..."
+    },
+    {
+      "id": 42,
+      "ja": "27　自分死亡（汎用）",
+      "en": "27 Self-death (general purpose)"
+    },
+    {
+      "id": 43,
+      "ja": "<COLOR=0x78A0FAFF>野上</COLOR>、戦えるのはお前しかいない。\n後は頼む。",
+      "en": "<COLOR=0x78A0FAFF> Nogami </COLOR>, you are the only one who\ncan fight. I'll ask you later."
+    },
+    {
+      "id": 44,
+      "ja": "<COLOR=0x78A0FAFF>ゼロノス</COLOR>は戻ったみたいね。",
+      "en": "<COLOR=0x78A0FAFF> Zeronos </COLOR> seems to be back."
+    },
+    {
+      "id": 45,
+      "ja": "そんな！？",
+      "en": "That’s it! ?"
+    },
+    {
+      "id": 46,
+      "ja": "でもっ！　ここで逃げるわけにはいかない！",
+      "en": "But! I can't run away from here!"
+    },
+    {
+      "id": 47,
+      "ja": "17 事態悪化 00",
+      "en": "17 Situation worsens 00"
+    },
+    {
+      "id": 48,
+      "ja": "やるしかないんだ！　だからもう一度…。",
+      "en": "I have no choice but to do it! So\nonce again..."
+    },
+    {
+      "id": 49,
+      "ja": "<COLOR=0x78A0FAFF>ゼロノス</COLOR>は戻ったみたいね。",
+      "en": "<COLOR=0x78A0FAFF> Zeronos </COLOR> seems to be back."
+    }
+  ]
+}

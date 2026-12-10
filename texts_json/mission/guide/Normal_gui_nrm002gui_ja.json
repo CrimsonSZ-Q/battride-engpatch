@@ -1,0 +1,101 @@
+{
+  "version": 538051347,
+  "unknown": 0,
+  "entries": [
+    {
+      "id": 0,
+      "ja": "マップを確認して先へ進め！",
+      "en": "Check the map and proceed!"
+    },
+    {
+      "id": 1,
+      "ja": "東西のルートに、それぞれ違った敵が配置されている。\n東側は敵の数が少ないが、強力な敵がいる。\n西側は敵の数が多いが、１体ずつの能力は低い。\nよく考えてルートを選び、先へ進め。",
+      "en": "Different enemies are placed along\nthe east and west routes. There are\nfewer enemies on the east side, but\nthere are powerful ones. There are\nmany enemies on the west side, but\nthe abilities of each one are low.\nChoose your route carefully and move\nforward."
+    },
+    {
+      "id": 2,
+      "ja": "敵をすべて倒して先へ進め！",
+      "en": "Defeat all enemies and advance!"
+    },
+    {
+      "id": 3,
+      "ja": "マップを確認して先へ進め！",
+      "en": "Check the map and proceed!"
+    },
+    {
+      "id": 4,
+      "ja": "敵をすべて倒して先へ進め！",
+      "en": "Defeat all enemies and advance!"
+    },
+    {
+      "id": 5,
+      "ja": "マップを確認して先へ進め！",
+      "en": "Check the map and proceed!"
+    },
+    {
+      "id": 6,
+      "ja": "敵をすべて倒して先へ進め！",
+      "en": "Defeat all enemies and advance!"
+    },
+    {
+      "id": 7,
+      "ja": "マップを確認して先へ進め！",
+      "en": "Check the map and proceed!"
+    },
+    {
+      "id": 8,
+      "ja": "敵をすべて倒して先へ進め！",
+      "en": "Defeat all enemies and advance!"
+    },
+    {
+      "id": 9,
+      "ja": "マップを確認して先へ進め！",
+      "en": "Check the map and proceed!"
+    },
+    {
+      "id": 10,
+      "ja": "敵をすべて倒して先へ進め！",
+      "en": "Defeat all enemies and advance!"
+    },
+    {
+      "id": 11,
+      "ja": "マップを確認して先へ進め！",
+      "en": "Check the map and proceed!"
+    },
+    {
+      "id": 12,
+      "ja": "敵をすべて倒して先へ進め！",
+      "en": "Defeat all enemies and advance!"
+    },
+    {
+      "id": 13,
+      "ja": "マップを確認して先へ進め！",
+      "en": "Check the map and proceed!"
+    },
+    {
+      "id": 14,
+      "ja": "敵をすべて倒して先へ進め！",
+      "en": "Defeat all enemies and advance!"
+    },
+    {
+      "id": 15,
+      "ja": "マップを確認して先へ進め！",
+      "en": "Check the map and proceed!"
+    },
+    {
+      "id": 16,
+      "ja": "<COLOR=0xE60014FF>水のエル</COLOR>を倒せ！",
+      "en": "Defeat <COLOR=0xE60014FF> Water El </COLOR>!"
+    },
+    {
+      "id": 17,
+      "ja": "<COLOR=0x6EDC00FF>アクセスポイント</COLOR>へ急げ！",
+      "en": "Hurry to <COLOR=0x6EDC00FF> access point </COLOR>!"
+    },
+    {
+      "id": 18,
+      "ja": "<COLOR=0xE60014FF>水のエル</COLOR>を倒したことで、<COLOR=0x6EDC00FF>アクセスポイント</COLOR>が開いた。\nしかし、<COLOR=0x6EDC00FF>アクセスポイント</COLOR>はすぐに閉じてしまうようだ。\n\n閉じきってしまう前に、<COLOR=0x6EDC00FF>アクセスポイント</COLOR>へ急げ！",
+      "en": "<COLOR=0xE60014FF> Water El After defeating </COLOR>, <COLOR=0x6EDC00FF> access\npoint </COLOR> opened. However, it seems\nthat the <COLOR=0x6EDC00FF> access point </COLOR> will close\nsoon.\n\nHurry to <COLOR=0x6EDC00FF> access point </COLOR> before it\ncloses!"
+    }
+  ]
+}

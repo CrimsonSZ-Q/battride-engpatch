@@ -1,0 +1,176 @@
+{
+  "version": 538051347,
+  "unknown": 0,
+  "entries": [
+    {
+      "id": 0,
+      "ja": "この辺りに<COLOR=0x78A0FAFF>スカル</COLOR>がいるはずだわ。\n探しましょう、と言いたいところだけど…。",
+      "en": "There should be a <COLOR=0x78A0FAFF> skull </COLOR> around\nhere. I'd like to say let's look for\nit, but..."
+    },
+    {
+      "id": 1,
+      "ja": "律儀にお出迎えしてくれてるわね…、\n敵を全部倒して、先へ進みましょう。",
+      "en": "You are welcoming me politely...\nDefeat all the enemies and move on."
+    },
+    {
+      "id": 2,
+      "ja": "04　作戦開始（汎用）",
+      "en": "04 Operation start (general purpose)"
+    },
+    {
+      "id": 3,
+      "ja": "道が開けたわね。北の方に誰かが戦っている\n反応があるわ。行ってみましょう。",
+      "en": "The path has opened. Someone is\nfighting in the north There's a\nreaction. Let's go."
+    },
+    {
+      "id": 4,
+      "ja": "<COLOR=0x78A0FAFF>スカル</COLOR>！よかったわすぐに会うことができて…。",
+      "en": "<COLOR=0x78A0FAFF> Skull </COLOR>! I'm glad I was able to meet\nyou so soon..."
+    },
+    {
+      "id": 5,
+      "ja": "お前は…、敵ではなさそうだな…。",
+      "en": "You don't seem to be an enemy..."
+    },
+    {
+      "id": 6,
+      "ja": "俺の名は『<COLOR=0x78A0FAFF>仮面ライダースカル</COLOR>』。\n悪いが手を貸してくれるか？",
+      "en": "My name is \"<COLOR=0x78A0FAFF> Kamen Rider Skull </COLOR>\".\nI'm sorry, but can you lend me a\nhand?"
+    },
+    {
+      "id": 7,
+      "ja": "06 救援到着（汎用）",
+      "en": "06 Rescue arrival (general purpose)"
+    },
+    {
+      "id": 8,
+      "ja": "<COLOR=0x78A0FAFF>スカル</COLOR>と協力して、敵をすべて倒しましょう。",
+      "en": "<COLOR=0x78A0FAFF> Skull Cooperate with </COLOR> to defeat all\nenemies."
+    },
+    {
+      "id": 9,
+      "ja": "ここからは別行動だ。\n俺は機密文書を持ったやつを追跡する。",
+      "en": "It's a different move from here. I'm\ngoing to track down the guy with the\nconfidential documents."
+    },
+    {
+      "id": 10,
+      "ja": "<COLOR=0x78A0FAFF>スカル</COLOR>の力を借りるには、彼の今の依頼を\n完遂するしかなさそうね。",
+      "en": "<COLOR=0x78A0FAFF> Skull To borrow the power of </COLOR>,\ncomplete his current request. I\nguess I have no choice but to\ncomplete it."
+    },
+    {
+      "id": 11,
+      "ja": "私たちは彼の仕事の邪魔になりそうな\n<COLOR=0xE60014FF>メモリーポッド</COLOR>をすべて破壊しましょう。",
+      "en": "We're likely to get in the way of\nhis work. Destroy all <COLOR=0xE60014FF> memory pods </COLOR>."
+    },
+    {
+      "id": 12,
+      "ja": "23 共闘汎用（汎用）",
+      "en": "23 General purpose cooperation\n(general purpose)"
+    },
+    {
+      "id": 13,
+      "ja": "07 救援来着（汎用）",
+      "en": "07 Relief arrival (general purpose)"
+    },
+    {
+      "id": 14,
+      "ja": "<COLOR=0x78A0FAFF>スカル</COLOR>と協力して、敵をすべて倒しましょう。",
+      "en": "<COLOR=0x78A0FAFF> Skull Cooperate with </COLOR> to defeat all\nenemies."
+    },
+    {
+      "id": 15,
+      "ja": "ここは任せた。",
+      "en": "I left this to you."
+    },
+    {
+      "id": 16,
+      "ja": "やったわ。１つめの<COLOR=0xE60014FF>メモリーポッド</COLOR>、破壊完了ね。\nあと３つ、道のりは長いけど頑張りましょう。",
+      "en": "I did it. The first <COLOR=0xE60014FF> memory pod </COLOR> has\nbeen destroyed. There are three more\nto go, but we have a long way to go,\nbut let's do our best."
+    },
+    {
+      "id": 17,
+      "ja": "やったわ。２つめの<COLOR=0xE60014FF>メモリーポッド</COLOR>、破壊完了ね。\nあと２つ、半分まで来たわね。",
+      "en": "I did it. The second <COLOR=0xE60014FF> memory pod </COLOR>\nhas been destroyed. Two more to go,\nwe're halfway there."
+    },
+    {
+      "id": 18,
+      "ja": "やるな。",
+      "en": "Don't do it."
+    },
+    {
+      "id": 19,
+      "ja": "やったわ。３つめの<COLOR=0xE60014FF>メモリーポッド</COLOR>、破壊完了ね。\nあと１つ、ようやくここまで来たってところかしら。",
+      "en": "I did it. The third <COLOR=0xE60014FF> memory pod </COLOR> has\nbeen destroyed. One more thing: I\nguess we're finally here."
+    },
+    {
+      "id": 20,
+      "ja": "ダミー",
+      "en": "dummy"
+    },
+    {
+      "id": 21,
+      "ja": "ダミー",
+      "en": "dummy"
+    },
+    {
+      "id": 22,
+      "ja": "やったわ。すべての<COLOR=0xE60014FF>メモリーポッド</COLOR>、破壊完了ね。",
+      "en": "I did it. All <COLOR=0xE60014FF> memory pods </COLOR> have\nbeen destroyed."
+    },
+    {
+      "id": 23,
+      "ja": "黒幕の登場だ…。合流して奴を倒すぞ。",
+      "en": "The mastermind appears... Let's join\ntogether and defeat him."
+    },
+    {
+      "id": 24,
+      "ja": "どうやら目標を見つけたみたいね。\n私たちも向かいましょう。",
+      "en": "Looks like you've found your goal.\nLet's head over too."
+    },
+    {
+      "id": 25,
+      "ja": "24 対決汎用 （汎用）",
+      "en": "24 Confrontation general purpose\n(general purpose)"
+    },
+    {
+      "id": 26,
+      "ja": "24 対決汎用 （汎用）",
+      "en": "24 Confrontation general purpose\n(general purpose)"
+    },
+    {
+      "id": 27,
+      "ja": "待たせたな…。お前と俺でやつを倒す！",
+      "en": "I made you wait... You and I will\ndefeat him!"
+    },
+    {
+      "id": 28,
+      "ja": "<COLOR=0x78A0FAFF>スカル</COLOR>も到着したみたいね。\n協力して<COLOR=0xE60014FF>オーディン</COLOR>を倒しましょう。",
+      "en": "It looks like <COLOR=0x78A0FAFF> Skull </COLOR> has also\narrived. Let's work together to\ndefeat <COLOR=0xE60014FF> Odin </COLOR>."
+    },
+    {
+      "id": 29,
+      "ja": "これでやつらの計画も阻止できた。",
+      "en": "This also thwarted their plans."
+    },
+    {
+      "id": 30,
+      "ja": "お前との戦い…中々楽しめた。\nまたどこかで会おう。",
+      "en": "Fighting with you...I really enjoyed\nit. Let's meet again somewhere."
+    },
+    {
+      "id": 31,
+      "ja": "待って、<COLOR=0x78A0FAFF>スカル</COLOR>！",
+      "en": "Wait, <COLOR=0x78A0FAFF> skull </COLOR>!"
+    },
+    {
+      "id": 32,
+      "ja": "27 自分死亡 00",
+      "en": "27 Self-death 00"
+    },
+    {
+      "id": 33,
+      "ja": "そんな…、<COLOR=0x78A0FAFF>スカル</COLOR>がやられるなんて…。",
+      "en": "That's how... <COLOR=0x78A0FAFF> Skull </COLOR> was\ndefeated..."
+    }
+  ]
+}

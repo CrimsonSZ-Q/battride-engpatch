@@ -1,0 +1,56 @@
+{
+  "version": 538051347,
+  "unknown": 0,
+  "entries": [
+    {
+      "id": 0,
+      "ja": "森の中に潜む<COLOR=0xE60014FF>乱れ童子</COLOR>を探せ！",
+      "en": "Find the <COLOR=0xE60014FF> disturbed child </COLOR> hiding in\nthe forest!"
+    },
+    {
+      "id": 1,
+      "ja": "<COLOR=0xE60014FF>壁</COLOR>は<COLOR=0xE60014FF>バリアジェネレーター</COLOR>を破壊することで\n消滅させることができる。\n\n邪魔な<COLOR=0xE60014FF>壁</COLOR>を突破し、先へ進め！",
+      "en": "<COLOR=0xE60014FF> wall </COLOR> by destroying <COLOR=0xE60014FF> barrier\ngenerator </COLOR> It can be made to\ndisappear.\n\nBreak through the obstructive <COLOR=0xE60014FF> wall </COLOR>\nand move forward!"
+    },
+    {
+      "id": 2,
+      "ja": "<COLOR=0xE60014FF>壁</COLOR>を破壊し、道を切り開け！",
+      "en": "Destroy the <COLOR=0xE60014FF> wall </COLOR> and clear the\nway!"
+    },
+    {
+      "id": 3,
+      "ja": "<COLOR=0xE60014FF>乱れ童子</COLOR>を倒せ！",
+      "en": "Defeat <COLOR=0xE60014FF> Randoji </COLOR>!"
+    },
+    {
+      "id": 4,
+      "ja": "逃げた<COLOR=0xE60014FF>乱れ童子</COLOR>を追いかけて倒せ！",
+      "en": "Chase and defeat the escaped <COLOR=0xE60014FF> and\nRandoji </COLOR>!"
+    },
+    {
+      "id": 5,
+      "ja": "<COLOR=0xE60014FF>乱れ童子</COLOR>を倒せ！",
+      "en": "Defeat <COLOR=0xE60014FF> Randoji </COLOR>!"
+    },
+    {
+      "id": 6,
+      "ja": "逃げた<COLOR=0xE60014FF>乱れ童子</COLOR>を追いかけて倒せ！",
+      "en": "Chase and defeat the escaped <COLOR=0xE60014FF> and\nRandoji </COLOR>!"
+    },
+    {
+      "id": 7,
+      "ja": "<COLOR=0xE60014FF>乱れ童子</COLOR>を倒せ！",
+      "en": "Defeat <COLOR=0xE60014FF> Randoji </COLOR>!"
+    },
+    {
+      "id": 8,
+      "ja": "<COLOR=0x6EDC00FF>アクセスポイント</COLOR>が出現！\n\nマップで位置を確認しながら、時間内に辿り着け！",
+      "en": "<COLOR=0x6EDC00FF> access point </COLOR> has appeared!\n\nCheck the location on the map and\nget there within the time!"
+    },
+    {
+      "id": 9,
+      "ja": "時間内に<COLOR=0x6EDC00FF>アクセスポイント</COLOR>へ急げ！",
+      "en": "Hurry to <COLOR=0x6EDC00FF> access point </COLOR> within the\ntime!"
+    }
+  ]
+}

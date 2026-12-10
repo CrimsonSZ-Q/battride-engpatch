@@ -1,0 +1,51 @@
+{
+  "version": 538051347,
+  "unknown": 0,
+  "entries": [
+    {
+      "id": 0,
+      "ja": "マップを確認して先へ進め！",
+      "en": "Check the map and proceed!"
+    },
+    {
+      "id": 1,
+      "ja": "<COLOR=0x78A0FAFF>エターナル</COLOR>を倒せ！",
+      "en": "Defeat <COLOR=0x78A0FAFF> Eternal </COLOR>!"
+    },
+    {
+      "id": 2,
+      "ja": "<COLOR=0xE60014FF>メモリーポッド</COLOR>が多数設置された。\nこのままだと無数の敵に囲まれてしまう。\n\n<COLOR=0xE60014FF>メモリーポッド</COLOR>をすべて破壊しろ！",
+      "en": "Many <COLOR=0xE60014FF> memory pods </COLOR> were installed.\nIf this continues, you will be\nsurrounded by countless enemies.\n\nDestroy all <COLOR=0xE60014FF> memory pods </COLOR>!"
+    },
+    {
+      "id": 3,
+      "ja": "<COLOR=0xE60014FF>メモリーポッド</COLOR>をすべて破壊しろ！",
+      "en": "Destroy all <COLOR=0xE60014FF> memory pods </COLOR>!"
+    },
+    {
+      "id": 4,
+      "ja": "マップを確認して先へ進め！",
+      "en": "Check the map and proceed!"
+    },
+    {
+      "id": 5,
+      "ja": "敵をすべて倒して先へ進め！",
+      "en": "Defeat all enemies and advance!"
+    },
+    {
+      "id": 6,
+      "ja": "<COLOR=0xE60014FF>メモリーポッド</COLOR>をすべて破壊しろ！",
+      "en": "Destroy all <COLOR=0xE60014FF> memory pods </COLOR>!"
+    },
+    {
+      "id": 7,
+      "ja": "マップを確認して先へ進め！",
+      "en": "Check the map and proceed!"
+    },
+    {
+      "id": 8,
+      "ja": "<COLOR=0xE60014FF>エターナル</COLOR>を倒せ！",
+      "en": "Defeat <COLOR=0xE60014FF> Eternal </COLOR>!"
+    }
+  ]
+}
