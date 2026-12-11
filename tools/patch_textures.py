@@ -689,6 +689,30 @@ def patch_all_textures():
             draw_box_text(im, (180, 440, 504, 504), eng_name, STYLE_SILVER, 44, 'right', use_impact=True)
             save_texture_both(rel_lg, fast_encode_dxt5(im))
 
+    # 23. Battle HUD: GadgetBlade_CO.dds (消費AP -> AP COST)
+    rel = r'nativePS\ui\gadget\GadgetBlade\textures\GadgetBlade_CO.dds'
+    im = load_clean_rgba(rel)
+    draw_box_text(im, (256, 64, 348, 96), 'AP COST', STYLE_RED_GLOW, 22, 'left', use_impact=True)
+    save_texture_both(rel, fast_encode_dxt5(im))
+
+    # 24. Battle HUD: LockOn_CO.dds (ロックオン解除 / ロックオン可能)
+    rel = r'nativePS\ui\action\Enemy0HP\textures\LockOn_CO.dds'
+    im = load_clean_rgba(rel)
+    draw_box_text(im, (2, 48, 126, 78), 'UNLOCK', STYLE_RED_GLOW, 22, 'center', use_impact=True)
+    draw_box_text(im, (2, 80, 126, 112), 'LOCK-ON', STYLE_CYAN, 22, 'center', use_impact=True)
+    save_texture_both(rel, fast_encode_dxt5(im))
+
+    # 25. Battle Item Popups: cmnmoji00_CO.dds (packed in chr/cmn/effect.fpk)
+    rel = r'nativePS\data\chr\cmn\effect\tex\cmnmoji00_CO.dds'
+    im = load_clean_rgba(rel)
+    draw_box_text(im, (0, 0, 512, 64), 'HP RECOVERED I', STYLE_CYAN, 44, 'center', use_impact=True)
+    draw_box_text(im, (0, 64, 512, 128), 'HP RECOVERED II', STYLE_CYAN, 44, 'center', use_impact=True)
+    draw_box_text(im, (0, 128, 512, 192), 'HP RECOVERED MAX', STYLE_CYAN, 44, 'center', use_impact=True)
+    draw_box_text(im, (0, 192, 512, 256), 'CLIMAX GAUGE UP', STYLE_ORANGE, 44, 'center', use_impact=True)
+    draw_box_text(im, (0, 256, 512, 320), 'CLIMAX GAUGE MAX', STYLE_ORANGE, 44, 'center', use_impact=True)
+    draw_box_text(im, (0, 320, 512, 384), 'HP & CLIMAX FULL', STYLE_GOLD, 44, 'center', use_impact=True)
+    save_texture_both(rel, fast_encode_dxt5(im))
+
 
 def repack_all_fpks():
     """Rebuild all .fpk archives in nativePS/_fpk that contain any modified .dds files."""

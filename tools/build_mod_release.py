@@ -354,19 +354,30 @@ def main():
                     pkg_files.append((rel, f.read(), False))
                 sta_cnt += 1
 
-    # Add all 15 repacked UI .fpk archives
+    # Add all repacked UI & effect .fpk archives
     fpk_cnt = 0
-    for root, _, files in os.walk(os.path.join(UPD_USRDIR, r"nativePS\_fpk\ui")):
-        for fn in sorted(files):
-            if fn.endswith(".fpk") and not fn.endswith(".bak"):
-                full = os.path.join(root, fn)
-                rel = "USRDIR/" + os.path.relpath(full, UPD_USRDIR).replace("\\", "/")
-                with open(full, "rb") as f:
-                    pkg_files.append((rel, f.read(), False))
-                fpk_cnt += 1
+    for fpk_sub in [r"nativePS\_fpk\ui", r"nativePS\_fpk\chr\cmn"]:
+        fpk_dir = os.path.join(UPD_USRDIR, fpk_sub)
+        if not os.path.exists(fpk_dir):
+            continue
+        for root, _, files in os.walk(fpk_dir):
+            for fn in sorted(files):
+                if fn.endswith(".fpk") and not fn.endswith(".bak"):
+                    full = os.path.join(root, fn)
+                    rel = "USRDIR/" + os.path.relpath(full, UPD_USRDIR).replace("\\", "/")
+                    with open(full, "rb") as f:
+                        pkg_files.append((rel, f.read(), False))
+                    fpk_cnt += 1
 
-    # Add all 106 patched UI .dds textures
+    # Add patched effect popup texture
+    eff_tex = os.path.join(UPD_USRDIR, r"nativePS\data\chr\cmn\effect\tex\cmnmoji00_CO.dds")
     dds_cnt = 0
+    if os.path.exists(eff_tex):
+        with open(eff_tex, "rb") as f:
+            pkg_files.append(("USRDIR/nativePS/data/chr/cmn/effect/tex/cmnmoji00_CO.dds", f.read(), False))
+        dds_cnt += 1
+
+    # Add all patched UI .dds textures
     ui_root = os.path.join(UPD_USRDIR, r"nativePS\ui")
     for root, _, files in os.walk(ui_root):
         for fn in sorted(files):

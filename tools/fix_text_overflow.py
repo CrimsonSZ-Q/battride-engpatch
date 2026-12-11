@@ -166,7 +166,9 @@ def get_width_rule(rel_json: str):
         return (36, True)
     if rel.startswith('common/common_chrinfo_'):
         return (44, True)
-    if rel in ('common/common_gamehint_ja.json', 'common/common_help_ja.json'):
+    if rel == 'common/common_gamehint_ja.json':
+        return (30, True)
+    if rel == 'common/common_help_ja.json':
         return (42, True)
     if rel == 'gui/gui_shop_ja.json':
         return (28, True)
