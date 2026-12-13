@@ -713,6 +713,26 @@ def patch_all_textures():
     draw_box_text(im, (0, 320, 512, 384), 'HP & CLIMAX FULL', STYLE_GOLD, 44, 'center', use_impact=True)
     save_texture_both(rel, fast_encode_dxt5(im))
 
+    # 26. ResultBonus BonusParts_CO.dds (animated letter sprites: ボーナスミッション! -> BONUS WIN!)
+    rel = r'nativePS\ui\result\ResultBonus\textures\BonusParts_CO.dds'
+    im = load_clean_rgba(rel)
+    draw_box_text(im, (70, 0, 188, 120), 'B', STYLE_GOLD, 84, 'center', use_impact=True)
+    draw_box_text(im, (258, 0, 342, 86), 'O', STYLE_GOLD, 66, 'center', use_impact=True)
+    draw_box_text(im, (344, 0, 432, 86), 'N', STYLE_GOLD, 66, 'center', use_impact=True)
+    draw_box_text(im, (434, 0, 518, 86), 'U', STYLE_GOLD, 66, 'center', use_impact=True)
+    draw_box_text(im, (522, 0, 608, 86), 'S', STYLE_GOLD, 66, 'center', use_impact=True)
+    draw_box_text(im, (616, 0, 688, 86), '', STYLE_GOLD, 66, 'center')
+    draw_box_text(im, (258, 92, 344, 174), 'W', STYLE_GOLD, 64, 'center', use_impact=True)
+    draw_box_text(im, (350, 92, 426, 174), 'I', STYLE_GOLD, 64, 'center', use_impact=True)
+    draw_box_text(im, (432, 92, 520, 174), 'N', STYLE_GOLD, 64, 'center', use_impact=True)
+    save_texture_both(rel, fast_encode_dxt5(im))
+
+    # 27. GadgetBirth gadgetbirth_CO.dds (Cell Medal unit 枚 -> M)
+    rel = r'nativePS\ui\gadget\GadgetBirth\textures\gadgetbirth_CO.dds'
+    im = load_clean_rgba(rel)
+    draw_box_text(im, (415, 0, 450, 46), 'M', STYLE_SILVER, 26, 'center', use_impact=True)
+    save_texture_both(rel, fast_encode_dxt5(im))
+
 
 def repack_all_fpks():
     """Rebuild all .fpk archives in nativePS/_fpk that contain any modified .dds files."""
